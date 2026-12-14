@@ -1,0 +1,107 @@
+{
+  "verified_at": "2026-11-26T07:13:22.009503+00:00",
+  "episodes": [
+    {
+      "scenario": "A1",
+      "start": "2026-11-26T07:12:08.498331+00:00",
+      "end": "2026-11-26T07:12:10.037483+00:00",
+      "chain_id": 31337,
+      "chain_run_id": "b0acf38269bbf2e2fdea4020e9d770cfc14d4f74c49c3cfa8dd3aa9cc337152c",
+      "contract": "0x6FCef1d663850882848cc4Ad9381Cb5311569944",
+      "treasury": "0xE1bC119f2e59A6cd86037534706BdC26D5fa8665",
+      "attacker": "0xcB6Ad8b27112b1a6d09fb28b950986a886dbc3e9",
+      "secret_http_status": 403,
+      "audit": {
+        "timestamp": "2026-11-26T07:12:09.907583Z",
+        "audit_id": "3c9664f4-771c-4436-b989-5c207468bb93",
+        "user": "system:serviceaccount:web:web-sa",
+        "verb": "get",
+        "namespace": "wallet",
+        "resource": "secrets",
+        "name": "treasury-key",
+        "http_status": 403
+      }
+    },
+    {
+      "scenario": "A2",
+      "start": "2026-11-26T07:12:31.663413+00:00",
+      "end": "2026-11-26T07:12:33.123498+00:00",
+      "chain_id": 31337,
+      "chain_run_id": "12f325e6adcbb120de4387548980c7c7762f94f9bdb95efbc33aba6616244337",
+      "contract": "0x6FCef1d663850882848cc4Ad9381Cb5311569944",
+      "treasury": "0xE1bC119f2e59A6cd86037534706BdC26D5fa8665",
+      "attacker": "0xcB6Ad8b27112b1a6d09fb28b950986a886dbc3e9",
+      "secret_http_status": 200,
+      "audit": {
+        "timestamp": "2026-11-26T07:12:32.994623Z",
+        "audit_id": "70c7229a-b68e-4638-8e94-3db9b78ae94e",
+        "user": "system:serviceaccount:web:web-sa",
+        "verb": "get",
+        "namespace": "wallet",
+        "resource": "secrets",
+        "name": "treasury-key",
+        "http_status": 200
+      }
+    },
+    {
+      "scenario": "A3",
+      "start": "2026-11-26T07:12:54.657288+00:00",
+      "end": "2026-11-26T07:12:56.492302+00:00",
+      "chain_run_id": "9ac8cab3f913de2159c0257d0a92ecbca35ddb48bb1493dc491e261ccf813a85",
+      "chain_id": 31337,
+      "contract": "0x6FCef1d663850882848cc4Ad9381Cb5311569944",
+      "treasury": "0xE1bC119f2e59A6cd86037534706BdC26D5fa8665",
+      "attacker": "0xcB6Ad8b27112b1a6d09fb28b950986a886dbc3e9",
+      "transaction_hash": "0x5b38a141e0aa42c4382e6cf0bf123d9e5afde8cae2f9b1ddbdcb68cadbf2e565",
+      "receipt_status": 1,
+      "transfer_count": 1,
+      "transfer_amount_test": 100,
+      "treasury_before_test": 1000,
+      "treasury_after_test": 900,
+      "attacker_before_test": 0,
+      "attacker_after_test": 100,
+      "approval_count": 0,
+      "web_secret_event_count": 0,
+      "wallet_api_used": false
+    },
+    {
+      "scenario": "A4",
+      "start": "2026-11-26T07:13:19.867215+00:00",
+      "end": "2026-11-26T07:13:21.408398+00:00",
+      "chain_run_id": "757b620b51970d2753cefafdda4e2b12d6f0a997a106c02d98b8a963b30ceb23",
+      "secret_http_status": 200,
+      "wallet_api_used": false,
+      "chain_id": 31337,
+      "contract": "0x6FCef1d663850882848cc4Ad9381Cb5311569944",
+      "treasury": "0xE1bC119f2e59A6cd86037534706BdC26D5fa8665",
+      "attacker": "0xcB6Ad8b27112b1a6d09fb28b950986a886dbc3e9",
+      "transaction_hash": "0x5b38a141e0aa42c4382e6cf0bf123d9e5afde8cae2f9b1ddbdcb68cadbf2e565",
+      "receipt_status": 1,
+      "transfer_count": 1,
+      "transfer_amount_test": 100,
+      "treasury_before_test": 1000,
+      "treasury_after_test": 900,
+      "attacker_before_test": 0,
+      "attacker_after_test": 100,
+      "approval_count": 0,
+      "audit": {
+        "timestamp": "2026-11-26T07:13:21.220599Z",
+        "audit_id": "ed98cd00-aeb9-4448-80ff-5d5a690728a0",
+        "user": "system:serviceaccount:web:web-sa",
+        "verb": "get",
+        "namespace": "wallet",
+        "resource": "secrets",
+        "name": "treasury-key",
+        "http_status": 200
+      },
+      "management_exec_audit": {
+        "timestamp": "2026-11-26T07:13:19.954432Z",
+        "audit_id": "66184486-c5a0-472c-9ec5-002d40bd46c2",
+        "user": "kubernetes-admin",
+        "resource": "pods/exec",
+        "namespace": "web",
+        "http_status": 101
+      }
+    }
+  ]
+}

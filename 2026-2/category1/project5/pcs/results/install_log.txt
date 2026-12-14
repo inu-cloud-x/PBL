@@ -1,0 +1,151 @@
+[disk] 남은 용량 18G (필요 12G) OK
+[install] inotify: max_user_instances=8192 max_user_watches=524288
+[install] kind not found. Installing kind v0.24.0 into /home/dilab_user06/.local/bin.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    97  100    97    0     0    161      0 --:--:-- --:--:-- --:--:--   161
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0 9697k    0  9148    0     0   6278      0  0:26:21  0:00:01  0:26:20  6278 81 9697k   81 7870k    0     0  3687k      0  0:00:02  0:00:02 --:--:-- 11.3M100 9697k  100 9697k    0     0  4232k      0  0:00:02  0:00:02 --:--:-- 11.3M
+[install] kubectl not found. Installing latest stable kubectl into /home/dilab_user06/.local/bin.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 13 59.0M   13 7985k    0     0  10.9M      0  0:00:05 --:--:--  0:00:05 10.9M 32 59.0M   32 19.1M    0     0  11.1M      0  0:00:05  0:00:01  0:00:04 11.1M 51 59.0M   51 30.4M    0     0  11.2M      0  0:00:05  0:00:02  0:00:03 11.2M 70 59.0M   70 41.5M    0     0  11.1M      0  0:00:05  0:00:03  0:00:02 11.1M 90 59.0M   90 53.1M    0     0  11.2M      0  0:00:05  0:00:04  0:00:01 11.2M100 59.0M  100 59.0M    0     0  11.2M      0  0:00:05  0:00:05 --:--:-- 11.3M
+[install] helm not found. Installing helm.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 12252  100 12252    0     0  64196      0 --:--:-- --:--:-- --:--:-- 64484
+Downloading https://get.helm.sh/helm-v3.22.1-linux-amd64.tar.gz
+Verifying checksum... Done.
+Preparing to install helm into /home/dilab_user06/.local/bin
+helm installed into /home/dilab_user06/.local/bin/helm
+[install] cilium CLI not found. Installing latest cilium CLI into /usr/local/bin.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  6 75.0M    6 4637k    0     0  4163k      0  0:00:18  0:00:01  0:00:17 4163k 19 75.0M   19 14.8M    0     0  7205k      0  0:00:10  0:00:02  0:00:08 10.3M 33 75.0M   33 25.1M    0     0  8265k      0  0:00:09  0:00:03  0:00:06 10.3M 47 75.0M   47 35.3M    0     0  8807k      0  0:00:08  0:00:04  0:00:04 10.2M 60 75.0M   60 45.1M    0     0  9031k      0  0:00:08  0:00:05  0:00:03 10.1M 68 75.0M   68 51.0M    0     0  8549k      0  0:00:08  0:00:06  0:00:02 9526k 80 75.0M   80 60.1M    0     0  8512k      0  0:00:09  0:00:07  0:00:02 9053k 82 75.0M   82 61.9M    0     0  7813k      0  0:00:09  0:00:08  0:00:01 7532k 95 75.0M   95 71.8M    0     0  8077k      0  0:00:09  0:00:09 --:--:-- 7475k100 75.0M  100 75.0M    0     0  8183k      0  0:00:09  0:00:09 --:--:-- 7168k
+[install] Installing Hubble CLI v1.16.3 into /home/dilab_user06/.local/bin.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+ 36 7016k   36 2570k    0     0  3566k      0  0:00:01 --:--:--  0:00:01 3566k100 7016k  100 7016k    0     0  6361k      0  0:00:01  0:00:01 --:--:-- 11.3M
+No kind clusters found.
+[install] Creating kind cluster pbl-security with low-disk kubelet settings.
+Creating cluster "pbl-security" ...
+ • Ensuring node image (kindest/node:v1.31.0) 🖼  ...
+ ✓ Ensuring node image (kindest/node:v1.31.0) 🖼
+ • Preparing nodes 📦 📦 📦   ...
+ ✓ Preparing nodes 📦 📦 📦 
+ • Writing configuration 📜  ...
+ ✓ Writing configuration 📜
+ • Starting control-plane 🕹️  ...
+ ✓ Starting control-plane 🕹️
+ • Installing StorageClass 💾  ...
+ ✓ Installing StorageClass 💾
+ • Joining worker nodes 🚜  ...
+ ✓ Joining worker nodes 🚜
+Set kubectl context to "kind-pbl-security"
+You can now use your cluster with:
+
+kubectl cluster-info --context kind-pbl-security
+
+Thanks for using kind! 😊
+[install] Installing Cilium 1.16.3.
+🔮 Auto-detected Kubernetes kind: kind
+ℹ️  Using Cilium version 1.16.3
+🔮 Auto-detected cluster name: kind-pbl-security
+🔮 Auto-detected kube-proxy has been installed
+daemon set "cilium" successfully rolled out
+deployment "cilium-operator" successfully rolled out
+[install] Enabling Hubble.
+daemonset.apps/cilium restarted
+Waiting for daemon set "cilium" rollout to finish: 0 out of 3 new pods have been updated...
+Waiting for daemon set "cilium" rollout to finish: 1 out of 3 new pods have been updated...
+Waiting for daemon set "cilium" rollout to finish: 2 out of 3 new pods have been updated...
+Waiting for daemon set "cilium" rollout to finish: 2 out of 3 new pods have been updated...
+Waiting for daemon set "cilium" rollout to finish: 2 out of 3 new pods have been updated...
+Waiting for daemon set "cilium" rollout to finish: 2 of 3 updated pods are available...
+daemon set "cilium" successfully rolled out
+deployment.apps/hubble-relay restarted
+deployment.apps/hubble-ui restarted
+Waiting for deployment "hubble-relay" rollout to finish: 0 of 1 updated replicas are available...
+deployment "hubble-relay" successfully rolled out
+deployment "hubble-ui" successfully rolled out
+[33m    /¯¯\
+[36m /¯¯[33m\__/[32m¯¯\[0m    Cilium:             [32mOK[0m
+[36m \__[31m/¯¯\[32m__/[0m    Operator:           [32mOK[0m
+[32m /¯¯[31m\__/[35m¯¯\[0m    Envoy DaemonSet:    [32mOK[0m
+[32m \__[34m/¯¯\[35m__/[0m    Hubble Relay:       [32mOK[0m
+[34m[34m[34m    \__/[0m       ClusterMesh:        [36mdisabled[0m
+
+DaemonSet              cilium                   Desired: 3, Ready: [32m3/3[0m, Available: [32m3/3[0m
+DaemonSet              cilium-envoy             Desired: 3, Ready: [32m3/3[0m, Available: [32m3/3[0m
+Deployment             cilium-operator          Desired: 1, Ready: [32m1/1[0m, Available: [32m1/1[0m
+Deployment             hubble-relay             Desired: 1, Ready: [32m1/1[0m, Available: [32m1/1[0m
+Deployment             hubble-ui                Desired: 1, Ready: [32m1/1[0m, Available: [32m1/1[0m
+Containers:            cilium                   Running: [32m3[0m
+                       cilium-envoy             Running: [32m3[0m
+                       cilium-operator          Running: [32m1[0m
+                       clustermesh-apiserver    
+                       hubble-relay             Running: [32m1[0m
+                       hubble-ui                Running: [32m1[0m
+Cluster Pods:          5/5 managed by Cilium
+Helm chart version:    1.16.3
+Image versions         cilium             quay.io/cilium/cilium:v1.16.3@sha256:62d2a09bbef840a46099ac4c69421c90f84f28d018d479749049011329aa7f28: 3
+                       cilium-envoy       quay.io/cilium/cilium-envoy:v1.29.9-1728346947-0d05e48bfbb8c4737ec40d5781d970a550ed2bbd@sha256:42614a44e508f70d03a04470df5f61e3cffd22462471a0be0544cf116f2c50ba: 3
+                       cilium-operator    quay.io/cilium/operator-generic:v1.16.3@sha256:6e2925ef47a1c76e183c48f95d4ce0d34a1e5e848252f910476c3e11ce1ec94b: 1
+                       hubble-relay       quay.io/cilium/hubble-relay:v1.16.3@sha256:feb60efd767e0e7863a94689f4a8db56a0acc7c1d2b307dee66422e3dc25a089: 1
+                       hubble-ui          quay.io/cilium/hubble-ui-backend:v0.13.1@sha256:0e0eed917653441fded4e7cdb096b7be6a3bddded5a2dd10812a27b1fc6ed95b: 1
+                       hubble-ui          quay.io/cilium/hubble-ui:v0.13.1@sha256:e2e9313eb7caf64b0061d9da0efbdad59c6c461f6ca1752768942bfeda0796c6: 1
+[install] Installing Falco.
+Release "falco" does not exist. Installing it now.
+NAME: falco
+LAST DEPLOYED: Sat Nov 14 14:51:56 2026
+NAMESPACE: falco
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+NOTES:
+Falco agents are spinning up on each node in your cluster. After a few
+seconds, they are going to start monitoring your containers looking for
+security issues.
+
+TIP:
+You can easily forward Falco events to Slack, Kafka, AWS Lambda and more with falcosidekick.
+Full list of outputs: https://github.com/falcosecurity/charts/tree/master/charts/falcosidekick.
+You can enable its deployment with `--set falcosidekick.enabled=true` or in your values.yaml.
+See: https://github.com/falcosecurity/charts/blob/master/charts/falcosidekick/values.yaml for configuration values.
+daemon set "falco" successfully rolled out
+[install] Deploying PBL workload into namespace pbl-security.
+namespace/pbl-security created
+deployment.apps/backend created
+service/backend created
+deployment.apps/db created
+service/db created
+deployment.apps/frontend created
+service/frontend created
+networkpolicy.networking.k8s.io/pbl-default-deny created
+networkpolicy.networking.k8s.io/pbl-frontend-egress created
+networkpolicy.networking.k8s.io/pbl-backend-egress created
+networkpolicy.networking.k8s.io/pbl-backend-ingress created
+networkpolicy.networking.k8s.io/pbl-db-ingress created
+Waiting for deployment "frontend" rollout to finish: 0 of 1 updated replicas are available...
+deployment "frontend" successfully rolled out
+deployment "backend" successfully rolled out
+deployment "db" successfully rolled out
+/dev/nvme0n1p2  916G  861G  7.9G 100% /
+
+Installation complete.
+
+Useful commands:
+  kubectl get pods -n pbl-security
+  kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix -f
+  cilium hubble port-forward &
+  hubble observe --namespace pbl-security --follow
+  docker exec pbl-security-control-plane tail -f /var/log/kubernetes/audit.log
+
+Run labs:
+  cd /home/dilab_user06/project/Practical-Cloud-Security-PBL && ./category1/normal.sh && ./category1/abnormal_1.sh && ./category1/abnormal_2.sh && ./category1/abnormal_3.sh
+  cd /home/dilab_user06/project/Practical-Cloud-Security-PBL && ./category2/normal.sh && ./category2/abnormal_1.sh && ./category2/abnormal_2.sh && ./category2/abnormal_3.sh
+  cd /home/dilab_user06/project/Practical-Cloud-Security-PBL && ./category3/normal.sh && ./category3/abnormal_1.sh && ./category3/abnormal_2.sh && ./category3/abnormal_3.sh
+[install] 정리: /home/dilab_user06/project/Practical-Cloud-Security-PBL/pcs/cleanup.sh

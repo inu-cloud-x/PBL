@@ -1,0 +1,76 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "Deployment",
+  "metadata": {
+    "name": "ca",
+    "namespace": "channelguard-fabric",
+    "labels": {
+      "app.kubernetes.io/part-of": "channelguard-lab"
+    }
+  },
+  "spec": {
+    "replicas": 1,
+    "selector": {
+      "matchLabels": {
+        "app": "ca"
+      }
+    },
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "ca"
+        }
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "name": "main",
+            "image": "hyperledger/fabric-ca@sha256:1b64dc702bd400e14c8f452dedc0359b7dc06679b751b08937eb2bf2865fed40",
+            "command": [
+              "fabric-ca-server",
+              "start",
+              "-b",
+              "cg-admin:cg-test-only"
+            ],
+            "env": [
+              {
+                "name": "FABRIC_CA_HOME",
+                "value": "/data"
+              }
+            ],
+            "volumeMounts": [
+              {
+                "name": "data",
+                "mountPath": "/data"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "50m",
+                "memory": "96Mi"
+              },
+              "limits": {
+                "cpu": "2",
+                "memory": "768Mi"
+              }
+            },
+            "readinessProbe": {
+              "tcpSocket": {
+                "port": 7054
+              },
+              "periodSeconds": 2,
+              "failureThreshold": 60
+            }
+          }
+        ],
+        "volumes": [
+          {
+            "name": "data",
+            "emptyDir": {}
+          }
+        ]
+      }
+    }
+  }
+}

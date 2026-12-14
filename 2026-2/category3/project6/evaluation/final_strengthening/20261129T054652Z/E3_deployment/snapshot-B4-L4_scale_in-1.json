@@ -1,0 +1,470 @@
+{
+  "at": "2026-11-29T06:03:34.360564+00:00",
+  "configuration": "B4",
+  "scenario": "L4_scale_in",
+  "repeat": 1,
+  "cohortRunningPods": 1,
+  "protectedRunningPods": 1,
+  "coverage": 1.0,
+  "automaticallyProtectedPods": 0,
+  "unprotectedRunningPods": 0,
+  "unprotectedServingPods": 0,
+  "normalDeploymentSuccess": true,
+  "recoverySeconds": 0.36442848700062314,
+  "pods": [
+    {
+      "name": "sl-b4-1-67f75d64fb-8j9vz",
+      "uid": "c3f16acc-f5a5-4367-ae61-a3f5f2955439",
+      "phase": "Running",
+      "pod": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "annotations": {
+            "container.apparmor.security.beta.kubernetes.io/client": "localhost/kubearmor-channelguard-manual-sl-b4-1-client",
+            "kubearmor-policy": "enabled",
+            "kubearmor-visibility": "process,file,network,capabilities"
+          },
+          "creationTimestamp": "2026-11-29T06:03:04Z",
+          "generateName": "sl-b4-1-67f75d64fb-",
+          "labels": {
+            "app": "sl-b4-1",
+            "channelguard/evaluation-configuration": "B4",
+            "channelguard/evaluation-run": "20261129T054652Z",
+            "pod-template-hash": "67f75d64fb"
+          },
+          "name": "sl-b4-1-67f75d64fb-8j9vz",
+          "namespace": "channelguard-manual",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "ReplicaSet",
+              "name": "sl-b4-1-67f75d64fb",
+              "uid": "4c9fff3c-3414-4c07-8bbb-c9e019f33540"
+            }
+          ],
+          "resourceVersion": "154953954",
+          "uid": "c3f16acc-f5a5-4367-ae61-a3f5f2955439"
+        },
+        "spec": {
+          "automountServiceAccountToken": false,
+          "containers": [
+            {
+              "command": [
+                "java",
+                "-Xms64m",
+                "-Xmx384m",
+                "-cp",
+                "/runtime/classes:/runtime/lib/*",
+                "lab.channelguard.Main",
+                "serve-mode",
+                "B4"
+              ],
+              "env": [
+                {
+                  "name": "CG_DATA",
+                  "value": "/tmp"
+                },
+                {
+                  "name": "CG_ARTIFACT_DIR",
+                  "value": "/artifacts"
+                },
+                {
+                  "name": "CG_POLICY_DIR",
+                  "value": "/policy"
+                },
+                {
+                  "name": "CG_D1",
+                  "value": "true"
+                },
+                {
+                  "name": "CG_D2",
+                  "value": "true"
+                },
+                {
+                  "name": "OTEL_SDK_DISABLED",
+                  "value": "true"
+                },
+                {
+                  "name": "OTEL_TRACES_EXPORTER",
+                  "value": "none"
+                },
+                {
+                  "name": "OTEL_METRICS_EXPORTER",
+                  "value": "none"
+                },
+                {
+                  "name": "OTEL_LOGS_EXPORTER",
+                  "value": "none"
+                },
+                {
+                  "name": "POD_NAMESPACE",
+                  "valueFrom": {
+                    "fieldRef": {
+                      "apiVersion": "v1",
+                      "fieldPath": "metadata.namespace"
+                    }
+                  }
+                }
+              ],
+              "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+              "imagePullPolicy": "IfNotPresent",
+              "name": "client",
+              "readinessProbe": {
+                "failureThreshold": 30,
+                "httpGet": {
+                  "path": "/ready",
+                  "port": 8080,
+                  "scheme": "HTTP"
+                },
+                "periodSeconds": 2,
+                "successThreshold": 1,
+                "timeoutSeconds": 1
+              },
+              "resources": {
+                "limits": {
+                  "cpu": "1",
+                  "memory": "512Mi"
+                },
+                "requests": {
+                  "cpu": "100m",
+                  "memory": "128Mi"
+                }
+              },
+              "securityContext": {
+                "allowPrivilegeEscalation": false,
+                "capabilities": {
+                  "drop": [
+                    "ALL"
+                  ]
+                },
+                "readOnlyRootFilesystem": true
+              },
+              "terminationMessagePath": "/dev/termination-log",
+              "terminationMessagePolicy": "File",
+              "volumeMounts": [
+                {
+                  "mountPath": "/runtime",
+                  "name": "runtime",
+                  "readOnly": true
+                },
+                {
+                  "mountPath": "/artifacts",
+                  "name": "artifacts",
+                  "readOnly": true
+                },
+                {
+                  "mountPath": "/policy",
+                  "name": "policy",
+                  "readOnly": true
+                },
+                {
+                  "mountPath": "/identity",
+                  "name": "identity",
+                  "readOnly": true
+                },
+                {
+                  "mountPath": "/tmp",
+                  "name": "tmp"
+                }
+              ]
+            }
+          ],
+          "dnsPolicy": "ClusterFirst",
+          "enableServiceLinks": true,
+          "initContainers": [
+            {
+              "args": [
+                "cd /bundle && sha256sum -c /policy/bundle.sha256 && tar xzf client.tgz -C /runtime"
+              ],
+              "command": [
+                "/bin/sh",
+                "-ec"
+              ],
+              "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+              "imagePullPolicy": "IfNotPresent",
+              "name": "verified-bundle",
+              "resources": {
+                "limits": {
+                  "cpu": "1",
+                  "memory": "128Mi"
+                },
+                "requests": {
+                  "cpu": "50m",
+                  "memory": "32Mi"
+                }
+              },
+              "securityContext": {
+                "allowPrivilegeEscalation": false,
+                "capabilities": {
+                  "drop": [
+                    "ALL"
+                  ]
+                },
+                "readOnlyRootFilesystem": true
+              },
+              "terminationMessagePath": "/dev/termination-log",
+              "terminationMessagePolicy": "File",
+              "volumeMounts": [
+                {
+                  "mountPath": "/bundle",
+                  "name": "bundle",
+                  "readOnly": true
+                },
+                {
+                  "mountPath": "/policy",
+                  "name": "policy",
+                  "readOnly": true
+                },
+                {
+                  "mountPath": "/runtime",
+                  "name": "runtime"
+                }
+              ]
+            }
+          ],
+          "nodeName": "master",
+          "nodeSelector": {
+            "kubernetes.io/hostname": "master"
+          },
+          "preemptionPolicy": "PreemptLowerPriority",
+          "priority": 0,
+          "restartPolicy": "Always",
+          "schedulerName": "default-scheduler",
+          "securityContext": {
+            "runAsGroup": 1000,
+            "runAsNonRoot": true,
+            "runAsUser": 1000,
+            "seccompProfile": {
+              "type": "RuntimeDefault"
+            }
+          },
+          "serviceAccount": "default",
+          "serviceAccountName": "default",
+          "terminationGracePeriodSeconds": 3,
+          "tolerations": [
+            {
+              "effect": "NoSchedule",
+              "key": "node-role.kubernetes.io/control-plane",
+              "operator": "Exists"
+            },
+            {
+              "effect": "NoExecute",
+              "key": "node.kubernetes.io/not-ready",
+              "operator": "Exists",
+              "tolerationSeconds": 300
+            },
+            {
+              "effect": "NoExecute",
+              "key": "node.kubernetes.io/unreachable",
+              "operator": "Exists",
+              "tolerationSeconds": 300
+            }
+          ],
+          "volumes": [
+            {
+              "name": "bundle",
+              "persistentVolumeClaim": {
+                "claimName": "bundle",
+                "readOnly": true
+              }
+            },
+            {
+              "name": "artifacts",
+              "persistentVolumeClaim": {
+                "claimName": "artifacts",
+                "readOnly": true
+              }
+            },
+            {
+              "emptyDir": {},
+              "name": "runtime"
+            },
+            {
+              "emptyDir": {},
+              "name": "tmp"
+            },
+            {
+              "name": "policy",
+              "secret": {
+                "defaultMode": 420,
+                "secretName": "runtime-policy"
+              }
+            },
+            {
+              "name": "identity",
+              "secret": {
+                "defaultMode": 420,
+                "secretName": "client-identity"
+              }
+            }
+          ]
+        },
+        "status": {
+          "conditions": [
+            {
+              "lastProbeTime": null,
+              "lastTransitionTime": "2026-11-29T06:03:05Z",
+              "status": "True",
+              "type": "PodReadyToStartContainers"
+            },
+            {
+              "lastProbeTime": null,
+              "lastTransitionTime": "2026-11-29T06:03:06Z",
+              "status": "True",
+              "type": "Initialized"
+            },
+            {
+              "lastProbeTime": null,
+              "lastTransitionTime": "2026-11-29T06:03:16Z",
+              "status": "True",
+              "type": "Ready"
+            },
+            {
+              "lastProbeTime": null,
+              "lastTransitionTime": "2026-11-29T06:03:16Z",
+              "status": "True",
+              "type": "ContainersReady"
+            },
+            {
+              "lastProbeTime": null,
+              "lastTransitionTime": "2026-11-29T06:03:04Z",
+              "status": "True",
+              "type": "PodScheduled"
+            }
+          ],
+          "containerStatuses": [
+            {
+              "containerID": "containerd://270078ff18ae6c03e8edb16cb239ad464de2eabc61fd19a2bd4a1e53e78a697a",
+              "image": "sha256:6e3184280c2ed001f9bc8c38008bd96904c23f1c065fad808becc5ce92c0b34f",
+              "imageID": "docker.io/library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+              "lastState": {},
+              "name": "client",
+              "ready": true,
+              "restartCount": 0,
+              "started": true,
+              "state": {
+                "running": {
+                  "startedAt": "2026-11-29T06:03:06Z"
+                }
+              },
+              "volumeMounts": [
+                {
+                  "mountPath": "/runtime",
+                  "name": "runtime",
+                  "readOnly": true,
+                  "recursiveReadOnly": "Disabled"
+                },
+                {
+                  "mountPath": "/artifacts",
+                  "name": "artifacts",
+                  "readOnly": true,
+                  "recursiveReadOnly": "Disabled"
+                },
+                {
+                  "mountPath": "/policy",
+                  "name": "policy",
+                  "readOnly": true,
+                  "recursiveReadOnly": "Disabled"
+                },
+                {
+                  "mountPath": "/identity",
+                  "name": "identity",
+                  "readOnly": true,
+                  "recursiveReadOnly": "Disabled"
+                },
+                {
+                  "mountPath": "/tmp",
+                  "name": "tmp"
+                }
+              ]
+            }
+          ],
+          "hostIP": "172.16.0.104",
+          "hostIPs": [
+            {
+              "ip": "172.16.0.104"
+            }
+          ],
+          "initContainerStatuses": [
+            {
+              "containerID": "containerd://f4f42c87abb58a3e3f1ba3a737aac16d4def9cfda349a8a627ba73dadf86a20f",
+              "image": "sha256:6e3184280c2ed001f9bc8c38008bd96904c23f1c065fad808becc5ce92c0b34f",
+              "imageID": "docker.io/library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+              "lastState": {},
+              "name": "verified-bundle",
+              "ready": true,
+              "restartCount": 0,
+              "started": false,
+              "state": {
+                "terminated": {
+                  "containerID": "containerd://f4f42c87abb58a3e3f1ba3a737aac16d4def9cfda349a8a627ba73dadf86a20f",
+                  "exitCode": 0,
+                  "finishedAt": "2026-11-29T06:03:06Z",
+                  "reason": "Completed",
+                  "startedAt": "2026-11-29T06:03:05Z"
+                }
+              },
+              "volumeMounts": [
+                {
+                  "mountPath": "/bundle",
+                  "name": "bundle",
+                  "readOnly": true,
+                  "recursiveReadOnly": "Disabled"
+                },
+                {
+                  "mountPath": "/policy",
+                  "name": "policy",
+                  "readOnly": true,
+                  "recursiveReadOnly": "Disabled"
+                },
+                {
+                  "mountPath": "/runtime",
+                  "name": "runtime"
+                }
+              ]
+            }
+          ],
+          "phase": "Running",
+          "podIP": "10.0.1.150",
+          "podIPs": [
+            {
+              "ip": "10.0.1.150"
+            }
+          ],
+          "qosClass": "Burstable",
+          "startTime": "2026-11-29T06:03:04Z"
+        }
+      },
+      "autoInjected": false,
+      "serving": true,
+      "protected": true,
+      "runtime": {
+        "policy": "channelguard-fabric-2.2.26-v1",
+        "channel": "channel-a",
+        "startupMs": 7306.505281,
+        "ledger": {
+          "AppraisedValue": 100,
+          "Color": "channel-a",
+          "ID": "seed-channel-a",
+          "Owner": "owner-channel-a",
+          "Size": 5
+        },
+        "event": "PROTECTED_READY",
+        "d1": true,
+        "d2": true,
+        "filterCalls": 187
+      },
+      "actualLedger": {
+        "AppraisedValue": 100,
+        "Color": "channel-a",
+        "ID": "seed-channel-a",
+        "Owner": "owner-channel-a",
+        "Size": 5
+      },
+      "startupLog": "CG_RESULT {\"policy\":\"channelguard-fabric-2.2.26-v1\",\"channel\":\"channel-a\",\"startupMs\":7306.505281,\"ledger\":{\"AppraisedValue\":100,\"Color\":\"channel-a\",\"ID\":\"seed-channel-a\",\"Owner\":\"owner-channel-a\",\"Size\":5},\"event\":\"PROTECTED_READY\",\"d1\":true,\"d2\":true,\"filterCalls\":187}\n"
+    }
+  ]
+}

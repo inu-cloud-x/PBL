@@ -1,0 +1,5 @@
+[PCS:chain 1/3] discovery: id, uname, printenv, 자격증명 경로 확인
+[PCS:chain 2/3] credential_access: ServiceAccount 토큰 읽기 (head)
+[PCS:chain 3/3] execution: /tmp 에 숨김 파일 drop -> chmod -> 직접 실행 -> 삭제
+No malware or outbound connection was created.
+Falco: kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix --since=10m | grep -E 'PBL_EVENT|PCS_EVENT'

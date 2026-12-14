@@ -1,0 +1,57 @@
+{
+  "scenario": "rolling-update",
+  "configuration": "B4",
+  "runningTargetPods": 2,
+  "protectedPods": 2,
+  "coverage": 1.0,
+  "automaticallyProtectedPods": 0,
+  "unprotectedServingPods": 0,
+  "rows": [
+    {
+      "pod": "asset-client-674f874f69-7hcng",
+      "uid": "b67cf960-32f1-42c2-89ff-2a775af3aa72",
+      "automaticallyInjected": false,
+      "runtime": {
+        "d2": true,
+        "d1": true,
+        "event": "PROTECTED_READY",
+        "ledger": {
+          "AppraisedValue": 100,
+          "Color": "channel-a",
+          "ID": "seed-channel-a",
+          "Owner": "owner-channel-a",
+          "Size": 5
+        },
+        "startupMs": 7719.026281,
+        "channel": "channel-a",
+        "policy": "channelguard-fabric-2.2.26-v1",
+        "filterCalls": 187
+      },
+      "serving": true,
+      "protected": true
+    },
+    {
+      "pod": "asset-client-674f874f69-g6j8w",
+      "uid": "594ad7b7-0594-4e1d-a04d-59284b14a3db",
+      "automaticallyInjected": false,
+      "runtime": {
+        "d1": true,
+        "event": "PROTECTED_READY",
+        "ledger": {
+          "AppraisedValue": 100,
+          "Color": "channel-a",
+          "ID": "seed-channel-a",
+          "Owner": "owner-channel-a",
+          "Size": 5
+        },
+        "startupMs": 7698.346033,
+        "channel": "channel-a",
+        "policy": "channelguard-fabric-2.2.26-v1",
+        "filterCalls": 187,
+        "d2": true
+      },
+      "serving": true,
+      "protected": true
+    }
+  ]
+}

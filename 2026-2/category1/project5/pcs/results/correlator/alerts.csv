@@ -1,0 +1,152 @@
+pod,namespace,grade,max_score,stages,first_seen,last_seen,n_events,rules
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:46:11.022Z,2026-11-14T06:46:21.028Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,execution,2026-11-14T06:46:16.992Z,2026-11-14T06:46:16.993Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T06:46:15.782Z,2026-11-14T06:46:15.800Z,7,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:47:21.065Z,2026-11-14T06:47:31.071Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,discovery,2026-11-14T06:47:26.284Z,2026-11-14T06:47:26.339Z,5,PCS Credential Path Probing;PCS Credential Search
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:48:31.108Z,2026-11-14T06:48:36.111Z,2,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,9.0,discovery;credential_access,2026-11-14T06:48:33.369Z,2026-11-14T06:48:34.570Z,2,PCS Credential File Read;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:49:36.148Z,2026-11-14T06:49:46.154Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T06:49:41.671Z,2026-11-14T06:49:41.698Z,8,PCS Recon Command in App Container
+db-6db76974b5-xjrgb,pbl-security,INFO,1.0,discovery,2026-11-14T06:49:42.897Z,2026-11-14T06:49:42.900Z,2,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:50:46.192Z,2026-11-14T06:52:01.238Z,6,PCS Credential File Read by App
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:53:01.275Z,2026-11-14T06:54:46.339Z,12,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,INFO,2.0,discovery,2026-11-14T06:47:25.074Z,2026-11-14T06:47:25.080Z,3,PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:55:46.376Z,2026-11-14T06:55:51.379Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T06:55:49.246Z,2026-11-14T06:55:49.246Z,1,PCS Credential File Read
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T06:50:49.914Z,2026-11-14T06:50:49.921Z,4,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:56:51.415Z,2026-11-14T06:57:01.422Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T06:56:57.331Z,2026-11-14T06:56:57.337Z,4,PCS Credential File Read
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:58:01.459Z,2026-11-14T06:58:06.463Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,INFO,3.0,discovery,2026-11-14T06:58:05.750Z,2026-11-14T06:58:05.762Z,5,PCS Environment Discovery;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T06:59:06.498Z,2026-11-14T06:59:26.510Z,5,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,ATTACK,23.0,discovery;credential_access;execution,2026-11-14T06:59:11.776Z,2026-11-14T06:59:22.175Z,12,PCS Chmod in Writable Path;PCS Credential File Read;PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:00:26.547Z,2026-11-14T07:00:31.550Z,2,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T06:56:58.552Z,2026-11-14T06:56:58.750Z,2,PCS Credential File Read
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:01:31.587Z,2026-11-14T07:01:41.593Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,discovery,2026-11-14T07:00:30.177Z,2026-11-14T07:00:30.183Z,8,PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:02:41.628Z,2026-11-14T07:02:46.631Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,discovery,2026-11-14T07:02:45.005Z,2026-11-14T07:02:45.011Z,8,PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T07:01:37.137Z,2026-11-14T07:01:37.139Z,2,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:03:46.667Z,2026-11-14T07:03:56.674Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T07:03:53.095Z,2026-11-14T07:03:53.100Z,4,PCS Credential File Read
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:04:56.710Z,2026-11-14T07:05:16.722Z,5,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,ATTACK,23.0,discovery;credential_access;execution,2026-11-14T07:05:01.486Z,2026-11-14T07:05:11.896Z,12,PCS Chmod in Writable Path;PCS Credential File Read;PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:06:16.759Z,2026-11-14T07:06:21.762Z,2,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T07:03:54.316Z,2026-11-14T07:03:54.520Z,2,PCS Credential File Read
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:07:21.799Z,2026-11-14T07:07:31.806Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,9.0,discovery;credential_access,2026-11-14T07:07:26.930Z,2026-11-14T07:07:28.124Z,2,PCS Credential File Read;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:08:31.842Z,2026-11-14T07:08:36.846Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T07:06:19.913Z,2026-11-14T07:06:19.913Z,1,PCS Credential File Read
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T07:08:35.127Z,2026-11-14T07:08:35.130Z,2,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:09:36.882Z,2026-11-14T07:09:46.888Z,3,PCS Credential File Read by App
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:10:46.925Z,2026-11-14T07:11:01.933Z,4,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,discovery,2026-11-14T07:09:43.872Z,2026-11-14T07:09:43.927Z,5,PCS Credential Path Probing;PCS Credential Search
+db-6db76974b5-xjrgb,pbl-security,ATTACK,11.0,discovery;credential_access,2026-11-14T06:51:57.883Z,2026-11-14T06:51:57.969Z,10,PCS Credential File Read;PCS Credential Path Probing;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:12:01.970Z,2026-11-14T07:12:06.973Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,INFO,2.0,discovery,2026-11-14T07:09:42.645Z,2026-11-14T07:09:42.652Z,3,PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:13:07.010Z,2026-11-14T07:14:47.072Z,11,PCS Credential File Read by App
+db-6db76974b5-xjrgb,pbl-security,INFO,1.0,discovery,2026-11-14T07:12:05.121Z,2026-11-14T07:12:05.124Z,2,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:15:47.109Z,2026-11-14T07:15:52.112Z,2,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T07:12:03.889Z,2026-11-14T07:12:03.915Z,8,PCS Recon Command in App Container
+backend-675ff9dbd8-dr47h,pbl-security,INFO,3.0,discovery,2026-11-14T07:13:12.122Z,2026-11-14T07:13:12.133Z,5,PCS Environment Discovery;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:16:52.149Z,2026-11-14T07:17:02.155Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T07:16:57.509Z,2026-11-14T07:16:57.525Z,7,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:18:02.192Z,2026-11-14T07:18:07.195Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,execution,2026-11-14T07:16:58.724Z,2026-11-14T07:16:58.725Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:19:07.231Z,2026-11-14T07:19:17.238Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,INFO,3.0,discovery,2026-11-14T07:19:13.217Z,2026-11-14T07:19:13.229Z,5,PCS Environment Discovery;PCS Recon Command in App Container
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T07:18:05.731Z,2026-11-14T07:18:05.737Z,4,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:20:17.274Z,2026-11-14T07:20:27.279Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,discovery,2026-11-14T07:20:21.575Z,2026-11-14T07:20:21.626Z,5,PCS Credential Path Probing;PCS Credential Search
+backend-675ff9dbd8-dr47h,pbl-security,INFO,2.0,discovery,2026-11-14T07:20:20.355Z,2026-11-14T07:20:20.361Z,3,PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:21:27.316Z,2026-11-14T07:21:32.319Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,execution,2026-11-14T07:21:29.969Z,2026-11-14T07:21:29.971Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:22:32.357Z,2026-11-14T07:22:52.370Z,5,PCS Credential File Read by App
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:23:52.406Z,2026-11-14T07:24:02.412Z,3,PCS Credential File Read by App
+db-6db76974b5-xjrgb,pbl-security,ATTACK,11.0,discovery;credential_access,2026-11-14T07:15:50.235Z,2026-11-14T07:15:50.324Z,10,PCS Credential File Read;PCS Credential Path Probing;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:25:02.449Z,2026-11-14T07:25:12.455Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T07:21:28.764Z,2026-11-14T07:21:28.780Z,7,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:26:12.492Z,2026-11-14T07:26:17.495Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,ATTACK,23.0,discovery;credential_access;execution,2026-11-14T07:22:36.981Z,2026-11-14T07:22:47.405Z,12,PCS Chmod in Writable Path;PCS Credential File Read;PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:27:17.532Z,2026-11-14T07:27:27.538Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T07:26:15.735Z,2026-11-14T07:26:15.737Z,2,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:28:27.574Z,2026-11-14T07:28:37.580Z,3,PCS Credential File Read by App
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:29:37.616Z,2026-11-14T07:30:07.634Z,7,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,9.0,discovery;credential_access,2026-11-14T07:28:30.120Z,2026-11-14T07:28:31.322Z,2,PCS Credential File Read;PCS Environment Discovery
+db-6db76974b5-xjrgb,pbl-security,ATTACK,11.0,discovery;credential_access,2026-11-14T07:25:08.661Z,2026-11-14T07:25:08.739Z,10,PCS Credential File Read;PCS Credential Path Probing;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:31:07.671Z,2026-11-14T07:31:12.674Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T07:27:23.098Z,2026-11-14T07:27:23.098Z,1,PCS Credential File Read
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T07:31:09.454Z,2026-11-14T07:31:09.480Z,8,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:32:12.711Z,2026-11-14T07:32:22.717Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T07:32:20.033Z,2026-11-14T07:32:20.237Z,2,PCS Credential File Read
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:33:22.752Z,2026-11-14T07:33:32.758Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T07:32:18.838Z,2026-11-14T07:32:18.844Z,4,PCS Credential File Read
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:34:32.795Z,2026-11-14T07:34:37.798Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,discovery,2026-11-14T07:34:35.262Z,2026-11-14T07:34:35.269Z,8,PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T07:33:27.223Z,2026-11-14T07:33:27.229Z,4,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:35:37.835Z,2026-11-14T07:35:47.841Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T07:35:45.047Z,2026-11-14T07:35:45.245Z,2,PCS Credential File Read
+db-6db76974b5-xjrgb,pbl-security,INFO,1.0,discovery,2026-11-14T07:31:10.681Z,2026-11-14T07:31:10.684Z,2,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:36:47.877Z,2026-11-14T07:36:57.883Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T07:36:52.354Z,2026-11-14T07:36:52.378Z,8,PCS Recon Command in App Container
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T07:35:43.832Z,2026-11-14T07:35:43.838Z,4,PCS Credential File Read
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:37:57.920Z,2026-11-14T07:38:07.926Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,execution,2026-11-14T07:38:01.938Z,2026-11-14T07:38:01.939Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:39:07.962Z,2026-11-14T07:39:12.966Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T07:39:09.924Z,2026-11-14T07:39:09.924Z,1,PCS Credential File Read
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:40:13.003Z,2026-11-14T07:40:33.016Z,5,PCS Credential File Read by App
+db-6db76974b5-xjrgb,pbl-security,INFO,1.0,discovery,2026-11-14T07:36:53.580Z,2026-11-14T07:36:53.583Z,2,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:41:33.053Z,2026-11-14T07:41:38.056Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,ATTACK,23.0,discovery;credential_access;execution,2026-11-14T07:40:16.947Z,2026-11-14T07:40:27.337Z,12,PCS Chmod in Writable Path;PCS Credential File Read;PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:42:38.092Z,2026-11-14T07:42:48.099Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,discovery,2026-11-14T07:42:43.491Z,2026-11-14T07:42:43.497Z,8,PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:43:48.136Z,2026-11-14T07:43:53.139Z,2,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T07:38:00.722Z,2026-11-14T07:38:00.738Z,7,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:44:53.175Z,2026-11-14T07:46:13.222Z,7,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,INFO,3.0,discovery,2026-11-14T07:43:50.509Z,2026-11-14T07:43:50.520Z,5,PCS Environment Discovery;PCS Recon Command in App Container
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,9.0,discovery;credential_access,2026-11-14T07:46:09.270Z,2026-11-14T07:46:10.482Z,2,PCS Credential File Read;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:47:13.255Z,2026-11-14T07:47:23.261Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,discovery,2026-11-14T07:47:19.800Z,2026-11-14T07:47:19.855Z,5,PCS Credential Path Probing;PCS Credential Search
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:48:23.293Z,2026-11-14T07:48:28.296Z,2,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T07:48:26.847Z,2026-11-14T07:48:26.850Z,2,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:49:28.331Z,2026-11-14T07:49:38.337Z,3,PCS Credential File Read by App
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:50:38.373Z,2026-11-14T07:51:08.390Z,7,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,INFO,2.0,discovery,2026-11-14T07:47:18.596Z,2026-11-14T07:47:18.602Z,3,PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:52:08.426Z,2026-11-14T07:52:13.429Z,2,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,INFO,3.0,discovery,2026-11-14T07:52:11.771Z,2026-11-14T07:52:11.782Z,5,PCS Environment Discovery;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:53:13.463Z,2026-11-14T07:53:33.475Z,5,PCS Credential File Read by App
+db-6db76974b5-xjrgb,pbl-security,ATTACK,11.0,discovery;credential_access,2026-11-14T07:41:35.375Z,2026-11-14T07:41:35.459Z,10,PCS Credential File Read;PCS Credential Path Probing;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:54:33.512Z,2026-11-14T07:54:38.515Z,2,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T07:49:33.252Z,2026-11-14T07:49:33.256Z,4,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:55:38.551Z,2026-11-14T07:55:48.556Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T07:55:43.265Z,2026-11-14T07:55:43.268Z,2,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:56:48.592Z,2026-11-14T07:56:53.595Z,2,PCS Credential File Read by App
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:57:53.631Z,2026-11-14T07:58:08.639Z,4,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,ATTACK,23.0,discovery;credential_access;execution,2026-11-14T07:53:17.779Z,2026-11-14T07:53:28.172Z,12,PCS Chmod in Writable Path;PCS Credential File Read;PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery;PCS Exec From Writable Path;PCS Recon Command in App Container
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,9.0,discovery;credential_access,2026-11-14T07:56:49.639Z,2026-11-14T07:56:50.849Z,2,PCS Credential File Read;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T07:59:08.676Z,2026-11-14T07:59:18.682Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,INFO,2.0,discovery,2026-11-14T07:59:11.787Z,2026-11-14T07:59:11.793Z,3,PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T08:00:18.718Z,2026-11-14T08:00:23.721Z,2,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,discovery,2026-11-14T07:59:12.988Z,2026-11-14T07:59:13.046Z,5,PCS Credential Path Probing;PCS Credential Search
+db-6db76974b5-xjrgb,pbl-security,ATTACK,11.0,discovery;credential_access,2026-11-14T07:54:36.159Z,2026-11-14T07:54:36.251Z,10,PCS Credential File Read;PCS Credential Path Probing;PCS Environment Discovery
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T08:01:23.757Z,2026-11-14T08:01:33.764Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,discovery,2026-11-14T08:00:21.051Z,2026-11-14T08:00:21.058Z,8,PCS Credential Path Probing;PCS Credential Search;PCS Environment Discovery
+frontend-8686cd79f6-tmtkk,pbl-security,INFO,1.0,discovery,2026-11-14T08:01:28.197Z,2026-11-14T08:01:28.224Z,8,PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T08:02:33.801Z,2026-11-14T08:02:43.807Z,3,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T08:02:38.720Z,2026-11-14T08:02:38.923Z,2,PCS Credential File Read
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T08:02:37.511Z,2026-11-14T08:02:37.517Z,4,PCS Credential File Read
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T08:03:43.844Z,2026-11-14T08:03:48.847Z,2,PCS Credential File Read by App
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T08:03:46.034Z,2026-11-14T08:03:46.050Z,7,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T08:04:48.884Z,2026-11-14T08:04:58.890Z,3,PCS Credential File Read by App
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T08:05:58.927Z,2026-11-14T08:06:28.946Z,7,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,6.0,execution,2026-11-14T08:03:47.250Z,2026-11-14T08:03:47.251Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+pcs-init-script-app-79485fdf94-44xlt,pbl-security,INFO,3.0,execution,2026-11-14T06:53:05.886Z,2026-11-14T06:53:05.887Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+pcs-init-script-app-5cf85465d-t4hqk,pbl-security,INFO,3.0,execution,2026-11-14T07:10:51.860Z,2026-11-14T07:10:51.861Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+pcs-init-script-app-7d4db98d96-bjzck,pbl-security,INFO,3.0,execution,2026-11-14T07:23:55.357Z,2026-11-14T07:23:55.358Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+pcs-init-script-app-79f58bdfb9-brlpk,pbl-security,INFO,3.0,execution,2026-11-14T07:44:57.421Z,2026-11-14T07:44:57.422Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+pcs-init-script-app-7567cf96b8-mzzh9,pbl-security,INFO,3.0,execution,2026-11-14T07:57:58.718Z,2026-11-14T07:57:58.719Z,2,PCS Chmod in Writable Path;PCS Exec From Writable Path
+db-6db76974b5-xjrgb,pbl-security,INFO,1.0,discovery,2026-11-14T08:01:29.415Z,2026-11-14T08:01:29.417Z,2,PCS Recon Command in App Container
+frontend-8686cd79f6-tmtkk,pbl-security,ATTACK,10.0,discovery;execution,2026-11-14T08:04:54.277Z,2026-11-14T08:04:54.283Z,4,PCS Chmod in Writable Path;PCS Exec From Writable Path;PCS Recon Command in App Container
+pcs-legit-sa-reader-695955964b-hdr94,pbl-security,INFO,2.0,credential_access,2026-11-14T08:07:28.983Z,2026-11-14T08:07:38.989Z,3,PCS Credential File Read by App
+backend-675ff9dbd8-dr47h,pbl-security,SUSPICIOUS,4.0,credential_access,2026-11-14T08:07:33.363Z,2026-11-14T08:07:33.363Z,1,PCS Credential File Read

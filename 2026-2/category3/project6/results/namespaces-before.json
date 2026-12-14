@@ -1,0 +1,276 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2025-02-26T07:48:06Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "default"
+                },
+                "name": "default",
+                "resourceVersion": "64",
+                "uid": "93c0a2ed-05b2-4b95-8519-249b1b09b51a"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2025-09-22T02:16:51Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "falco",
+                    "name": "falco"
+                },
+                "name": "falco",
+                "resourceVersion": "21424582",
+                "uid": "e9bf3bdf-f875-4cc8-98ba-3913cbd1d6dc"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2025-02-26T08:59:03Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "istio-system"
+                },
+                "name": "istio-system",
+                "resourceVersion": "6984",
+                "uid": "21f89154-c0b8-4d34-a07f-21d56d2092af"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Namespace\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/name\":\"knative-eventing\",\"app.kubernetes.io/version\":\"1.17.2\"},\"name\":\"knative-eventing\"}}\n"
+                },
+                "creationTimestamp": "2025-02-26T09:05:44Z",
+                "labels": {
+                    "app.kubernetes.io/name": "knative-eventing",
+                    "app.kubernetes.io/version": "1.17.2",
+                    "kubernetes.io/metadata.name": "knative-eventing"
+                },
+                "name": "knative-eventing",
+                "resourceVersion": "9119",
+                "uid": "a23302ad-768f-49a9-a94a-6123fa35ac1a"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Namespace\",\"metadata\":{\"annotations\":{},\"name\":\"knative-serving\"}}\n"
+                },
+                "creationTimestamp": "2025-02-26T08:57:35Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "knative-serving"
+                },
+                "name": "knative-serving",
+                "resourceVersion": "22707337",
+                "uid": "9a019af7-07ad-4ae2-a358-b7b59a078dde"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2025-09-22T02:00:50Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "knative-test"
+                },
+                "name": "knative-test",
+                "resourceVersion": "21418025",
+                "uid": "a0875555-923c-45ae-98cb-38ed9a59e145"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2025-02-26T07:48:06Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "kube-node-lease"
+                },
+                "name": "kube-node-lease",
+                "resourceVersion": "65",
+                "uid": "572a51e6-9427-42eb-9127-d4cb8764ae52"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2025-02-26T07:48:05Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "kube-public"
+                },
+                "name": "kube-public",
+                "resourceVersion": "63",
+                "uid": "2797326e-fe65-4f36-8d06-1a8129e4cc51"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2025-02-26T07:48:05Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "kube-system"
+                },
+                "name": "kube-system",
+                "resourceVersion": "5",
+                "uid": "9e99824a-b077-4331-b9f0-07e40f03dafb"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2025-09-22T02:55:51Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "kubearmor",
+                    "name": "kubearmor"
+                },
+                "name": "kubearmor",
+                "resourceVersion": "21441341",
+                "uid": "2881de11-e12a-43a0-bd17-20b7c41d4f31"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T04:25:31Z",
+                "labels": {
+                    "app.kubernetes.io/part-of": "task-integrity-lab",
+                    "istio-injection": "disabled",
+                    "kubernetes.io/metadata.name": "task-integrity-lab",
+                    "pod-security.kubernetes.io/enforce": "restricted",
+                    "pod-security.kubernetes.io/enforce-version": "v1.32"
+                },
+                "name": "task-integrity-lab",
+                "resourceVersion": "154911810",
+                "uid": "ddfce715-4c42-44f2-a454-ea178cebe661"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Namespace",
+            "metadata": {
+                "creationTimestamp": "2025-09-22T02:16:57Z",
+                "labels": {
+                    "kubernetes.io/metadata.name": "tetragon",
+                    "name": "tetragon"
+                },
+                "name": "tetragon",
+                "resourceVersion": "21424712",
+                "uid": "05ec4fbe-12c7-47e3-ac76-9211788fde0d"
+            },
+            "spec": {
+                "finalizers": [
+                    "kubernetes"
+                ]
+            },
+            "status": {
+                "phase": "Active"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

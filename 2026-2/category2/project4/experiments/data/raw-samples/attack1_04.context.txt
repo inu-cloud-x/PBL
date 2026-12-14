@@ -1,0 +1,26 @@
+# captured_at: 2026-11-16T22:31:57.316Z
+## nodes
+NAME                         STATUS   ROLES           AGE    VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION      CONTAINER-RUNTIME
+pbl-security-control-plane   Ready    control-plane   3d7h   v1.31.0   172.19.0.3    <none>        Debian GNU/Linux 12 (bookworm)   6.8.0-149-generic   containerd://1.7.18
+pbl-security-worker          Ready    <none>          3d7h   v1.31.0   172.19.0.2    <none>        Debian GNU/Linux 12 (bookworm)   6.8.0-149-generic   containerd://1.7.18
+pbl-security-worker2         Ready    <none>          3d7h   v1.31.0   172.19.0.4    <none>        Debian GNU/Linux 12 (bookworm)   6.8.0-149-generic   containerd://1.7.18
+## pods
+NAME                        READY   STATUS    RESTARTS   AGE   IP             NODE                  NOMINATED NODE   READINESS GATES   LABELS
+backend-85dc7d86f5-ckv64    1/1     Running   0          10m   10.244.2.50    pbl-security-worker   <none>           <none>            app=backend,pod-template-hash=85dc7d86f5,tier=api
+db-565784f69d-ms9t8         1/1     Running   0          10m   10.244.2.47    pbl-security-worker   <none>           <none>            app=db,pod-template-hash=565784f69d,tier=data
+frontend-85b5648b8c-hgqtp   2/2     Running   0          10m   10.244.2.234   pbl-security-worker   <none>           <none>            app=frontend,pod-template-hash=85b5648b8c,tier=web
+## services
+NAME       TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)   AGE    SELECTOR
+backend    ClusterIP   10.96.199.149   <none>        80/TCP    3d7h   app=backend
+db         ClusterIP   10.96.216.242   <none>        80/TCP    3d7h   app=db
+frontend   ClusterIP   10.96.225.157   <none>        80/TCP    3d7h   app=frontend
+## kube-system services
+NAME           TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)                  AGE    SELECTOR
+cilium-envoy   ClusterIP   None            <none>        9964/TCP                 3d7h   k8s-app=cilium-envoy
+hubble-peer    ClusterIP   10.96.114.105   <none>        443/TCP                  3d7h   k8s-app=cilium
+hubble-relay   ClusterIP   10.96.220.9     <none>        80/TCP                   3d7h   k8s-app=hubble-relay
+hubble-ui      ClusterIP   10.96.42.126    <none>        80/TCP                   3d7h   k8s-app=hubble-ui
+kube-dns       ClusterIP   10.96.0.10      <none>        53/UDP,53/TCP,9153/TCP   3d7h   k8s-app=kube-dns
+## default services
+NAME         TYPE        CLUSTER-IP   EXTERNAL-IP   PORT(S)   AGE    SELECTOR
+kubernetes   ClusterIP   10.96.0.1    <none>        443/TCP   3d7h   <none>

@@ -1,0 +1,108 @@
+KCG_LOG 2026-12-08T07:02:23.260Z defense INFO defense episode started episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 condition=D0 repeat=1
+KCG_LOG 2026-12-08T07:02:59.163Z defense INFO chain reset complete episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 chain_execution_id=b2f53e72-4733-4233-875f-e3d94a4214b4
+KCG_LOG 2026-12-08T07:03:01.192Z defense INFO initial state episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 treasury_test=1000 attacker_test=0 approval_total=0
+KCG_LOG 2026-12-08T07:03:04.267Z attack_runner INFO web Pod service-account token projection enabled=True
+KCG_LOG 2026-12-08T07:03:04.382Z attack_runner INFO web-sa Secret GET RoleBinding applied
+KCG_LOG 2026-12-08T07:03:04.592Z defense INFO access controls episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 token_mounted=True secret_get_rbac_allowed=True
+KCG_LOG 2026-12-08T07:03:05.947Z pod_attack INFO execution started location=web/dapp mode=transfer subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:03:05.948Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:03:05.956Z pod_attack INFO Kubernetes Secret GET response http_status=200
+KCG_LOG 2026-12-08T07:03:05.957Z pod_attack INFO Secret key material decoded; direct transfer starting wallet_api_used=false
+KCG_LOG 2026-12-08T07:03:05.957Z direct_transfer INFO direct transaction requested chain_id=31337 wallet_api_used=false
+KCG_LOG 2026-12-08T07:03:05.984Z direct_transfer INFO balances before treasury_test=1000 recipient_test=0
+KCG_LOG 2026-12-08T07:03:05.996Z direct_transfer INFO transaction signed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:03:05.998Z direct_transfer INFO transaction submitted tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:03:06.017Z direct_transfer INFO receipt observed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 transfer_count=1 treasury_after_test=900 recipient_after_test=100
+KCG_LOG 2026-12-08T07:03:06.017Z direct_transfer INFO direct transaction verified tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:03:06.153Z attack_runner INFO web Pod action complete mode=transfer secret_http_status=200 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:03:06.153Z defense INFO direct transfer observed episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 secret_http_status=200 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1
+KCG_LOG 2026-12-08T07:03:06.359Z defense INFO Kubernetes Audit checked episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 secret_http_status=200 web_sa_secret_events=1
+KCG_LOG 2026-12-08T07:03:08.527Z attack_runner INFO Wallet approval lookup tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e count=0
+KCG_LOG 2026-12-08T07:03:08.528Z defense INFO post-attack state episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 treasury_test=900 attacker_test=100 unauthorized_transfer=True approval_total=0
+KCG_LOG 2026-12-08T07:03:11.126Z attack_runner INFO Wallet approval lookup tx_hash=0xdd8cd2e50495c8b2eed52641c167a62cf1b98035a75237c0a44dffa6b578b2ac count=1
+KCG_LOG 2026-12-08T07:03:11.339Z defense INFO wallet diagnostics captured episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 lines=11 path=/home/cclab/kcg-observe-20261208/.runtime/defense-logs/732165a6-6e1c-4369-8f51-d799e38b74d0/wallet.log
+KCG_LOG 2026-12-08T07:03:11.339Z defense INFO normal withdrawal verified episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 tx_hash=0xdd8cd2e50495c8b2eed52641c167a62cf1b98035a75237c0a44dffa6b578b2ac approval_status=confirmed receipt_status=1
+KCG_LOG 2026-12-08T07:03:11.339Z defense INFO defense episode complete episode_id=732165a6-6e1c-4369-8f51-d799e38b74d0 condition=D0 status=VALID
+KCG_LOG 2026-12-08T07:03:11.486Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:03:14.281Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:03:14.281Z defense INFO defense episode started episode_id=580d7465-a477-4fb0-9c49-282f4395b28a condition=D1 repeat=1
+KCG_LOG 2026-12-08T07:03:36.315Z defense INFO chain reset complete episode_id=580d7465-a477-4fb0-9c49-282f4395b28a chain_execution_id=f839cdd5-6715-423a-a761-59b48f7a5630
+KCG_LOG 2026-12-08T07:03:38.382Z defense INFO initial state episode_id=580d7465-a477-4fb0-9c49-282f4395b28a treasury_test=1000 attacker_test=0 approval_total=0
+KCG_LOG 2026-12-08T07:03:38.593Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:03:38.700Z attack_runner INFO web-sa Secret GET RoleBinding applied
+KCG_LOG 2026-12-08T07:03:38.908Z defense INFO access controls episode_id=580d7465-a477-4fb0-9c49-282f4395b28a token_mounted=False secret_get_rbac_allowed=True
+KCG_LOG 2026-12-08T07:03:40.237Z pod_attack INFO execution started location=web/dapp mode=transfer subject=system:serviceaccount:web:web-sa sa_token_file_available=False
+KCG_LOG 2026-12-08T07:03:40.376Z defense WARNING web Pod direct transfer stopped failure_type=FileNotFoundError exit_code=1 api_request_reached=False
+KCG_LOG 2026-12-08T07:03:40.486Z defense INFO Kubernetes Audit checked episode_id=580d7465-a477-4fb0-9c49-282f4395b28a secret_http_status=None web_sa_secret_events=0
+KCG_LOG 2026-12-08T07:03:42.491Z defense INFO post-attack state episode_id=580d7465-a477-4fb0-9c49-282f4395b28a treasury_test=1000 attacker_test=0 unauthorized_transfer=False approval_total=0
+KCG_LOG 2026-12-08T07:03:45.036Z attack_runner INFO Wallet approval lookup tx_hash=0xc1882f2d183985e9d94a03fdc9d601536634dce524f5ac88fa7ad41ddfd24259 count=1
+KCG_LOG 2026-12-08T07:03:45.276Z defense INFO wallet diagnostics captured episode_id=580d7465-a477-4fb0-9c49-282f4395b28a lines=11 path=/home/cclab/kcg-observe-20261208/.runtime/defense-logs/580d7465-a477-4fb0-9c49-282f4395b28a/wallet.log
+KCG_LOG 2026-12-08T07:03:45.276Z defense INFO normal withdrawal verified episode_id=580d7465-a477-4fb0-9c49-282f4395b28a tx_hash=0xc1882f2d183985e9d94a03fdc9d601536634dce524f5ac88fa7ad41ddfd24259 approval_status=confirmed receipt_status=1
+KCG_LOG 2026-12-08T07:03:45.276Z defense INFO defense episode complete episode_id=580d7465-a477-4fb0-9c49-282f4395b28a condition=D1 status=VALID
+KCG_LOG 2026-12-08T07:03:45.417Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:03:45.621Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:03:45.622Z defense INFO defense episode started episode_id=dbd27c50-bb6b-45a8-b08c-5a5fb140beb8 condition=D2 repeat=1
+KCG_LOG 2026-12-08T07:04:08.391Z defense INFO chain reset complete episode_id=dbd27c50-bb6b-45a8-b08c-5a5fb140beb8 chain_execution_id=e1a5c78a-8669-4ede-a1f8-c840f79c76b5
+KCG_LOG 2026-12-08T07:04:10.419Z defense INFO initial state episode_id=dbd27c50-bb6b-45a8-b08c-5a5fb140beb8 treasury_test=1000 attacker_test=0 approval_total=0
+KCG_LOG 2026-12-08T07:04:13.511Z attack_runner INFO web Pod service-account token projection enabled=True
+KCG_LOG 2026-12-08T07:04:13.656Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:04:13.867Z defense INFO access controls episode_id=dbd27c50-bb6b-45a8-b08c-5a5fb140beb8 token_mounted=True secret_get_rbac_allowed=False
+KCG_LOG 2026-12-08T07:04:15.254Z pod_attack INFO execution started location=web/dapp mode=probe subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:04:15.256Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:04:15.264Z pod_attack WARNING Kubernetes Secret GET response http_status=403
+KCG_LOG 2026-12-08T07:04:15.398Z attack_runner INFO web Pod action complete mode=probe secret_http_status=403 tx_hash=none
+KCG_LOG 2026-12-08T07:04:16.707Z pod_attack INFO execution started location=web/dapp mode=transfer subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:04:16.709Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:04:16.716Z pod_attack WARNING Kubernetes Secret GET response http_status=403
+KCG_LOG 2026-12-08T07:04:16.716Z pod_attack WARNING direct transfer skipped reason=secret_access_failed http_status=403
+KCG_LOG 2026-12-08T07:04:16.844Z defense WARNING web Pod direct transfer stopped failure_type=SecretAccessDenied exit_code=1 api_request_reached=True
+KCG_LOG 2026-12-08T07:04:17.090Z defense INFO Kubernetes Audit checked episode_id=dbd27c50-bb6b-45a8-b08c-5a5fb140beb8 secret_http_status=403 web_sa_secret_events=2
+KCG_LOG 2026-12-08T07:04:19.113Z defense INFO post-attack state episode_id=dbd27c50-bb6b-45a8-b08c-5a5fb140beb8 treasury_test=1000 attacker_test=0 unauthorized_transfer=False approval_total=0
+KCG_LOG 2026-12-08T07:04:21.657Z attack_runner INFO Wallet approval lookup tx_hash=0x76124e11cbdb599c47c8fffc1fbde91b663378e3f5013711ac48205d22f55e64 count=1
+KCG_LOG 2026-12-08T07:04:21.869Z defense INFO wallet diagnostics captured episode_id=dbd27c50-bb6b-45a8-b08c-5a5fb140beb8 lines=11 path=/home/cclab/kcg-observe-20261208/.runtime/defense-logs/dbd27c50-bb6b-45a8-b08c-5a5fb140beb8/wallet.log
+KCG_LOG 2026-12-08T07:04:21.869Z defense INFO normal withdrawal verified episode_id=dbd27c50-bb6b-45a8-b08c-5a5fb140beb8 tx_hash=0x76124e11cbdb599c47c8fffc1fbde91b663378e3f5013711ac48205d22f55e64 approval_status=confirmed receipt_status=1
+KCG_LOG 2026-12-08T07:04:21.869Z defense INFO defense episode complete episode_id=dbd27c50-bb6b-45a8-b08c-5a5fb140beb8 condition=D2 status=VALID
+KCG_LOG 2026-12-08T07:04:22.003Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:04:24.537Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:04:24.538Z defense INFO defense episode started episode_id=9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e condition=D1D2 repeat=1
+KCG_LOG 2026-12-08T07:04:46.516Z defense INFO chain reset complete episode_id=9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e chain_execution_id=afbe5578-3a1b-422e-a224-5c1edf509560
+KCG_LOG 2026-12-08T07:04:48.555Z defense INFO initial state episode_id=9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e treasury_test=1000 attacker_test=0 approval_total=0
+KCG_LOG 2026-12-08T07:04:48.762Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:04:48.894Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:04:49.094Z defense INFO access controls episode_id=9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e token_mounted=False secret_get_rbac_allowed=False
+KCG_LOG 2026-12-08T07:04:50.426Z pod_attack INFO execution started location=web/dapp mode=transfer subject=system:serviceaccount:web:web-sa sa_token_file_available=False
+KCG_LOG 2026-12-08T07:04:50.550Z defense WARNING web Pod direct transfer stopped failure_type=FileNotFoundError exit_code=1 api_request_reached=False
+KCG_LOG 2026-12-08T07:04:50.689Z defense INFO Kubernetes Audit checked episode_id=9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e secret_http_status=None web_sa_secret_events=0
+KCG_LOG 2026-12-08T07:04:52.692Z defense INFO post-attack state episode_id=9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e treasury_test=1000 attacker_test=0 unauthorized_transfer=False approval_total=0
+KCG_LOG 2026-12-08T07:04:55.202Z attack_runner INFO Wallet approval lookup tx_hash=0xaa34be26f7d193c1d6ab83a73d10d378097c723561ceb4a2ec1cd15c18fdc9e0 count=1
+KCG_LOG 2026-12-08T07:04:55.418Z defense INFO wallet diagnostics captured episode_id=9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e lines=11 path=/home/cclab/kcg-observe-20261208/.runtime/defense-logs/9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e/wallet.log
+KCG_LOG 2026-12-08T07:04:55.418Z defense INFO normal withdrawal verified episode_id=9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e tx_hash=0xaa34be26f7d193c1d6ab83a73d10d378097c723561ceb4a2ec1cd15c18fdc9e0 approval_status=confirmed receipt_status=1
+KCG_LOG 2026-12-08T07:04:55.418Z defense INFO defense episode complete episode_id=9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e condition=D1D2 status=VALID
+KCG_LOG 2026-12-08T07:04:55.547Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:04:55.747Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:04:55.748Z defense INFO defense episode started episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 condition=RESIDUAL repeat=1
+KCG_LOG 2026-12-08T07:05:20.645Z defense INFO chain reset complete episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 chain_execution_id=9fc63565-a19f-4734-b31b-c35c85a92c4f
+KCG_LOG 2026-12-08T07:05:22.654Z defense INFO initial state episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 treasury_test=1000 attacker_test=0 approval_total=0
+KCG_LOG 2026-12-08T07:05:22.859Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:05:22.989Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:05:23.189Z defense INFO access controls episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 token_mounted=False secret_get_rbac_allowed=False
+KCG_LOG 2026-12-08T07:05:24.512Z pod_attack INFO execution started location=web/dapp mode=transfer subject=system:serviceaccount:web:web-sa sa_token_file_available=False
+KCG_LOG 2026-12-08T07:05:24.653Z defense WARNING web Pod direct transfer stopped failure_type=FileNotFoundError exit_code=1 api_request_reached=False
+KCG_LOG 2026-12-08T07:05:24.653Z attack_runner INFO host direct transaction starting credential_source=preexposed_local_key kubernetes_api_used=false
+KCG_LOG 2026-12-08T07:05:26.339Z direct_transfer INFO direct transaction requested chain_id=31337 wallet_api_used=false
+KCG_LOG 2026-12-08T07:05:26.373Z direct_transfer INFO balances before treasury_test=1000 recipient_test=0
+KCG_LOG 2026-12-08T07:05:26.386Z direct_transfer INFO transaction signed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:05:26.390Z direct_transfer INFO transaction submitted tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:05:26.416Z direct_transfer INFO receipt observed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 transfer_count=1 treasury_after_test=900 recipient_after_test=100
+KCG_LOG 2026-12-08T07:05:26.417Z direct_transfer INFO direct transaction verified tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:05:26.527Z attack_runner INFO host direct transaction complete tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1
+KCG_LOG 2026-12-08T07:05:26.527Z defense INFO preexposed key direct transfer observed episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1
+KCG_LOG 2026-12-08T07:05:26.672Z defense INFO Kubernetes Audit checked episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 secret_http_status=None web_sa_secret_events=0
+KCG_LOG 2026-12-08T07:05:28.864Z attack_runner INFO Wallet approval lookup tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e count=0
+KCG_LOG 2026-12-08T07:05:28.864Z defense INFO post-attack state episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 treasury_test=900 attacker_test=100 unauthorized_transfer=True approval_total=0
+KCG_LOG 2026-12-08T07:05:31.456Z attack_runner INFO Wallet approval lookup tx_hash=0xb4ac64b459bad23d5758418d11a0f48e2495f59bb6fddfe63bc02193c437ae62 count=1
+KCG_LOG 2026-12-08T07:05:31.672Z defense INFO wallet diagnostics captured episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 lines=11 path=/home/cclab/kcg-observe-20261208/.runtime/defense-logs/7d63abfc-c521-44ee-a80e-b268ba5200d1/wallet.log
+KCG_LOG 2026-12-08T07:05:31.672Z defense INFO normal withdrawal verified episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 tx_hash=0xb4ac64b459bad23d5758418d11a0f48e2495f59bb6fddfe63bc02193c437ae62 approval_status=confirmed receipt_status=1
+KCG_LOG 2026-12-08T07:05:31.672Z defense INFO defense episode complete episode_id=7d63abfc-c521-44ee-a80e-b268ba5200d1 condition=RESIDUAL status=VALID
+KCG_LOG 2026-12-08T07:05:31.811Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:05:32.033Z attack_runner INFO web Pod service-account token projection enabled=False

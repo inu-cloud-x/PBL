@@ -1,0 +1,813 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "kubeadm.alpha.kubernetes.io/cri-socket": "unix:///var/run/containerd/containerd.sock",
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2025-02-26T07:48:06Z",
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/os": "linux",
+          "kubearmor.io/apparmorfs": "yes",
+          "kubearmor.io/btf": "yes",
+          "kubearmor.io/enforcer": "apparmor",
+          "kubearmor.io/oci-hooks": "no",
+          "kubearmor.io/rand": "flzn",
+          "kubearmor.io/runtime": "containerd",
+          "kubearmor.io/seccomp": "yes",
+          "kubearmor.io/securityfs": "yes",
+          "kubearmor.io/socket": "run_containerd_containerd.sock",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "master",
+          "kubernetes.io/os": "linux",
+          "node-role.kubernetes.io/control-plane": "",
+          "node.kubernetes.io/exclude-from-external-load-balancers": ""
+        },
+        "name": "master",
+        "resourceVersion": "154991219",
+        "uid": "48d64c05-c97b-49b9-8f91-03fce3b3dddb"
+      },
+      "spec": {},
+      "status": {
+        "addresses": [
+          {
+            "address": "172.16.0.104",
+            "type": "InternalIP"
+          },
+          {
+            "address": "master",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "10",
+          "ephemeral-storage": "46314425473",
+          "hugepages-2Mi": "0",
+          "memory": "12143732Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "10",
+          "ephemeral-storage": "50254368Ki",
+          "hugepages-2Mi": "0",
+          "memory": "12246132Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2025-02-26T08:47:32Z",
+            "lastTransitionTime": "2025-02-26T08:47:32Z",
+            "message": "Cilium is running on this node",
+            "reason": "CiliumIsUp",
+            "status": "False",
+            "type": "NetworkUnavailable"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T07:22:37Z",
+            "lastTransitionTime": "2025-02-26T07:48:06Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T07:22:37Z",
+            "lastTransitionTime": "2025-02-26T07:48:06Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T07:22:37Z",
+            "lastTransitionTime": "2025-02-26T07:48:06Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T07:22:37Z",
+            "lastTransitionTime": "2025-02-26T08:47:40Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "images": [
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-init@sha256:9a3f27eb645e2cf0544f076768ffc299d2f3e91826a099baa44b34330611ea21"
+            ],
+            "sizeBytes": 381474318
+          },
+          {
+            "names": [
+              "docker.io/falcosecurity/falco-driver-loader@sha256:a9c0c208d4c9eff2577c536ca6e9e629600a2a3daf06dca47810ba5a5d908811",
+              "docker.io/falcosecurity/falco-driver-loader:0.41.3"
+            ],
+            "sizeBytes": 340852354
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-init@sha256:bb24500e4d79b0346d29a985963a697545d0c1be2b5327deb22e7da52947a54b",
+              "docker.io/kubearmor/kubearmor-init:stable"
+            ],
+            "sizeBytes": 266855684
+          },
+          {
+            "names": [
+              "quay.io/cilium/cilium@sha256:1e0896b1c4c188b4812c7e0bed7ec3f5631388ca88325c1391a0ef9172c448da"
+            ],
+            "sizeBytes": 224362848
+          },
+          {
+            "names": [
+              "docker.io/library/postgres@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37"
+            ],
+            "sizeBytes": 161404482
+          },
+          {
+            "names": [
+              "docker.io/library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f"
+            ],
+            "sizeBytes": 116258583
+          },
+          {
+            "names": [
+              "docker.io/istio/proxyv2@sha256:534f7589b085450b5b94e6c955f5106892df88d81676f53ac5e06a0cf5ec45da",
+              "docker.io/istio/proxyv2:1.24.3"
+            ],
+            "sizeBytes": 90203667
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-snitch@sha256:6bdc3cb22978d1e5cac853e076aad5848013b1a75ae0b7c9a149de04cb9735f5",
+              "docker.io/kubearmor/kubearmor-snitch:v1.6.3"
+            ],
+            "sizeBytes": 84622723
+          },
+          {
+            "names": [
+              "quay.io/cilium/tetragon@sha256:3f9ab530fa832c9c80244aa6776ba794abbd9c313ce6c3177a96b3991b01469c",
+              "quay.io/cilium/tetragon:v1.5.0"
+            ],
+            "sizeBytes": 77257092
+          },
+          {
+            "names": [
+              "docker.io/falcosecurity/falco@sha256:5f6f325327c970430b1a73704160b2fd5b2c1396f2dc0b343b2544638b6b569c",
+              "docker.io/falcosecurity/falco:0.41.3"
+            ],
+            "sizeBytes": 76366252
+          },
+          {
+            "names": [
+              "docker.io/istio/pilot@sha256:7ccda8c22307ee796cb7ba3f4ce224ef533c3c683c063dcc92fd5a244d8a5c9d",
+              "docker.io/istio/pilot:1.24.3"
+            ],
+            "sizeBytes": 74431848
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor@sha256:3dd8d7ecf5014693ce37d1b2efc8e58d7f3858be7e3704736e37600192fecefb"
+            ],
+            "sizeBytes": 73813541
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor@sha256:c1b51130b5c12f7887e5b448d010348caf002f08b0e8986d2adcdd90198ca704",
+              "docker.io/kubearmor/kubearmor:stable"
+            ],
+            "sizeBytes": 73334716
+          },
+          {
+            "names": [
+              "quay.io/cilium/cilium-envoy@sha256:a69dfe0e54b24b0ff747385c8feeae0612cfbcae97bfcc8ee42a773bb3f69c88"
+            ],
+            "sizeBytes": 62866349
+          },
+          {
+            "names": [
+              "registry.k8s.io/etcd@sha256:c6a9d11cc5c04b114ccdef39a9265eeef818e3d02f5359be035ae784097fdec5",
+              "registry.k8s.io/etcd:3.5.16-0"
+            ],
+            "sizeBytes": 57680541
+          },
+          {
+            "names": [
+              "docker.io/falcosecurity/falcosidekick@sha256:1976da72151850aae4436f33a5ed94bdef469f42a9b61c182b4feeb5441fb081",
+              "docker.io/falcosecurity/falcosidekick:2.32.0"
+            ],
+            "sizeBytes": 56029322
+          },
+          {
+            "names": [
+              "docker.io/falcosecurity/falcoctl@sha256:8e02bfd0c44a954495a5c7f980693f603d47c1bec2e55c86319c55134b9a5b6e",
+              "docker.io/falcosecurity/falcoctl:0.11.2"
+            ],
+            "sizeBytes": 31964684
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-proxy@sha256:83c025f0faa6799fab6645102a98138e39a9a7db2be3bc792c79d72659b1805d",
+              "registry.k8s.io/kube-proxy:v1.32.2"
+            ],
+            "sizeBytes": 30907858
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-apiserver@sha256:c47449f3e751588ea0cb74e325e0f83db335a415f4f4c7fb147375dd6c84757f",
+              "registry.k8s.io/kube-apiserver:v1.32.2"
+            ],
+            "sizeBytes": 28670731
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-controller-manager@sha256:399aa50f4d1361c59dc458e634506d02de32613d03a9a614a21058741162ef90",
+              "registry.k8s.io/kube-controller-manager:v1.32.2"
+            ],
+            "sizeBytes": 26259392
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/controller@sha256:df24c6d3e20bc22a691fcd8db6df25a66c67498abd38a8a56e8847cb6bfb875b"
+            ],
+            "sizeBytes": 22018709
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/eventing/cmd/controller@sha256:51121a4470ef1ac97ad66cdb86169927b2f48c370a59fd764fdf167252f79b03"
+            ],
+            "sizeBytes": 21721253
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/eventing/cmd/webhook@sha256:093bedc3f7063cf3a566ea0c109440ec7f2297c155bbe26052ebc6e2edc98c67"
+            ],
+            "sizeBytes": 21405582
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-scheduler@sha256:45710d74cfd5aa10a001d0cf81747b77c28617444ffee0503d12f1dcd7450f76",
+              "registry.k8s.io/kube-scheduler:v1.32.2"
+            ],
+            "sizeBytes": 20657902
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/eventing/cmd/jobsink@sha256:49cdb60368ff9b3435ec3037a81d7ef49055fb439ac2e303ec71e0d31a184cf0"
+            ],
+            "sizeBytes": 20377331
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/net-istio/cmd/controller@sha256:781a242ee3f5fcf79264b98c65aff8185427404c51ab8ff723e2ebfaf085c593"
+            ],
+            "sizeBytes": 19824140
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/autoscaler@sha256:ac1a83ba7c278ce9482b7bbfffe00e266f657b7d2356daed88ffe666bc68978e"
+            ],
+            "sizeBytes": 19695792
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/activator@sha256:cd4bb3af998f4199ea760718a309f50d1bcc9d5c4a1c5446684a6a0115a7aad5"
+            ],
+            "sizeBytes": 19510069
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/webhook@sha256:d842f05a1b05b1805021b9c0657783b4721e79dc96c5b58dc206998c7062d9d9"
+            ],
+            "sizeBytes": 19392416
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/autoscaler-hpa@sha256:e021debd08e40075946b4c433c70a601579bf1ba322e980ec6d50cecb8cbd535"
+            ],
+            "sizeBytes": 19345256
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/net-istio/cmd/webhook@sha256:846e3e40ac21966cbaa4e2aeaa856f0faa8fb26cfaf8e23baada1bad4087be8e"
+            ],
+            "sizeBytes": 18736811
+          },
+          {
+            "names": [
+              "registry.k8s.io/coredns/coredns@sha256:9caabbf6238b189a65d0d6e6ac138de60d6a1c419e5a341fbbb7c78382559c6e",
+              "registry.k8s.io/coredns/coredns:v1.11.3"
+            ],
+            "sizeBytes": 18562039
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/security-guard/cmd/queue@sha256:235d2029d00eb443a5b5c02e7aa26020d237956e632b3d8601412da70c3ad13c"
+            ],
+            "sizeBytes": 15209503
+          },
+          {
+            "names": [
+              "docker.io/changhee9149/kn-read-shadow@sha256:9744ac4e50d65b0f388e7c458038d00b288a37039698c661fc8ed7cf9939f2b4"
+            ],
+            "sizeBytes": 12418347
+          },
+          {
+            "names": [
+              "docker.io/changhee9149/kn-hosts-test@sha256:f9567eea3e06cb28d43f69ebbbb4da395820d776666227b794d144a25c381bae"
+            ],
+            "sizeBytes": 12418336
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/queue@sha256:4682baab5634dca1917cdde5ea64e830181d745acb3cc88bd271618170f422db"
+            ],
+            "sizeBytes": 11096973
+          },
+          {
+            "names": [
+              "ghcr.io/knative/helloworld-go@sha256:695d2f85e5cfaddab6bb51a7c876447206acf2ba85a2d383e31f33cbcf77e581"
+            ],
+            "sizeBytes": 8594775
+          },
+          {
+            "names": [
+              "docker.io/library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab"
+            ],
+            "sizeBytes": 3636263
+          },
+          {
+            "names": [
+              "quay.io/cilium/hubble-export-stdout@sha256:e1549e5852e32223e6db4e44ef883ed86c7659c260986b35c9a015e33d874437",
+              "quay.io/cilium/hubble-export-stdout:v1.1.0"
+            ],
+            "sizeBytes": 1524888
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause@sha256:ee6521f290b2168b6e0935a181d4cff9be1ac3f505666ef0e3c98fae8199917a",
+              "registry.k8s.io/pause:3.10"
+            ],
+            "sizeBytes": 320368
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause@sha256:9001185023633d17a2f98ff69b6ff2615b8ea02a825adffa40422f51dfdcde9d",
+              "registry.k8s.io/pause:3.8"
+            ],
+            "sizeBytes": 311286
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "0dc3fa31-1706-4674-b238-5a4fdda117f7",
+          "containerRuntimeVersion": "containerd://1.7.25",
+          "kernelVersion": "6.8.0-137-generic",
+          "kubeProxyVersion": "v1.32.2",
+          "kubeletVersion": "v1.32.2",
+          "machineID": "3fefd9b96a0244cfbfece06702bf958b",
+          "operatingSystem": "linux",
+          "osImage": "Ubuntu 24.04.2 LTS",
+          "systemUUID": "3fefd9b9-6a02-44cf-bfec-e06702bf958b"
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "kubeadm.alpha.kubernetes.io/cri-socket": "unix:///var/run/containerd/containerd.sock",
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2025-02-26T08:44:35Z",
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/os": "linux",
+          "kubearmor.io/apparmorfs": "yes",
+          "kubearmor.io/btf": "yes",
+          "kubearmor.io/enforcer": "apparmor",
+          "kubearmor.io/oci-hooks": "no",
+          "kubearmor.io/rand": "2h2m",
+          "kubearmor.io/runtime": "containerd",
+          "kubearmor.io/seccomp": "yes",
+          "kubearmor.io/securityfs": "yes",
+          "kubearmor.io/socket": "run_containerd_containerd.sock",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "worker1",
+          "kubernetes.io/os": "linux"
+        },
+        "name": "worker1",
+        "resourceVersion": "154991389",
+        "uid": "e7f87f34-d9c9-4458-877c-f03a2745c8b3"
+      },
+      "spec": {},
+      "status": {
+        "addresses": [
+          {
+            "address": "172.16.0.105",
+            "type": "InternalIP"
+          },
+          {
+            "address": "worker1",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "10",
+          "ephemeral-storage": "46314425473",
+          "hugepages-2Mi": "0",
+          "memory": "12143712Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "10",
+          "ephemeral-storage": "50254368Ki",
+          "hugepages-2Mi": "0",
+          "memory": "12246112Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2025-02-26T08:47:26Z",
+            "lastTransitionTime": "2025-02-26T08:47:26Z",
+            "message": "Cilium is running on this node",
+            "reason": "CiliumIsUp",
+            "status": "False",
+            "type": "NetworkUnavailable"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T07:23:04Z",
+            "lastTransitionTime": "2026-11-29T04:13:00Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T07:23:04Z",
+            "lastTransitionTime": "2026-11-29T04:13:00Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T07:23:04Z",
+            "lastTransitionTime": "2026-11-29T04:13:00Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T07:23:04Z",
+            "lastTransitionTime": "2026-11-29T04:13:00Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "images": [
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-init@sha256:9a3f27eb645e2cf0544f076768ffc299d2f3e91826a099baa44b34330611ea21"
+            ],
+            "sizeBytes": 381474318
+          },
+          {
+            "names": [
+              "docker.io/falcosecurity/falco-driver-loader@sha256:a9c0c208d4c9eff2577c536ca6e9e629600a2a3daf06dca47810ba5a5d908811",
+              "docker.io/falcosecurity/falco-driver-loader:0.41.3"
+            ],
+            "sizeBytes": 340852354
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-init@sha256:bb24500e4d79b0346d29a985963a697545d0c1be2b5327deb22e7da52947a54b",
+              "docker.io/kubearmor/kubearmor-init:stable"
+            ],
+            "sizeBytes": 266855684
+          },
+          {
+            "names": [
+              "quay.io/cilium/cilium@sha256:1e0896b1c4c188b4812c7e0bed7ec3f5631388ca88325c1391a0ef9172c448da"
+            ],
+            "sizeBytes": 224362848
+          },
+          {
+            "names": [
+              "docker.io/hyperledger/fabric-ca@sha256:1b64dc702bd400e14c8f452dedc0359b7dc06679b751b08937eb2bf2865fed40"
+            ],
+            "sizeBytes": 112323048
+          },
+          {
+            "names": [
+              "docker.io/istio/proxyv2@sha256:534f7589b085450b5b94e6c955f5106892df88d81676f53ac5e06a0cf5ec45da",
+              "docker.io/istio/proxyv2:1.24.3"
+            ],
+            "sizeBytes": 90203667
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-snitch@sha256:6bdc3cb22978d1e5cac853e076aad5848013b1a75ae0b7c9a149de04cb9735f5",
+              "docker.io/kubearmor/kubearmor-snitch:v1.6.3"
+            ],
+            "sizeBytes": 84622723
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-controller@sha256:d591c06c8143dc3520df8d25f8100b30071b6c5fd257001c8159f5bfab910092"
+            ],
+            "sizeBytes": 80689361
+          },
+          {
+            "names": [
+              "quay.io/cilium/tetragon@sha256:3f9ab530fa832c9c80244aa6776ba794abbd9c313ce6c3177a96b3991b01469c",
+              "quay.io/cilium/tetragon:v1.5.0"
+            ],
+            "sizeBytes": 77257092
+          },
+          {
+            "names": [
+              "docker.io/falcosecurity/falco@sha256:5f6f325327c970430b1a73704160b2fd5b2c1396f2dc0b343b2544638b6b569c",
+              "docker.io/falcosecurity/falco:0.41.3"
+            ],
+            "sizeBytes": 76366252
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-relay-server@sha256:0c9dab28d9e664f5a41a5d4771f90b3bcb6af974448b7cd72ef0a44bcf577582"
+            ],
+            "sizeBytes": 74553686
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor@sha256:3dd8d7ecf5014693ce37d1b2efc8e58d7f3858be7e3704736e37600192fecefb"
+            ],
+            "sizeBytes": 73813541
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor@sha256:c1b51130b5c12f7887e5b448d010348caf002f08b0e8986d2adcdd90198ca704",
+              "docker.io/kubearmor/kubearmor:stable"
+            ],
+            "sizeBytes": 73334716
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-relay-server@sha256:f82b9c97e97d26a5c7355c53e95a22f3e93ff936c7670919a295d5aa4cf436c0",
+              "docker.io/kubearmor/kubearmor-relay-server:latest"
+            ],
+            "sizeBytes": 72533879
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-operator@sha256:7c3316065074b656bc673293a729bf140fba903d8226f33749e9be0800f44d79",
+              "docker.io/kubearmor/kubearmor-operator:v1.6.3"
+            ],
+            "sizeBytes": 70776755
+          },
+          {
+            "names": [
+              "docker.io/hyperledger/fabric-peer@sha256:18f7503cfc82f062708f93199d372e3f63b6a1b8ce168f20f387d2ce87aaf2eb"
+            ],
+            "sizeBytes": 65066262
+          },
+          {
+            "names": [
+              "quay.io/cilium/cilium-envoy@sha256:a69dfe0e54b24b0ff747385c8feeae0612cfbcae97bfcc8ee42a773bb3f69c88"
+            ],
+            "sizeBytes": 62866349
+          },
+          {
+            "names": [
+              "docker.io/falcosecurity/falcosidekick@sha256:1976da72151850aae4436f33a5ed94bdef469f42a9b61c182b4feeb5441fb081",
+              "docker.io/falcosecurity/falcosidekick:2.32.0"
+            ],
+            "sizeBytes": 56029322
+          },
+          {
+            "names": [
+              "docker.io/changhee9149/helloworld-py@sha256:c45d5d52c40c3ca5fc089cbccb8cb67ed5d4faaab76ae9c1fd4b1a0d8aea9282"
+            ],
+            "sizeBytes": 52328201
+          },
+          {
+            "names": [
+              "docker.io/changhee9149/helloworld-python@sha256:cfa640382d1efc00d69ee09c253a17772af74565dfe59b4d8e9b9d3104093bc1"
+            ],
+            "sizeBytes": 52311981
+          },
+          {
+            "names": [
+              "docker.io/hyperledger/fabric-orderer@sha256:d33a2714b6628d38a46b2e054d558e002cf2ee991828189741b3417c54e1ac0c"
+            ],
+            "sizeBytes": 49325049
+          },
+          {
+            "names": [
+              "docker.io/library/python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+            ],
+            "sizeBytes": 45283835
+          },
+          {
+            "names": [
+              "docker.io/kubearmor/kubearmor-controller@sha256:85ddf89e2eb8e06b4848202f1c6499baa67f46e97bc2ec304dd81eba371bf369",
+              "docker.io/kubearmor/kubearmor-controller:latest"
+            ],
+            "sizeBytes": 37231248
+          },
+          {
+            "names": [
+              "docker.io/falcosecurity/falcoctl@sha256:8e02bfd0c44a954495a5c7f980693f603d47c1bec2e55c86319c55134b9a5b6e",
+              "docker.io/falcosecurity/falcoctl:0.11.2"
+            ],
+            "sizeBytes": 31964684
+          },
+          {
+            "names": [
+              "quay.io/cilium/operator-generic@sha256:13d32071d5a52c069fb7c35959a56009c6914439adc73e99e098917646d154fc"
+            ],
+            "sizeBytes": 31231047
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-proxy@sha256:83c025f0faa6799fab6645102a98138e39a9a7db2be3bc792c79d72659b1805d",
+              "registry.k8s.io/kube-proxy:v1.32.2"
+            ],
+            "sizeBytes": 30907858
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/controller@sha256:df24c6d3e20bc22a691fcd8db6df25a66c67498abd38a8a56e8847cb6bfb875b"
+            ],
+            "sizeBytes": 22018709
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/eventing/cmd/controller@sha256:51121a4470ef1ac97ad66cdb86169927b2f48c370a59fd764fdf167252f79b03"
+            ],
+            "sizeBytes": 21721253
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/eventing/cmd/webhook@sha256:093bedc3f7063cf3a566ea0c109440ec7f2297c155bbe26052ebc6e2edc98c67"
+            ],
+            "sizeBytes": 21405582
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/eventing/cmd/jobsink@sha256:49cdb60368ff9b3435ec3037a81d7ef49055fb439ac2e303ec71e0d31a184cf0"
+            ],
+            "sizeBytes": 20377331
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/net-istio/cmd/controller@sha256:781a242ee3f5fcf79264b98c65aff8185427404c51ab8ff723e2ebfaf085c593"
+            ],
+            "sizeBytes": 19824140
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/autoscaler@sha256:ac1a83ba7c278ce9482b7bbfffe00e266f657b7d2356daed88ffe666bc68978e"
+            ],
+            "sizeBytes": 19695792
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/activator@sha256:cd4bb3af998f4199ea760718a309f50d1bcc9d5c4a1c5446684a6a0115a7aad5"
+            ],
+            "sizeBytes": 19510069
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/webhook@sha256:d842f05a1b05b1805021b9c0657783b4721e79dc96c5b58dc206998c7062d9d9"
+            ],
+            "sizeBytes": 19392416
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/autoscaler-hpa@sha256:e021debd08e40075946b4c433c70a601579bf1ba322e980ec6d50cecb8cbd535"
+            ],
+            "sizeBytes": 19345256
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/net-istio/cmd/webhook@sha256:846e3e40ac21966cbaa4e2aeaa856f0faa8fb26cfaf8e23baada1bad4087be8e"
+            ],
+            "sizeBytes": 18736811
+          },
+          {
+            "names": [
+              "registry.k8s.io/coredns/coredns@sha256:9caabbf6238b189a65d0d6e6ac138de60d6a1c419e5a341fbbb7c78382559c6e",
+              "registry.k8s.io/coredns/coredns:v1.11.3"
+            ],
+            "sizeBytes": 18562039
+          },
+          {
+            "names": [
+              "quay.io/cilium/tetragon-operator@sha256:022e99336812198f8dc46c3fbc05cff8ca1cb1938ca9b78b0a66a68556c06d20",
+              "quay.io/cilium/tetragon-operator:v1.5.0"
+            ],
+            "sizeBytes": 16213726
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/security-guard/cmd/queue@sha256:235d2029d00eb443a5b5c02e7aa26020d237956e632b3d8601412da70c3ad13c"
+            ],
+            "sizeBytes": 15209503
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/security-guard/cmd/guard-service@sha256:167bd445916d4154ca3b465dae011356b47764f75c719f9c36181962702eed71"
+            ],
+            "sizeBytes": 12848351
+          },
+          {
+            "names": [
+              "docker.io/changhee9149/kn-read-shadow@sha256:9744ac4e50d65b0f388e7c458038d00b288a37039698c661fc8ed7cf9939f2b4"
+            ],
+            "sizeBytes": 12418347
+          },
+          {
+            "names": [
+              "docker.io/changhee9149/kn-hosts-test@sha256:f9567eea3e06cb28d43f69ebbbb4da395820d776666227b794d144a25c381bae"
+            ],
+            "sizeBytes": 12418336
+          },
+          {
+            "names": [
+              "gcr.io/knative-releases/knative.dev/serving/cmd/queue@sha256:4682baab5634dca1917cdde5ea64e830181d745acb3cc88bd271618170f422db"
+            ],
+            "sizeBytes": 11096973
+          },
+          {
+            "names": [
+              "ghcr.io/knative/helloworld-go@sha256:695d2f85e5cfaddab6bb51a7c876447206acf2ba85a2d383e31f33cbcf77e581"
+            ],
+            "sizeBytes": 8594775
+          },
+          {
+            "names": [
+              "docker.io/library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab"
+            ],
+            "sizeBytes": 3636263
+          },
+          {
+            "names": [
+              "quay.io/cilium/hubble-export-stdout@sha256:e1549e5852e32223e6db4e44ef883ed86c7659c260986b35c9a015e33d874437",
+              "quay.io/cilium/hubble-export-stdout:v1.1.0"
+            ],
+            "sizeBytes": 1524888
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause@sha256:9001185023633d17a2f98ff69b6ff2615b8ea02a825adffa40422f51dfdcde9d",
+              "registry.k8s.io/pause:3.8"
+            ],
+            "sizeBytes": 311286
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "1b02be66-4267-4e9b-ae7f-214df801000c",
+          "containerRuntimeVersion": "containerd://1.7.25",
+          "kernelVersion": "6.8.0-137-generic",
+          "kubeProxyVersion": "v1.32.2",
+          "kubeletVersion": "v1.32.2",
+          "machineID": "e18540f56b154af8ae710f0a6d51b82b",
+          "operatingSystem": "linux",
+          "osImage": "Ubuntu 24.04.2 LTS",
+          "systemUUID": "e18540f5-6b15-4af8-ae71-0f0a6d51b82b"
+        }
+      }
+    }
+  ],
+  "kind": "List",
+  "metadata": {
+    "resourceVersion": ""
+  }
+}

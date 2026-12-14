@@ -1,0 +1,23 @@
+{
+  "sdk": "7.13.0",
+  "analyzed_functions": 2,
+  "discovered": 2,
+  "transformed": 2,
+  "upstream_license": "MIT",
+  "call_graph": {
+    "sync": "web3.eth.eth._durin_call -> web3.utils.exception_handling.handle_offchain_lookup",
+    "async": "web3.eth.async_eth._durin_call -> web3.utils.async_exception_handling.async_handle_offchain_lookup"
+  },
+  "files": {
+    "sync": {
+      "source_sha256": "9fe32d3b92cdcc90d5cc74f33baa25cdf6f6fea115b5546f8a79348b1b3083e6",
+      "generated_sha256": "613e409b50313befa8e5551bf917d89d7aea9d17a5649a1673e0b5d8d27f5fe5",
+      "http_calls_replaced": 2
+    },
+    "async": {
+      "source_sha256": "3a829b2cdc16718f5dc4b09b39fc5c40f481d4ec56ada36a730f15d195fe25a4",
+      "generated_sha256": "d78dff3d87067e381b1e5660032cc971ccfcb39ead79fefb6eeddb9df9f968a2",
+      "http_calls_replaced": 2
+    }
+  }
+}

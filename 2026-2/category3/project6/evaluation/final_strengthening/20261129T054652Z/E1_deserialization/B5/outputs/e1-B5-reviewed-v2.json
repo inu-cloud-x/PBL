@@ -1,0 +1,967 @@
+[ {
+  "testId" : "a-multi",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 235.418284,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 580.669679,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "65fe71618a3c77d35b2070f859dcb08333dd6b81d787cc8c8952407b1746311f"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.722417,
+    "maxStreamBytes" : 6269,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "b-multi",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-b",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 83.736254,
+    "channel" : "channel-b",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 534.003411,
+      "channel" : "channel-b",
+      "function" : "CreateAsset",
+      "txid" : "ef8ef8c810c1332fecb8001238652a5e4ddbfa84c559b046c816f888e4a8feae"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.445826,
+    "maxStreamBytes" : 6269,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-single",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 82.360226,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 427.613911,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "88ee49c4814c642f6989bbc9995fb74b8624a985f3f51353b5c556b96f079ec5"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 139,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.344871,
+    "maxStreamBytes" : 5007,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 141
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "b-single",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-b",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 68.959745,
+    "channel" : "channel-b",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 319.948508,
+      "channel" : "channel-b",
+      "function" : "CreateAsset",
+      "txid" : "4852dd4f75340c5ac0b9290c1d461355f83ad600b31dc84b6bc60b4921ca7814"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 139,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.232846,
+    "maxStreamBytes" : 5007,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 141
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-roles",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 107.842606,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 391.914042,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "8d47d7510bff9357f7bb83a89a4fdd5e27d5aae5867738bf8f3cb581769ed950"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 184,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.117318,
+    "maxStreamBytes" : 6259,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 185
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "b-keepalive",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-b",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 177.09995,
+    "channel" : "channel-b",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 337.689545,
+      "channel" : "channel-b",
+      "function" : "CreateAsset",
+      "txid" : "908b5ffd3e6aa012f7d66df8f9cfba65081a582e6765d03ba3eb33e6ca5e495a"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.08468,
+    "maxStreamBytes" : 6278,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-integer-option",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 81.379759,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 435.277973,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "9ced9522d5dd4d4f90440b855573f174b2e2b044f98effd3c0c066651443c541"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 191,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.118432,
+    "maxStreamBytes" : 6389,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Integer", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 191
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-multi",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 15.333462,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 451.060846,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "43e1d127f5ccde087eeb4c45d44df60fd7935856b9600323e304a7f454a44329"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.120193,
+    "maxStreamBytes" : 6269,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "b-multi",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-b",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 17.061829,
+    "channel" : "channel-b",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 411.567118,
+      "channel" : "channel-b",
+      "function" : "CreateAsset",
+      "txid" : "c2cd2e8e6f4939e2e9debf488eb39ee8ac7e13359a54c669d61095055cd4e2c0"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.150554,
+    "maxStreamBytes" : 6269,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-single",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 13.760168,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 324.65376,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "0e651875376049e88956e252125d00936645053803682dc8a0ccebefd9ac9bab"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 139,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.125942,
+    "maxStreamBytes" : 5007,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 141
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "b-single",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-b",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 35.80731,
+    "channel" : "channel-b",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 293.466749,
+      "channel" : "channel-b",
+      "function" : "CreateAsset",
+      "txid" : "b474853c6e81f58b348d2f33e2ceebe925001b5642c1895f817e0a7bf516217b"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 139,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.129484,
+    "maxStreamBytes" : 5007,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 141
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-roles",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 163.322586,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 334.471866,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "6e682869bfa184358ad5a80f5f86e845337480cc3b63ab3a6b4b3a91af46a756"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 184,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.115876,
+    "maxStreamBytes" : 6259,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 185
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "b-keepalive",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-b",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 101.360328,
+    "channel" : "channel-b",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 307.547049,
+      "channel" : "channel-b",
+      "function" : "CreateAsset",
+      "txid" : "970c4950b48d8f86dc3e863739a7276170248a1a724c6718c347fc4eda25e74a"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.064861,
+    "maxStreamBytes" : 6278,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-integer-option",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 101.515532,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 331.868019,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "3a7bf02b99a37a186198912a4e0ff2c9b3c3bd846ce66d8330389bfbc4e2cce5"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 191,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.068011,
+    "maxStreamBytes" : 6389,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Integer", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 191
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-multi",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 93.942359,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 295.000935,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "85e9c68add56e5e0d90b0db20f114db0beef1ec9a38519e9fd944012aa1d0e38"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.113497,
+    "maxStreamBytes" : 6269,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "b-multi",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-b",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 16.081243,
+    "channel" : "channel-b",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 409.278457,
+      "channel" : "channel-b",
+      "function" : "CreateAsset",
+      "txid" : "932dbec34b3eb83a83b066651121f14441c990764c018d25ecedf8b0e19ef260"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.088687,
+    "maxStreamBytes" : 6269,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-single",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 68.656348,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 324.027604,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "07014ed2c684adda0aad7b496026734661f81d1f0875e2fbc786e28c97d842b1"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 139,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.108119,
+    "maxStreamBytes" : 5007,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 141
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "b-single",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-b",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 17.833018,
+    "channel" : "channel-b",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 328.796643,
+      "channel" : "channel-b",
+      "function" : "CreateAsset",
+      "txid" : "9ecba6f3134ca47b3b292771355f65fe9448839ef69d0fed1951f379c9a640bf"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 139,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.082836,
+    "maxStreamBytes" : 5007,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 141
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-roles",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 68.211003,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 316.28553,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "010e941dc53503927f3c2042bfe529d1e0a931746bef829e7d8521d0d1642025"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 184,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.065103,
+    "maxStreamBytes" : 6259,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 185
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "b-keepalive",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-b",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 40.812201,
+    "channel" : "channel-b",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 308.166544,
+      "channel" : "channel-b",
+      "function" : "CreateAsset",
+      "txid" : "10907e0879bb6b067a30d2bca43f628231d5975df40a8c9d174f0635d58b68d4"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.070436,
+    "maxStreamBytes" : 6278,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187
+  },
+  "filterInvoked" : true
+}, {
+  "testId" : "a-integer-option",
+  "category" : "T1",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "policyVariant" : "reviewed-v2",
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "restoredChannel" : "channel-a",
+  "ledgerQuery" : {
+    "attempted" : true,
+    "latencyMs" : 48.10693,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "success" : true
+  },
+  "transaction" : {
+    "result" : {
+      "valid" : true,
+      "latencyMs" : 358.485748,
+      "channel" : "channel-a",
+      "function" : "CreateAsset",
+      "txid" : "9e3afb108524cf978fd38c18779fa6f2814d351ee13c698f894b865d22c99acb"
+    },
+    "attempted" : true
+  },
+  "filter" : {
+    "rejects" : 0,
+    "maxDepth" : 8,
+    "maxReferences" : 191,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.081943,
+    "maxStreamBytes" : 6389,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Integer", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 191
+  },
+  "filterInvoked" : true
+} ]

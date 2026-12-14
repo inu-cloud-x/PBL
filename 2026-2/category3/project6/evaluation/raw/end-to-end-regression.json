@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "steps": [
+    {
+      "step": "real-fabric-network-running",
+      "pass": true
+    },
+    {
+      "step": "SDK-artifact-generation-and-baseline-ledger-transactions",
+      "pass": true
+    },
+    {
+      "step": "canonical-manifests-and-signatures",
+      "pass": true
+    },
+    {
+      "step": "protected-restoration-after-redeployment",
+      "pass": true,
+      "runtime": {
+        "policy": "channelguard-fabric-2.2.26-v1",
+        "channel": "channel-a",
+        "startupMs": 8166.899783,
+        "ledger": {
+          "AppraisedValue": 100,
+          "Color": "channel-a",
+          "ID": "seed-channel-a",
+          "Owner": "owner-channel-a",
+          "Size": 5
+        },
+        "event": "PROTECTED_READY",
+        "d1": true,
+        "d2": true,
+        "filterCalls": 187
+      }
+    },
+    {
+      "step": "real-create-query-update-transfer",
+      "pass": true,
+      "transaction": {
+        "asset": {
+          "AppraisedValue": 20,
+          "Color": "red",
+          "ID": "lifecycle-c94eb486-baa2-4a45-93f5-391b8fe82299",
+          "Owner": "bob",
+          "Size": 2
+        },
+        "create": {
+          "txid": "e75fcaf720d2be75e3aed6528126974b64e59741b0bbd82679c5b6dc95ebc20e",
+          "function": "CreateAsset",
+          "channel": "channel-a",
+          "latencyMs": 442.713006,
+          "valid": true
+        }
+      }
+    },
+    {
+      "step": "benign-unauthorized-object-rejected",
+      "pass": true
+    },
+    {
+      "step": "actual-missing-configuration-pod-repaired",
+      "pass": true,
+      "runtime": {
+        "filterCalls": 187,
+        "d2": true,
+        "d1": true,
+        "event": "PROTECTED_READY",
+        "ledger": {
+          "AppraisedValue": 100,
+          "Color": "channel-a",
+          "ID": "seed-channel-a",
+          "Owner": "owner-channel-a",
+          "Size": 5
+        },
+        "startupMs": 8144.151713,
+        "channel": "channel-a",
+        "policy": "channelguard-fabric-2.2.26-v1"
+      },
+      "transaction": {
+        "asset": {
+          "AppraisedValue": 20,
+          "Color": "red",
+          "ID": "lifecycle-ad09517e-df0d-4916-8d5d-09a84aa67b58",
+          "Owner": "bob",
+          "Size": 2
+        },
+        "create": {
+          "valid": true,
+          "latencyMs": 608.890795,
+          "channel": "channel-a",
+          "function": "CreateAsset",
+          "txid": "4f998ef818808bb17e5ed5b0bb32f6899b28ee5705cfe15715a0b27f1669c1da"
+        }
+      }
+    },
+    {
+      "step": "unapproved-JVM-override-rejected",
+      "pass": true,
+      "result": {
+        "exitCode": 1,
+        "seconds": 0.23398897300012322,
+        "stdout": "",
+        "stderr": "Error from server: error when creating \"STDIN\": admission webhook \"validate.channelguard.lab\" denied the request: ChannelGuard: required protection configuration differs from approved policy\n",
+        "dryRun": true
+      }
+    }
+  ]
+}

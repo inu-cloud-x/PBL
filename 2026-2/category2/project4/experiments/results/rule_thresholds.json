@@ -1,0 +1,45 @@
+{
+ "train_labels": [
+  "normal2_train_01",
+  "normal2_train_02",
+  "normal_train_01",
+  "normal_train_02",
+  "normal_train_03",
+  "normal_train_04",
+  "normal_train_05"
+ ],
+ "seen_destinations": {
+  "backend": [
+   "workload:db"
+  ],
+  "frontend": [
+   "workload:backend"
+  ]
+ },
+ "thresholds": {
+  "5": {
+   "dst": 1,
+   "port": 1,
+   "conn": 7
+  },
+  "10": {
+   "dst": 1,
+   "port": 1,
+   "conn": 12
+  },
+  "30": {
+   "dst": 1,
+   "port": 1,
+   "conn": 22
+  }
+ },
+ "mgmt_ports": [
+  22,
+  443,
+  2379,
+  3306,
+  6379,
+  6443,
+  10250
+ ]
+}

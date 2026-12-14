@@ -1,0 +1,5 @@
+# Final related work
+
+Six directly relevant papers, the native Java/Kubernetes mechanisms and an official admission threat model are finalized. Exact titles/authors/venues/years, primary URLs, mechanisms, evaluated scope and supported differences are in `../related_work/verified_references.md`, `comparison.md`, `comparison.csv` and `references.bib`. Primary PDFs/HTML, Crossref records, hashes and one retrieval timeout are retained. The Java empirical study is cited by its final 2023 journal metadata rather than its 2022 author version.
+
+The comparison describes scope rather than claiming superiority from O/X cells. DeseriGuard provides semantic policy synthesis; native Java filtering is the enforcement primitive used here. in-toto covers broader provenance, FLASH studies gadget discovery, the manifest study motivates configuration issues and the Fabric paper supplies the ledger substrate. ChannelGuard's contribution is this tested legacy-client integration. The official advisory's Fabric Gateway migration remains the fundamental remediation direction; ChannelGuard is a bridge for retained clients.

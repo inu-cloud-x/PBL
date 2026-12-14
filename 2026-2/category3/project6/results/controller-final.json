@@ -1,0 +1,521 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "metadata": {
+                "annotations": {
+                    "deployment.kubernetes.io/revision": "3",
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"apps/v1\",\"kind\":\"Deployment\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"channelguard-webhook\",\"namespace\":\"channelguard-system\"},\"spec\":{\"replicas\":1,\"selector\":{\"matchLabels\":{\"app\":\"channelguard-webhook\"}},\"template\":{\"metadata\":{\"annotations\":{\"channelguard/controller-sha256\":\"55519d647e621a668432aa8025c875643105e8c09ed222ffe98d44b1d4800377\",\"channelguard/policy-sha256\":\"78b76e3630d83a2fe409dcbfaa81cd912fcb10a3b17b57762928a748138cd1ae\",\"channelguard/tls-sha256\":\"24362269cc4b69e577608400ea7e26165afbd351806188fae17c30eb21478aff\"},\"labels\":{\"app\":\"channelguard-webhook\"}},\"spec\":{\"automountServiceAccountToken\":false,\"containers\":[{\"command\":[\"/app/server\"],\"image\":\"library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab\",\"name\":\"webhook\",\"readinessProbe\":{\"httpGet\":{\"path\":\"/health\",\"port\":8443,\"scheme\":\"HTTPS\"},\"periodSeconds\":2},\"resources\":{\"limits\":{\"cpu\":\"1\",\"memory\":\"96Mi\"},\"requests\":{\"cpu\":\"50m\",\"memory\":\"32Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"drop\":[\"ALL\"]},\"readOnlyRootFilesystem\":true},\"volumeMounts\":[{\"mountPath\":\"/app\",\"name\":\"app\",\"readOnly\":true},{\"mountPath\":\"/tls\",\"name\":\"tls\",\"readOnly\":true},{\"mountPath\":\"/policy\",\"name\":\"policy\",\"readOnly\":true}]}],\"nodeSelector\":{\"kubernetes.io/hostname\":\"master\"},\"securityContext\":{\"runAsGroup\":1000,\"runAsNonRoot\":true,\"runAsUser\":1000,\"seccompProfile\":{\"type\":\"RuntimeDefault\"}},\"tolerations\":[{\"effect\":\"NoSchedule\",\"key\":\"node-role.kubernetes.io/control-plane\",\"operator\":\"Exists\"}],\"volumes\":[{\"name\":\"app\",\"persistentVolumeClaim\":{\"claimName\":\"controller\",\"readOnly\":true}},{\"name\":\"tls\",\"secret\":{\"secretName\":\"webhook-tls\"}},{\"configMap\":{\"name\":\"webhook-policy\"},\"name\":\"policy\"}]}}}}\n"
+                },
+                "creationTimestamp": "2026-11-29T05:06:05Z",
+                "generation": 5,
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "channelguard-webhook",
+                "namespace": "channelguard-system",
+                "resourceVersion": "154938908",
+                "uid": "1ac70c9e-0222-4a8f-a171-5d5af027ad04"
+            },
+            "spec": {
+                "progressDeadlineSeconds": 600,
+                "replicas": 1,
+                "revisionHistoryLimit": 10,
+                "selector": {
+                    "matchLabels": {
+                        "app": "channelguard-webhook"
+                    }
+                },
+                "strategy": {
+                    "rollingUpdate": {
+                        "maxSurge": "25%",
+                        "maxUnavailable": "25%"
+                    },
+                    "type": "RollingUpdate"
+                },
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "channelguard/controller-sha256": "55519d647e621a668432aa8025c875643105e8c09ed222ffe98d44b1d4800377",
+                            "channelguard/policy-sha256": "78b76e3630d83a2fe409dcbfaa81cd912fcb10a3b17b57762928a748138cd1ae",
+                            "channelguard/tls-sha256": "24362269cc4b69e577608400ea7e26165afbd351806188fae17c30eb21478aff",
+                            "kubectl.kubernetes.io/restartedAt": "2026-11-29T05:08:14Z"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "channelguard-webhook"
+                        }
+                    },
+                    "spec": {
+                        "automountServiceAccountToken": false,
+                        "containers": [
+                            {
+                                "command": [
+                                    "/app/server"
+                                ],
+                                "image": "library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "webhook",
+                                "readinessProbe": {
+                                    "failureThreshold": 3,
+                                    "httpGet": {
+                                        "path": "/health",
+                                        "port": 8443,
+                                        "scheme": "HTTPS"
+                                    },
+                                    "periodSeconds": 2,
+                                    "successThreshold": 1,
+                                    "timeoutSeconds": 1
+                                },
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "1",
+                                        "memory": "96Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "securityContext": {
+                                    "allowPrivilegeEscalation": false,
+                                    "capabilities": {
+                                        "drop": [
+                                            "ALL"
+                                        ]
+                                    },
+                                    "readOnlyRootFilesystem": true
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/app",
+                                        "name": "app",
+                                        "readOnly": true
+                                    },
+                                    {
+                                        "mountPath": "/tls",
+                                        "name": "tls",
+                                        "readOnly": true
+                                    },
+                                    {
+                                        "mountPath": "/policy",
+                                        "name": "policy",
+                                        "readOnly": true
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "kubernetes.io/hostname": "master"
+                        },
+                        "restartPolicy": "Always",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {
+                            "runAsGroup": 1000,
+                            "runAsNonRoot": true,
+                            "runAsUser": 1000,
+                            "seccompProfile": {
+                                "type": "RuntimeDefault"
+                            }
+                        },
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "node-role.kubernetes.io/control-plane",
+                                "operator": "Exists"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "name": "app",
+                                "persistentVolumeClaim": {
+                                    "claimName": "controller",
+                                    "readOnly": true
+                                }
+                            },
+                            {
+                                "name": "tls",
+                                "secret": {
+                                    "defaultMode": 420,
+                                    "secretName": "webhook-tls"
+                                }
+                            },
+                            {
+                                "configMap": {
+                                    "defaultMode": 420,
+                                    "name": "webhook-policy"
+                                },
+                                "name": "policy"
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "availableReplicas": 1,
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-11-29T05:20:45Z",
+                        "lastUpdateTime": "2026-11-29T05:20:45Z",
+                        "message": "Deployment has minimum availability.",
+                        "reason": "MinimumReplicasAvailable",
+                        "status": "True",
+                        "type": "Available"
+                    },
+                    {
+                        "lastTransitionTime": "2026-11-29T05:06:05Z",
+                        "lastUpdateTime": "2026-11-29T05:25:53Z",
+                        "message": "ReplicaSet \"channelguard-webhook-5bb94bf957\" has successfully progressed.",
+                        "reason": "NewReplicaSetAvailable",
+                        "status": "True",
+                        "type": "Progressing"
+                    }
+                ],
+                "observedGeneration": 5,
+                "readyReplicas": 1,
+                "replicas": 1,
+                "updatedReplicas": 1
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "channelguard/controller-sha256": "55519d647e621a668432aa8025c875643105e8c09ed222ffe98d44b1d4800377",
+                    "channelguard/policy-sha256": "78b76e3630d83a2fe409dcbfaa81cd912fcb10a3b17b57762928a748138cd1ae",
+                    "channelguard/tls-sha256": "24362269cc4b69e577608400ea7e26165afbd351806188fae17c30eb21478aff",
+                    "container.apparmor.security.beta.kubernetes.io/webhook": "localhost/kubearmor-channelguard-system-channelguard-webhook-webhook",
+                    "kubearmor-policy": "enabled",
+                    "kubearmor-visibility": "process,file,network,capabilities",
+                    "kubectl.kubernetes.io/restartedAt": "2026-11-29T05:08:14Z"
+                },
+                "creationTimestamp": "2026-11-29T05:25:51Z",
+                "generateName": "channelguard-webhook-5bb94bf957-",
+                "labels": {
+                    "app": "channelguard-webhook",
+                    "pod-template-hash": "5bb94bf957"
+                },
+                "name": "channelguard-webhook-5bb94bf957-fbrpr",
+                "namespace": "channelguard-system",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "ReplicaSet",
+                        "name": "channelguard-webhook-5bb94bf957",
+                        "uid": "31b4c975-c0d1-449a-a6b6-64a9c7b53a9b"
+                    }
+                ],
+                "resourceVersion": "154938894",
+                "uid": "5c432cb0-4f52-4341-962c-fe1fbaf8adf3"
+            },
+            "spec": {
+                "automountServiceAccountToken": false,
+                "containers": [
+                    {
+                        "command": [
+                            "/app/server"
+                        ],
+                        "image": "library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "webhook",
+                        "readinessProbe": {
+                            "failureThreshold": 3,
+                            "httpGet": {
+                                "path": "/health",
+                                "port": 8443,
+                                "scheme": "HTTPS"
+                            },
+                            "periodSeconds": 2,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 1
+                        },
+                        "resources": {
+                            "limits": {
+                                "cpu": "1",
+                                "memory": "96Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "securityContext": {
+                            "allowPrivilegeEscalation": false,
+                            "capabilities": {
+                                "drop": [
+                                    "ALL"
+                                ]
+                            },
+                            "readOnlyRootFilesystem": true
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/app",
+                                "name": "app",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/tls",
+                                "name": "tls",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/policy",
+                                "name": "policy",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "master",
+                "nodeSelector": {
+                    "kubernetes.io/hostname": "master"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Always",
+                "schedulerName": "default-scheduler",
+                "securityContext": {
+                    "runAsGroup": 1000,
+                    "runAsNonRoot": true,
+                    "runAsUser": 1000,
+                    "seccompProfile": {
+                        "type": "RuntimeDefault"
+                    }
+                },
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "node-role.kubernetes.io/control-plane",
+                        "operator": "Exists"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "app",
+                        "persistentVolumeClaim": {
+                            "claimName": "controller",
+                            "readOnly": true
+                        }
+                    },
+                    {
+                        "name": "tls",
+                        "secret": {
+                            "defaultMode": 420,
+                            "secretName": "webhook-tls"
+                        }
+                    },
+                    {
+                        "configMap": {
+                            "defaultMode": 420,
+                            "name": "webhook-policy"
+                        },
+                        "name": "policy"
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:25:53Z",
+                        "status": "True",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:25:51Z",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:25:53Z",
+                        "status": "True",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:25:53Z",
+                        "status": "True",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:25:51Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://d1426636450205e4849b509c18131ad5cf881b3d71f46ddd6b8b67f1b3d0e22a",
+                        "image": "sha256:e50d940e9d2c4d81e5b3506b2ed87bfc7e91267b36ff016eb4b4cb21c39a3331",
+                        "imageID": "docker.io/library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab",
+                        "lastState": {},
+                        "name": "webhook",
+                        "ready": true,
+                        "restartCount": 0,
+                        "started": true,
+                        "state": {
+                            "running": {
+                                "startedAt": "2026-11-29T05:25:52Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/app",
+                                "name": "app",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/tls",
+                                "name": "tls",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/policy",
+                                "name": "policy",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.16.0.104",
+                "hostIPs": [
+                    {
+                        "ip": "172.16.0.104"
+                    }
+                ],
+                "phase": "Running",
+                "podIP": "10.0.1.222",
+                "podIPs": [
+                    {
+                        "ip": "10.0.1.222"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-11-29T05:25:51Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Service\",\"metadata\":{\"annotations\":{},\"name\":\"channelguard-webhook\",\"namespace\":\"channelguard-system\"},\"spec\":{\"ports\":[{\"name\":\"p8443\",\"port\":8443,\"targetPort\":8443}],\"selector\":{\"app\":\"channelguard-webhook\"}}}\n"
+                },
+                "creationTimestamp": "2026-11-29T05:06:06Z",
+                "name": "channelguard-webhook",
+                "namespace": "channelguard-system",
+                "resourceVersion": "154929079",
+                "uid": "16eeda53-f0a1-418c-ac2c-680619a4d00a"
+            },
+            "spec": {
+                "clusterIP": "10.100.172.7",
+                "clusterIPs": [
+                    "10.100.172.7"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "p8443",
+                        "port": 8443,
+                        "protocol": "TCP",
+                        "targetPort": 8443
+                    }
+                ],
+                "selector": {
+                    "app": "channelguard-webhook"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolumeClaim",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolumeClaim\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"controller\",\"namespace\":\"channelguard-system\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"resources\":{\"requests\":{\"storage\":\"512Mi\"}},\"storageClassName\":\"\",\"volumeName\":\"channelguard-system-controller\"}}\n",
+                    "pv.kubernetes.io/bind-completed": "yes"
+                },
+                "creationTimestamp": "2026-11-29T05:06:05Z",
+                "finalizers": [
+                    "kubernetes.io/pvc-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "controller",
+                "namespace": "channelguard-system",
+                "resourceVersion": "154929151",
+                "uid": "8184f3c9-f6b5-4872-9323-6f01d9e543cb"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "resources": {
+                    "requests": {
+                        "storage": "512Mi"
+                    }
+                },
+                "storageClassName": "",
+                "volumeMode": "Filesystem",
+                "volumeName": "channelguard-system-controller"
+            },
+            "status": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "phase": "Bound"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

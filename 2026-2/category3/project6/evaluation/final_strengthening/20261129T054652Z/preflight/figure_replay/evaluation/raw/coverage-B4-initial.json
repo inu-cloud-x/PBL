@@ -1,0 +1,34 @@
+{
+  "scenario": "initial",
+  "configuration": "B4",
+  "runningTargetPods": 1,
+  "protectedPods": 1,
+  "coverage": 1.0,
+  "automaticallyProtectedPods": 0,
+  "unprotectedServingPods": 0,
+  "rows": [
+    {
+      "pod": "asset-client-b559f9b9c-s9fxj",
+      "uid": "4c71be61-8803-4d3b-b2f2-071929b2743d",
+      "automaticallyInjected": false,
+      "runtime": {
+        "filterCalls": 187,
+        "d2": true,
+        "d1": true,
+        "event": "PROTECTED_READY",
+        "ledger": {
+          "AppraisedValue": 100,
+          "Color": "channel-a",
+          "ID": "seed-channel-a",
+          "Owner": "owner-channel-a",
+          "Size": 5
+        },
+        "startupMs": 7316.244783,
+        "channel": "channel-a",
+        "policy": "channelguard-fabric-2.2.26-v1"
+      },
+      "serving": true,
+      "protected": true
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "finalQuery" : {
+    "attempted" : true,
+    "latencyMs" : 82.215434,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+      "Owner" : "bob",
+      "Size" : 2
+    },
+    "success" : true
+  },
+  "stage" : "initial",
+  "configuration" : "B0",
+  "filter" : {
+    "maxDepth" : 0,
+    "maxReferences" : 0,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.0,
+    "maxStreamBytes" : 0,
+    "maxArray" : 0,
+    "classes" : [ ],
+    "calls" : 0,
+    "rejects" : 0
+  },
+  "operations" : [ {
+    "valid" : true,
+    "latencyMs" : 737.010926,
+    "channel" : "channel-a",
+    "function" : "CreateAsset",
+    "txid" : "f01c50a7fbf19b449c6d4a3591f20454bb36239f3b560b2321f1d87eb7467b9e"
+  }, {
+    "attempted" : true,
+    "latencyMs" : 73.783724,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 10,
+      "Color" : "blue",
+      "ID" : "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+      "Owner" : "alice",
+      "Size" : 1
+    },
+    "success" : true
+  }, {
+    "valid" : true,
+    "latencyMs" : 367.159118,
+    "channel" : "channel-a",
+    "function" : "UpdateAsset",
+    "txid" : "e461170cb3172fb34aa68a8bf0d67e9aabd1813396cedf0d572c7b0af1ddad07"
+  }, {
+    "attempted" : true,
+    "latencyMs" : 34.761333,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+      "Owner" : "alice",
+      "Size" : 2
+    },
+    "success" : true
+  }, {
+    "valid" : true,
+    "latencyMs" : 298.060898,
+    "channel" : "channel-a",
+    "function" : "TransferAsset",
+    "txid" : "e67da4fb8a829aaacdfb54be655fab4580afb753da8fa92d27615ddd4fe427d5"
+  }, {
+    "attempted" : true,
+    "latencyMs" : 12.481891,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+      "Owner" : "bob",
+      "Size" : 2
+    },
+    "success" : true
+  } ],
+  "assetID" : "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+  "normalizedLedger" : {
+    "AppraisedValue" : 20,
+    "Color" : "red",
+    "Owner" : "bob",
+    "Size" : 2
+  }
+}

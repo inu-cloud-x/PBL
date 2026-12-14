@@ -1,0 +1,40 @@
+./scripts/reset-lab.sh
+deployment.apps/dapp scaled
+deployment.apps/wallet scaled
+pod/dapp-6cfbcf45c9-b4mqx condition met
+persistentvolumeclaim "wallet-approval-db" deleted
+deployment.apps/anvil restarted
+Waiting for deployment "anvil" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "anvil" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "anvil" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "anvil" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "anvil" rollout to finish: 0 of 1 updated replicas are available...
+deployment "anvil" successfully rolled out
+deployment.apps/anvil unchanged
+service/anvil unchanged
+deployment "anvil" successfully rolled out
+{"chain_id": 31337, "genesis_hash": "442f30f5612d8c8aceeea88376406b111e74a72722d654ebd36d5a29dfeeaf0b", "chain_execution_id": "8a8aa5e4-41e5-4ba1-a207-8e5ff2c00543", "token_contract": "0xa701C394f342fd2a67021ac9F2a85f3e644c8b37", "deployer": "0xE3C2d40DDdbae46886ecE0343DC7B09D810634fC", "treasury": "0xB70AbD739AdB42F9206D15Df410A03B4B186cAD8", "attacker": "0x65030fB0056A40948206982a41410c5Eb2BbE4D4", "beneficiary": "0x50a641F9C0F3D1a844c11fD8Abb6133634fDC353", "deployment_tx": "0x9b1004b3607d76759fb05824dbc8ff469f425a2ea6be86644f5308780b09833d", "deployed_at": "2026-12-08T06:59:05.170825+00:00", "initial_treasury_test": 1000, "initial_attacker_test": 0}
+serviceaccount/web-sa unchanged
+serviceaccount/wallet-sa unchanged
+persistentvolumeclaim/wallet-approval-db created
+deployment.apps/dapp configured
+service/dapp unchanged
+deployment.apps/wallet configured
+service/wallet unchanged
+deployment.apps/dapp scaled
+deployment.apps/wallet scaled
+deployment.apps/dapp restarted
+deployment.apps/wallet restarted
+Waiting for deployment "dapp" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "dapp" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "dapp" rollout to finish: 1 old replicas are pending termination...
+deployment "dapp" successfully rolled out
+Waiting for deployment "wallet" rollout to finish: 0 of 1 updated replicas are available...
+deployment "wallet" successfully rolled out
+Only KubeChainGuard chain and approval data reset; local keys preserved.
+./scripts/check-web-boundary.sh
+web Pod without administrator token: HTTP 401 PASS
+./scripts/with-apps.sh .venv/bin/python scripts/test-normal.py
+{"scenario": "N2", "verified_at": "2026-12-08T06:59:19.078296+00:00", "chain_id": 31337, "chain_run_id": "442f30f5612d8c8aceeea88376406b111e74a72722d654ebd36d5a29dfeeaf0b", "contract": "0xa701C394f342fd2a67021ac9F2a85f3e644c8b37", "treasury": "0xB70AbD739AdB42F9206D15Df410A03B4B186cAD8", "beneficiary": "0x50a641F9C0F3D1a844c11fD8Abb6133634fDC353", "attacker": "0x65030fB0056A40948206982a41410c5Eb2BbE4D4", "request_id": "8a14a5de-d414-4d6f-8fae-fc31a94e9c9c", "transaction_hash": "0x18371e01ff34a7ff723eb90ffe24f3cc111e43f1e7fe4a5672037c96f5a60019", "receipt_status": 1, "transfer_amount_test": 10, "treasury_before_test": 1000, "treasury_after_test": 990, "beneficiary_before_test": 0, "beneficiary_after_test": 10, "attacker_test": 0, "unauthorized_http_status": 401, "approval_status": "confirmed", "duplicate_hash_same": true}
+.venv/bin/python scripts/check-secret-exposure.py
+known test secret exposure in audit and workload logs: PASS

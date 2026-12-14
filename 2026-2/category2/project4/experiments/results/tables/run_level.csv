@@ -1,0 +1,17 @@
+method,window_s,detected,attacks,detection_rate,false_positive_runs,normals,false_positive_rate
+Ours,,40,45,0.889,5,32,0.156
+6-rule OR,5,35,45,0.778,5,32,0.156
+6-rule OR,10,34,45,0.756,5,32,0.156
+6-rule OR,30,20,45,0.444,5,32,0.156
+new destination,,20,45,0.444,0,32,0.0
+blocked,,20,45,0.444,0,32,0.0
+destination spread,5,10,45,0.222,0,32,0.0
+destination spread,10,10,45,0.222,0,32,0.0
+destination spread,30,15,45,0.333,0,32,0.0
+port spread,5,5,45,0.111,0,32,0.0
+port spread,10,5,45,0.111,0,32,0.0
+port spread,30,10,45,0.222,0,32,0.0
+management port,,10,45,0.222,0,32,0.0
+connection count,5,20,45,0.444,5,32,0.156
+connection count,10,14,45,0.311,5,32,0.156
+connection count,30,5,45,0.111,5,32,0.156

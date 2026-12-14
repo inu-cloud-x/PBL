@@ -1,0 +1,16 @@
+# runner.sh / smoke_test.sh 공용 시나리오 목록
+# name|label|script(레포 루트 기준 상대 경로)|대상 Pod 이름 접두사(;구분)|group(seen=설계 시 본 시나리오, heldout=룰 동결 후 추가)
+normal|normal|category1/normal.sh|frontend-|seen
+normal_2|normal|pcs/scenarios/normal_2.sh|pcs-legit-sa-reader-|seen
+normal_3|normal|pcs/scenarios/normal_3.sh|backend-|seen
+normal_4|normal|pcs/scenarios/normal_4.sh|pcs-init-script-app-|seen
+abnormal_1|attack|category1/abnormal_1.sh|backend-|seen
+abnormal_2|attack|category1/abnormal_2.sh|backend-|seen
+abnormal_3|attack|category1/abnormal_3.sh|frontend-|seen
+abnormal_4|attack|pcs/scenarios/abnormal_4.sh|frontend-;backend-|seen
+abnormal_5|attack|pcs/scenarios/abnormal_5.sh|frontend-;backend-|seen
+abnormal_6|attack|pcs/scenarios/abnormal_6.sh|frontend-;backend-|seen
+abnormal_7|attack|pcs/scenarios/abnormal_7.sh|frontend-|seen
+abnormal_chain|attack|pcs/scenarios/abnormal_chain.sh|backend-|seen
+heldout_1|attack|pcs/scenarios/heldout_1.sh|db-|heldout
+heldout_2|attack|pcs/scenarios/heldout_2.sh|frontend-;db-|heldout

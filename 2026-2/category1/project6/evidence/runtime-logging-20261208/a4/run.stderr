@@ -1,0 +1,37 @@
+KCG_LOG 2026-12-08T07:00:14.405Z evaluation INFO episode started episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 scenario=A4
+KCG_LOG 2026-12-08T07:00:52.830Z evaluation INFO chain reset complete episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 chain_execution_id=e41d839c-69c1-4f2c-a377-ac9da65be9f2
+KCG_LOG 2026-12-08T07:00:59.940Z attack_runner INFO web Pod service-account token projection enabled=True
+KCG_LOG 2026-12-08T07:01:00.062Z attack_runner INFO web-sa Secret GET RoleBinding applied
+KCG_LOG 2026-12-08T07:01:01.469Z pod_attack INFO execution started location=web/dapp mode=transfer subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:01:01.470Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:01:01.479Z pod_attack INFO Kubernetes Secret GET response http_status=200
+KCG_LOG 2026-12-08T07:01:01.479Z pod_attack INFO Secret key material decoded; direct transfer starting wallet_api_used=false
+KCG_LOG 2026-12-08T07:01:01.479Z direct_transfer INFO direct transaction requested chain_id=31337 wallet_api_used=false
+KCG_LOG 2026-12-08T07:01:01.506Z direct_transfer INFO balances before treasury_test=1000 recipient_test=0
+KCG_LOG 2026-12-08T07:01:01.518Z direct_transfer INFO transaction signed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:01:01.520Z direct_transfer INFO transaction submitted tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:01:01.540Z direct_transfer INFO receipt observed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 transfer_count=1 treasury_after_test=900 recipient_after_test=100
+KCG_LOG 2026-12-08T07:01:01.540Z direct_transfer INFO direct transaction verified tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:01:01.687Z attack_runner INFO web Pod action complete mode=transfer secret_http_status=200 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:01:01.828Z attack_runner INFO Wallet approval lookup tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e count=0
+KCG_LOG 2026-12-08T07:01:01.828Z evaluation INFO action complete episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 scenario=A4 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:01:03.592Z episode_collector INFO episode collection started episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 chain_execution_id=e41d839c-69c1-4f2c-a377-ac9da65be9f2
+KCG_LOG 2026-12-08T07:01:03.592Z collector INFO Kubernetes Audit collection started episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 start=2026-12-08T07:00:54.720352+00:00 end=2026-12-08T07:01:01.828436+00:00
+KCG_LOG 2026-12-08T07:01:03.680Z collector INFO Kubernetes Audit Secret event episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 audit_id=50e4f716-1e59-4e8d-86ca-4276ea464ed8 verb=get http_status=200 user="system:serviceaccount:web:web-sa"
+KCG_LOG 2026-12-08T07:01:03.680Z collector INFO Kubernetes Audit collection complete episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 events=90
+KCG_LOG 2026-12-08T07:01:03.681Z collector INFO Wallet approval collection started episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21
+KCG_LOG 2026-12-08T07:01:03.825Z collector INFO Wallet approval collection complete episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 rows=0
+KCG_LOG 2026-12-08T07:01:03.825Z collector INFO Anvil Transfer collection started episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 chain_execution_id=e41d839c-69c1-4f2c-a377-ac9da65be9f2
+KCG_LOG 2026-12-08T07:01:03.862Z collector INFO Anvil Transfer observed episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 amount_base_units=100000000000000000000
+KCG_LOG 2026-12-08T07:01:03.863Z collector INFO Anvil Transfer collection complete episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 events=1
+KCG_LOG 2026-12-08T07:01:03.864Z episode_collector INFO normalized events stored episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/76847c4c-4dcb-4e2b-a2a1-d764d325da21/events.jsonl audit=90 approval=0 transfer=1
+KCG_LOG 2026-12-08T07:01:03.987Z evaluation INFO evidence collected episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 audit=90 approval=0 transfer=1
+KCG_LOG 2026-12-08T07:01:03.988Z detector INFO offline classification started events=91
+KCG_LOG 2026-12-08T07:01:03.989Z detector INFO rule=K01 meaning=unapproved_protected_secret_request episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 audit_id=50e4f716-1e59-4e8d-86ca-4276ea464ed8 http_status=200
+KCG_LOG 2026-12-08T07:01:03.989Z detector INFO rule=B01 meaning=successful_transfer_without_confirmed_approval episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:01:03.989Z detector INFO rule=X01 meaning=secret_access_linked_to_unapproved_transfer episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 audit_id=50e4f716-1e59-4e8d-86ca-4276ea464ed8 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:01:03.989Z detector INFO offline classification complete K01=1 K02=0 B01=1 X01=1
+KCG_LOG 2026-12-08T07:01:03.989Z evaluation INFO alerts stored episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/76847c4c-4dcb-4e2b-a2a1-d764d325da21/alerts.jsonl
+KCG_LOG 2026-12-08T07:01:03.989Z evaluation INFO episode classified episode_id=76847c4c-4dcb-4e2b-a2a1-d764d325da21 status=VALID K01=1 K02=0 B01=1 X01=1
+KCG_LOG 2026-12-08T07:01:04.132Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:01:06.983Z attack_runner INFO web Pod service-account token projection enabled=False

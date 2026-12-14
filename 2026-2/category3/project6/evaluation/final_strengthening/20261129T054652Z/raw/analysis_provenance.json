@@ -1,0 +1,5 @@
+{
+  "script": "harness/analyze.py",
+  "rawOutlierPolicy": "retain all valid measurements; failed attempts retained separately",
+  "confidenceIntervals": "Student t intervals on independent run means; paired block differences for B0-versus-protected transaction mean deltas; no IID treatment of per-JVM samples"
+}

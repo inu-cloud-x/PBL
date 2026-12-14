@@ -1,0 +1,53 @@
+{
+  "apiVersion": "admissionregistration.k8s.io/v1",
+  "kind": "MutatingWebhookConfiguration",
+  "metadata": {
+    "name": "channelguard-mutate",
+    "labels": {
+      "app.kubernetes.io/part-of": "channelguard-lab"
+    }
+  },
+  "webhooks": [
+    {
+      "name": "mutate.channelguard.lab",
+      "admissionReviewVersions": [
+        "v1"
+      ],
+      "sideEffects": "None",
+      "failurePolicy": "Fail",
+      "timeoutSeconds": 5,
+      "namespaceSelector": {
+        "matchLabels": {
+          "kubernetes.io/metadata.name": "channelguard-client"
+        }
+      },
+      "clientConfig": {
+        "service": {
+          "namespace": "channelguard-system",
+          "name": "channelguard-webhook",
+          "port": 8443,
+          "path": "/mutate"
+        },
+        "caBundle": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUJrakNDQVRtZ0F3SUJBZ0lVYmZuaTgxNTN2VlhiOGEyUnVpUml4UTNXajNjd0NnWUlLb1pJemowRUF3SXcKSHpFZE1Cc0dBMVVFQXd3VVEyaGhibTVsYkVkMVlYSmtJSFJsYzNRZ1EwRXdIaGNOTWpZeE1USTVNRFV3TmpBMApXaGNOTWpZeE1qSTVNRFV3TmpBMFdqQWZNUjB3R3dZRFZRUUREQlJEYUdGdWJtVnNSM1ZoY21RZ2RHVnpkQ0JEClFUQlpNQk1HQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJNMmV0Q3hlWjRRZWMyeEdwZmE5VFlMK1drRnQKMCtJZmtsNCthcnVzSmE5S1FCY2hwUG13SzY3TWk3dldRQ0dPeVNOVEpSNEtMcGpuZU9leVhSR1ZlTHlqVXpCUgpNQjBHQTFVZERnUVdCQlM5dWthNDB1S1RqY2JVdFpsN0pnMWtSdFAvNVRBZkJnTlZIU01FR0RBV2dCUzl1a2E0CjB1S1RqY2JVdFpsN0pnMWtSdFAvNVRBUEJnTlZIUk1CQWY4RUJUQURBUUgvTUFvR0NDcUdTTTQ5QkFNQ0EwY0EKTUVRQ0lDTVk4Z0FHZ1RyWGQ1N01pNHdWaVBFSnJBUGplUEIxbzFNd1owNm1WZ05kQWlCRzFVQU01S2JlQy9acQpLT01JUXo0THBya3ZxQXNlbDNkUDFaNXFjTU4zeFE9PQotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg=="
+      },
+      "rules": [
+        {
+          "operations": [
+            "CREATE"
+          ],
+          "apiGroups": [
+            ""
+          ],
+          "apiVersions": [
+            "v1"
+          ],
+          "resources": [
+            "pods"
+          ],
+          "scope": "Namespaced"
+        }
+      ],
+      "reinvocationPolicy": "IfNeeded"
+    }
+  ]
+}

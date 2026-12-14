@@ -1,0 +1,42 @@
+{
+  "recordedAt": "2026-11-29T07:25:04.858847+00:00",
+  "originalFilesChecked": 329,
+  "changedOriginalFiles": [],
+  "missingOriginalFiles": [],
+  "originalSourceCompositeSha256": "39021f0b7b302c1d16f612db616d37ec3bc1db5b9dd07ae3c65baafffce45d48",
+  "finalSourceCompositeSha256": "39021f0b7b302c1d16f612db616d37ec3bc1db5b9dd07ae3c65baafffce45d48",
+  "sourceCompositeDefinition": "sorted original path-to-SHA256 map for client/src, channelguard, policies and original scripts",
+  "productionImplementationChanged": false,
+  "evaluationOnlyVariantDeployed": false,
+  "components": {
+    "sdkJar": {
+      "path": "client/target/dependency/fabric-sdk-java-2.2.26.jar",
+      "sha256": "73d3f8facdfafade5f2e0a6292c9495ec066d38a0a02ab25d57da290f8fb7888"
+    },
+    "approvedPolicy": {
+      "path": "policies/deserialization/approved.json",
+      "sha256": "463af4149941158bcc06f30c927db1aafc9d3d07c0db51e37378fc46ce87aae7"
+    },
+    "applicationBundle": {
+      "path": ".state/bundle/client.tgz",
+      "sha256": "a5f3be0acbf535173f9bb7508ca2aa7f97121c33657630d6be6afdcd10e51950"
+    },
+    "controllerBinary": {
+      "path": ".state/controller/server",
+      "sha256": "55519d647e621a668432aa8025c875643105e8c09ed222ffe98d44b1d4800377"
+    },
+    "imageDigests": {
+      "peer": "hyperledger/fabric-peer@sha256:18f7503cfc82f062708f93199d372e3f63b6a1b8ce168f20f387d2ce87aaf2eb",
+      "orderer": "hyperledger/fabric-orderer@sha256:d33a2714b6628d38a46b2e054d558e002cf2ee991828189741b3417c54e1ac0c",
+      "ca": "hyperledger/fabric-ca@sha256:1b64dc702bd400e14c8f452dedc0359b7dc06679b751b08937eb2bf2865fed40",
+      "java": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+      "alpine": "library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab"
+    }
+  },
+  "frozenOriginalArtifactBytesPreserved": true,
+  "unrelatedPodsPreservedBySnapshot": true,
+  "freshClusterInstallationTested": false,
+  "isolatedJavaRebuildMatchesFrozenBundle": true,
+  "independentlyRebuiltApplicationProtectionClasses": 10,
+  "bundledSDKMatchesFrozenOriginal": true
+}

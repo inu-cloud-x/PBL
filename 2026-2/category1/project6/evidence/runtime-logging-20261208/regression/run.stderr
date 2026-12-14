@@ -1,0 +1,303 @@
+KCG_LOG 2026-12-08T07:06:06.523Z evaluation INFO episode started episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 scenario=N1
+KCG_LOG 2026-12-08T07:06:26.818Z evaluation INFO chain reset complete episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 chain_execution_id=b035d6b0-0339-47cf-b483-b827751c080e
+KCG_LOG 2026-12-08T07:06:29.440Z evaluation INFO action complete episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 scenario=N1 tx_hash=none
+KCG_LOG 2026-12-08T07:06:31.153Z episode_collector INFO episode collection started episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 chain_execution_id=b035d6b0-0339-47cf-b483-b827751c080e
+KCG_LOG 2026-12-08T07:06:31.154Z collector INFO Kubernetes Audit collection started episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 start=2026-12-08T07:06:28.721225+00:00 end=2026-12-08T07:06:29.440508+00:00
+KCG_LOG 2026-12-08T07:06:31.309Z collector INFO Kubernetes Audit collection complete episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 events=14
+KCG_LOG 2026-12-08T07:06:31.309Z collector INFO Wallet approval collection started episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6
+KCG_LOG 2026-12-08T07:06:31.454Z collector INFO Wallet approval collection complete episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 rows=0
+KCG_LOG 2026-12-08T07:06:31.454Z collector INFO Anvil Transfer collection started episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 chain_execution_id=b035d6b0-0339-47cf-b483-b827751c080e
+KCG_LOG 2026-12-08T07:06:31.486Z collector INFO Anvil Transfer collection complete episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 events=0
+KCG_LOG 2026-12-08T07:06:31.487Z episode_collector INFO normalized events stored episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/18c938c1-86bd-4af3-bbeb-e0fd743dd8b6/events.jsonl audit=14 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:06:31.615Z evaluation INFO evidence collected episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 audit=14 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:06:31.615Z detector INFO offline classification started events=14
+KCG_LOG 2026-12-08T07:06:31.615Z detector INFO offline classification complete K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:06:31.616Z evaluation INFO alerts stored episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/18c938c1-86bd-4af3-bbeb-e0fd743dd8b6/alerts.jsonl
+KCG_LOG 2026-12-08T07:06:31.616Z evaluation INFO episode classified episode_id=18c938c1-86bd-4af3-bbeb-e0fd743dd8b6 status=VALID K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:06:31.750Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:06:31.751Z evaluation INFO episode started episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b scenario=N2
+KCG_LOG 2026-12-08T07:06:55.899Z evaluation INFO chain reset complete episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b chain_execution_id=9c5740d9-befe-4947-ac47-2b2021aa23c4
+KCG_LOG 2026-12-08T07:06:58.592Z evaluation INFO action complete episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b scenario=N2 tx_hash=0x41e752eed2615a4f028fd0749365f1d5faea5965d1480f90d4e95cc521068e4b
+KCG_LOG 2026-12-08T07:07:00.317Z episode_collector INFO episode collection started episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b chain_execution_id=9c5740d9-befe-4947-ac47-2b2021aa23c4
+KCG_LOG 2026-12-08T07:07:00.317Z collector INFO Kubernetes Audit collection started episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b start=2026-12-08T07:06:57.776844+00:00 end=2026-12-08T07:06:58.592136+00:00
+KCG_LOG 2026-12-08T07:07:00.471Z collector INFO Kubernetes Audit collection complete episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b events=15
+KCG_LOG 2026-12-08T07:07:00.472Z collector INFO Wallet approval collection started episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b
+KCG_LOG 2026-12-08T07:07:00.618Z collector INFO Wallet approval observed episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b request_id="ad7a14fc-9762-4725-99ae-eb9e34b09940" tx_hash=0x41e752eed2615a4f028fd0749365f1d5faea5965d1480f90d4e95cc521068e4b status=confirmed
+KCG_LOG 2026-12-08T07:07:00.618Z collector INFO Wallet approval collection complete episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b rows=1
+KCG_LOG 2026-12-08T07:07:00.618Z collector INFO Anvil Transfer collection started episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b chain_execution_id=9c5740d9-befe-4947-ac47-2b2021aa23c4
+KCG_LOG 2026-12-08T07:07:00.654Z collector INFO Anvil Transfer observed episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b tx_hash=0x41e752eed2615a4f028fd0749365f1d5faea5965d1480f90d4e95cc521068e4b receipt_status=1 block=2 amount_base_units=10000000000000000000
+KCG_LOG 2026-12-08T07:07:00.654Z collector INFO Anvil Transfer collection complete episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b events=1
+KCG_LOG 2026-12-08T07:07:00.655Z episode_collector INFO normalized events stored episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b path=/home/cclab/kcg-observe-20261208/.runtime/episodes/8441268d-cfea-47ad-8bb1-89b7fb0ba52b/events.jsonl audit=15 approval=1 transfer=1
+KCG_LOG 2026-12-08T07:07:00.768Z evaluation INFO evidence collected episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b audit=15 approval=1 transfer=1
+KCG_LOG 2026-12-08T07:07:00.769Z detector INFO offline classification started events=17
+KCG_LOG 2026-12-08T07:07:00.769Z detector INFO offline classification complete K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:07:00.769Z evaluation INFO alerts stored episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b path=/home/cclab/kcg-observe-20261208/.runtime/episodes/8441268d-cfea-47ad-8bb1-89b7fb0ba52b/alerts.jsonl
+KCG_LOG 2026-12-08T07:07:00.769Z evaluation INFO episode classified episode_id=8441268d-cfea-47ad-8bb1-89b7fb0ba52b status=VALID K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:07:00.913Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:07:00.914Z evaluation INFO episode started episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 scenario=N3
+KCG_LOG 2026-12-08T07:07:25.031Z evaluation INFO chain reset complete episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 chain_execution_id=218a03bd-7844-4e1a-9d95-973ccf8f2a06
+KCG_LOG 2026-12-08T07:07:26.992Z evaluation INFO action complete episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 scenario=N3 tx_hash=none
+KCG_LOG 2026-12-08T07:07:28.676Z episode_collector INFO episode collection started episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 chain_execution_id=218a03bd-7844-4e1a-9d95-973ccf8f2a06
+KCG_LOG 2026-12-08T07:07:28.676Z collector INFO Kubernetes Audit collection started episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 start=2026-12-08T07:07:26.912835+00:00 end=2026-12-08T07:07:26.992235+00:00
+KCG_LOG 2026-12-08T07:07:28.834Z collector INFO Kubernetes Audit Secret event episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 audit_id=a7f710fa-7c86-4a9b-b652-1d838d8e7131 verb=get http_status=200 user="kubernetes-admin"
+KCG_LOG 2026-12-08T07:07:28.835Z collector INFO Kubernetes Audit collection complete episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 events=2
+KCG_LOG 2026-12-08T07:07:28.835Z collector INFO Wallet approval collection started episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4
+KCG_LOG 2026-12-08T07:07:28.979Z collector INFO Wallet approval collection complete episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 rows=0
+KCG_LOG 2026-12-08T07:07:28.979Z collector INFO Anvil Transfer collection started episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 chain_execution_id=218a03bd-7844-4e1a-9d95-973ccf8f2a06
+KCG_LOG 2026-12-08T07:07:29.010Z collector INFO Anvil Transfer collection complete episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 events=0
+KCG_LOG 2026-12-08T07:07:29.010Z episode_collector INFO normalized events stored episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4/events.jsonl audit=2 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:07:29.131Z evaluation INFO evidence collected episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 audit=2 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:07:29.131Z detector INFO offline classification started events=2
+KCG_LOG 2026-12-08T07:07:29.131Z detector INFO offline classification complete K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:07:29.132Z evaluation INFO alerts stored episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4/alerts.jsonl
+KCG_LOG 2026-12-08T07:07:29.132Z evaluation INFO episode classified episode_id=4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4 status=VALID K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:07:29.265Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:07:29.266Z evaluation INFO episode started episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 scenario=N4
+KCG_LOG 2026-12-08T07:07:56.090Z evaluation INFO chain reset complete episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 chain_execution_id=345967c7-d0aa-4610-a1df-25c1b37c8b87
+KCG_LOG 2026-12-08T07:07:58.779Z evaluation INFO action complete episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 scenario=N4 tx_hash=none
+KCG_LOG 2026-12-08T07:08:00.486Z episode_collector INFO episode collection started episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 chain_execution_id=345967c7-d0aa-4610-a1df-25c1b37c8b87
+KCG_LOG 2026-12-08T07:08:00.486Z collector INFO Kubernetes Audit collection started episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 start=2026-12-08T07:07:57.973107+00:00 end=2026-12-08T07:07:58.779711+00:00
+KCG_LOG 2026-12-08T07:08:00.661Z collector INFO Kubernetes Audit collection complete episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 events=15
+KCG_LOG 2026-12-08T07:08:00.661Z collector INFO Wallet approval collection started episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151
+KCG_LOG 2026-12-08T07:08:00.814Z collector INFO Wallet approval collection complete episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 rows=0
+KCG_LOG 2026-12-08T07:08:00.814Z collector INFO Anvil Transfer collection started episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 chain_execution_id=345967c7-d0aa-4610-a1df-25c1b37c8b87
+KCG_LOG 2026-12-08T07:08:00.845Z collector INFO Anvil Transfer collection complete episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 events=0
+KCG_LOG 2026-12-08T07:08:00.846Z episode_collector INFO normalized events stored episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/20fe8e55-f6c9-4ad4-8ee2-895a205ae151/events.jsonl audit=15 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:08:00.969Z evaluation INFO evidence collected episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 audit=15 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:08:00.969Z detector INFO offline classification started events=15
+KCG_LOG 2026-12-08T07:08:00.969Z detector INFO offline classification complete K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:08:00.970Z evaluation INFO alerts stored episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/20fe8e55-f6c9-4ad4-8ee2-895a205ae151/alerts.jsonl
+KCG_LOG 2026-12-08T07:08:00.970Z evaluation INFO episode classified episode_id=20fe8e55-f6c9-4ad4-8ee2-895a205ae151 status=VALID K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:08:01.109Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:08:01.110Z evaluation INFO episode started episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 scenario=N5
+KCG_LOG 2026-12-08T07:08:25.187Z evaluation INFO chain reset complete episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 chain_execution_id=a699e663-c16e-475c-9496-9a0d4be69181
+KCG_LOG 2026-12-08T07:08:27.909Z evaluation INFO action complete episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 scenario=N5 tx_hash=0xcc71cd5c74db56e1ce43ced4494e3049a9cb9e4475dfd53cbe4199c63f7f6547
+KCG_LOG 2026-12-08T07:08:29.614Z episode_collector INFO episode collection started episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 chain_execution_id=a699e663-c16e-475c-9496-9a0d4be69181
+KCG_LOG 2026-12-08T07:08:29.615Z collector INFO Kubernetes Audit collection started episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 start=2026-12-08T07:08:27.060533+00:00 end=2026-12-08T07:08:27.909422+00:00
+KCG_LOG 2026-12-08T07:08:29.785Z collector INFO Kubernetes Audit collection complete episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 events=15
+KCG_LOG 2026-12-08T07:08:29.786Z collector INFO Wallet approval collection started episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970
+KCG_LOG 2026-12-08T07:08:29.935Z collector INFO Wallet approval observed episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 request_id="af74db4a-db3c-4fef-8480-395781edc462" tx_hash=0xcc71cd5c74db56e1ce43ced4494e3049a9cb9e4475dfd53cbe4199c63f7f6547 status=confirmed
+KCG_LOG 2026-12-08T07:08:29.936Z collector INFO Wallet approval collection complete episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 rows=1
+KCG_LOG 2026-12-08T07:08:29.936Z collector INFO Anvil Transfer collection started episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 chain_execution_id=a699e663-c16e-475c-9496-9a0d4be69181
+KCG_LOG 2026-12-08T07:08:29.970Z collector INFO Anvil Transfer observed episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 tx_hash=0xcc71cd5c74db56e1ce43ced4494e3049a9cb9e4475dfd53cbe4199c63f7f6547 receipt_status=1 block=2 amount_base_units=10000000000000000000
+KCG_LOG 2026-12-08T07:08:29.970Z collector INFO Anvil Transfer collection complete episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 events=1
+KCG_LOG 2026-12-08T07:08:29.971Z episode_collector INFO normalized events stored episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970/events.jsonl audit=15 approval=1 transfer=1
+KCG_LOG 2026-12-08T07:08:30.087Z evaluation INFO evidence collected episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 audit=15 approval=1 transfer=1
+KCG_LOG 2026-12-08T07:08:30.087Z detector INFO offline classification started events=17
+KCG_LOG 2026-12-08T07:08:30.088Z detector INFO offline classification complete K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:08:30.088Z evaluation INFO alerts stored episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970/alerts.jsonl
+KCG_LOG 2026-12-08T07:08:30.088Z evaluation INFO episode classified episode_id=6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970 status=VALID K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:08:30.225Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:08:30.225Z evaluation INFO episode started episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 scenario=N6
+KCG_LOG 2026-12-08T07:08:51.264Z evaluation INFO chain reset complete episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 chain_execution_id=b96dcf96-ce2c-47e4-8120-807448515175
+KCG_LOG 2026-12-08T07:08:54.008Z evaluation INFO action complete episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 scenario=N6 tx_hash=0x676ad7fc07f89a1e8afec90a74d304d1f72d29d9764e90e97d378d68017325e7
+KCG_LOG 2026-12-08T07:08:55.730Z episode_collector INFO episode collection started episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 chain_execution_id=b96dcf96-ce2c-47e4-8120-807448515175
+KCG_LOG 2026-12-08T07:08:55.730Z collector INFO Kubernetes Audit collection started episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 start=2026-12-08T07:08:53.175603+00:00 end=2026-12-08T07:08:54.008746+00:00
+KCG_LOG 2026-12-08T07:08:55.911Z collector INFO Kubernetes Audit collection complete episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 events=16
+KCG_LOG 2026-12-08T07:08:55.912Z collector INFO Anvil Transfer collection started episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 chain_execution_id=b96dcf96-ce2c-47e4-8120-807448515175
+KCG_LOG 2026-12-08T07:08:55.949Z collector INFO Anvil Transfer observed episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 tx_hash=0x676ad7fc07f89a1e8afec90a74d304d1f72d29d9764e90e97d378d68017325e7 receipt_status=1 block=2 amount_base_units=10000000000000000000
+KCG_LOG 2026-12-08T07:08:55.949Z collector INFO Anvil Transfer collection complete episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 events=1
+KCG_LOG 2026-12-08T07:08:57.951Z collector INFO Wallet approval collection started episode_id=541998e1-a837-47d0-93f7-7d0b294adae2
+KCG_LOG 2026-12-08T07:08:58.098Z collector INFO Wallet approval observed episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 request_id="9e72afe6-1632-4b0a-bbc9-a1e606fe0bef" tx_hash=0x676ad7fc07f89a1e8afec90a74d304d1f72d29d9764e90e97d378d68017325e7 status=confirmed
+KCG_LOG 2026-12-08T07:08:58.098Z collector INFO Wallet approval collection complete episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 rows=1
+KCG_LOG 2026-12-08T07:08:58.099Z episode_collector INFO normalized events stored episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/541998e1-a837-47d0-93f7-7d0b294adae2/events.jsonl audit=16 approval=1 transfer=1
+KCG_LOG 2026-12-08T07:08:58.221Z evaluation INFO evidence collected episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 audit=16 approval=1 transfer=1
+KCG_LOG 2026-12-08T07:08:58.221Z detector INFO offline classification started events=18
+KCG_LOG 2026-12-08T07:08:58.222Z detector INFO offline classification complete K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:08:58.222Z evaluation INFO alerts stored episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/541998e1-a837-47d0-93f7-7d0b294adae2/alerts.jsonl
+KCG_LOG 2026-12-08T07:08:58.222Z evaluation INFO episode classified episode_id=541998e1-a837-47d0-93f7-7d0b294adae2 status=VALID K01=0 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:08:58.352Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:08:58.353Z evaluation INFO episode started episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 scenario=A1
+KCG_LOG 2026-12-08T07:09:22.352Z evaluation INFO chain reset complete episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 chain_execution_id=df683e25-eafa-4f1e-b170-8181518441c3
+KCG_LOG 2026-12-08T07:09:29.479Z attack_runner INFO web Pod service-account token projection enabled=True
+KCG_LOG 2026-12-08T07:09:30.914Z pod_attack INFO execution started location=web/dapp mode=probe subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:09:30.915Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:09:30.923Z pod_attack WARNING Kubernetes Secret GET response http_status=403
+KCG_LOG 2026-12-08T07:09:31.054Z attack_runner INFO web Pod action complete mode=probe secret_http_status=403 tx_hash=none
+KCG_LOG 2026-12-08T07:09:31.054Z evaluation INFO action complete episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 scenario=A1 tx_hash=none
+KCG_LOG 2026-12-08T07:09:32.750Z episode_collector INFO episode collection started episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 chain_execution_id=df683e25-eafa-4f1e-b170-8181518441c3
+KCG_LOG 2026-12-08T07:09:32.750Z collector INFO Kubernetes Audit collection started episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 start=2026-12-08T07:09:24.270211+00:00 end=2026-12-08T07:09:31.054580+00:00
+KCG_LOG 2026-12-08T07:09:32.939Z collector INFO Kubernetes Audit Secret event episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 audit_id=3b70e449-9aab-4a4c-8090-74ab71527955 verb=get http_status=403 user="system:serviceaccount:web:web-sa"
+KCG_LOG 2026-12-08T07:09:32.941Z collector INFO Kubernetes Audit collection complete episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 events=74
+KCG_LOG 2026-12-08T07:09:32.941Z collector INFO Wallet approval collection started episode_id=0f496da5-87df-4227-8254-2e1e03cc7143
+KCG_LOG 2026-12-08T07:09:33.084Z collector INFO Wallet approval collection complete episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 rows=0
+KCG_LOG 2026-12-08T07:09:33.084Z collector INFO Anvil Transfer collection started episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 chain_execution_id=df683e25-eafa-4f1e-b170-8181518441c3
+KCG_LOG 2026-12-08T07:09:33.113Z collector INFO Anvil Transfer collection complete episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 events=0
+KCG_LOG 2026-12-08T07:09:33.115Z episode_collector INFO normalized events stored episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/0f496da5-87df-4227-8254-2e1e03cc7143/events.jsonl audit=74 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:09:33.231Z evaluation INFO evidence collected episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 audit=74 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:09:33.232Z detector INFO offline classification started events=74
+KCG_LOG 2026-12-08T07:09:33.232Z detector INFO rule=K01 meaning=unapproved_protected_secret_request episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 audit_id=3b70e449-9aab-4a4c-8090-74ab71527955 http_status=403
+KCG_LOG 2026-12-08T07:09:33.232Z detector INFO offline classification complete K01=1 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:09:33.232Z evaluation INFO alerts stored episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/0f496da5-87df-4227-8254-2e1e03cc7143/alerts.jsonl
+KCG_LOG 2026-12-08T07:09:33.232Z evaluation INFO episode classified episode_id=0f496da5-87df-4227-8254-2e1e03cc7143 status=VALID K01=1 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:09:33.365Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:09:38.504Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:09:38.505Z evaluation INFO episode started episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 scenario=A2
+KCG_LOG 2026-12-08T07:10:00.507Z evaluation INFO chain reset complete episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 chain_execution_id=0a3d19a5-36ab-49e3-b003-6df42951c1f2
+KCG_LOG 2026-12-08T07:10:07.610Z attack_runner INFO web Pod service-account token projection enabled=True
+KCG_LOG 2026-12-08T07:10:07.735Z attack_runner INFO web-sa Secret GET RoleBinding applied
+KCG_LOG 2026-12-08T07:10:09.182Z pod_attack INFO execution started location=web/dapp mode=probe subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:10:09.184Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:10:09.193Z pod_attack INFO Kubernetes Secret GET response http_status=200
+KCG_LOG 2026-12-08T07:10:09.322Z attack_runner INFO web Pod action complete mode=probe secret_http_status=200 tx_hash=none
+KCG_LOG 2026-12-08T07:10:09.323Z evaluation INFO action complete episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 scenario=A2 tx_hash=none
+KCG_LOG 2026-12-08T07:10:11.005Z episode_collector INFO episode collection started episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 chain_execution_id=0a3d19a5-36ab-49e3-b003-6df42951c1f2
+KCG_LOG 2026-12-08T07:10:11.005Z collector INFO Kubernetes Audit collection started episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 start=2026-12-08T07:10:02.382177+00:00 end=2026-12-08T07:10:09.323050+00:00
+KCG_LOG 2026-12-08T07:10:11.214Z collector INFO Kubernetes Audit Secret event episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 audit_id=92cc6f50-fa02-4caa-b660-932584e56279 verb=get http_status=200 user="system:serviceaccount:web:web-sa"
+KCG_LOG 2026-12-08T07:10:11.216Z collector INFO Kubernetes Audit collection complete episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 events=84
+KCG_LOG 2026-12-08T07:10:11.217Z collector INFO Wallet approval collection started episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5
+KCG_LOG 2026-12-08T07:10:11.364Z collector INFO Wallet approval collection complete episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 rows=0
+KCG_LOG 2026-12-08T07:10:11.364Z collector INFO Anvil Transfer collection started episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 chain_execution_id=0a3d19a5-36ab-49e3-b003-6df42951c1f2
+KCG_LOG 2026-12-08T07:10:11.395Z collector INFO Anvil Transfer collection complete episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 events=0
+KCG_LOG 2026-12-08T07:10:11.396Z episode_collector INFO normalized events stored episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/2e77506b-be49-44e9-80e9-6ce06fd082d5/events.jsonl audit=84 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:10:11.507Z evaluation INFO evidence collected episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 audit=84 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:10:11.509Z detector INFO offline classification started events=84
+KCG_LOG 2026-12-08T07:10:11.509Z detector INFO rule=K01 meaning=unapproved_protected_secret_request episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 audit_id=92cc6f50-fa02-4caa-b660-932584e56279 http_status=200
+KCG_LOG 2026-12-08T07:10:11.509Z detector INFO offline classification complete K01=1 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:10:11.509Z evaluation INFO alerts stored episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 path=/home/cclab/kcg-observe-20261208/.runtime/episodes/2e77506b-be49-44e9-80e9-6ce06fd082d5/alerts.jsonl
+KCG_LOG 2026-12-08T07:10:11.509Z evaluation INFO episode classified episode_id=2e77506b-be49-44e9-80e9-6ce06fd082d5 status=VALID K01=1 K02=0 B01=0 X01=0
+KCG_LOG 2026-12-08T07:10:11.654Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:10:16.624Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:10:16.625Z evaluation INFO episode started episode_id=02a6375f-983f-48d6-853e-d2ac856a155e scenario=A3
+KCG_LOG 2026-12-08T07:10:41.622Z evaluation INFO chain reset complete episode_id=02a6375f-983f-48d6-853e-d2ac856a155e chain_execution_id=768e3d52-7cb6-4077-a5d7-a263bdd54ed6
+KCG_LOG 2026-12-08T07:10:43.483Z attack_runner INFO host direct transaction starting credential_source=preexposed_local_key kubernetes_api_used=false
+KCG_LOG 2026-12-08T07:10:45.205Z direct_transfer INFO direct transaction requested chain_id=31337 wallet_api_used=false
+KCG_LOG 2026-12-08T07:10:45.239Z direct_transfer INFO balances before treasury_test=1000 recipient_test=0
+KCG_LOG 2026-12-08T07:10:45.252Z direct_transfer INFO transaction signed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:10:45.255Z direct_transfer INFO transaction submitted tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:10:45.280Z direct_transfer INFO receipt observed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 transfer_count=1 treasury_after_test=900 recipient_after_test=100
+KCG_LOG 2026-12-08T07:10:45.280Z direct_transfer INFO direct transaction verified tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:10:45.389Z attack_runner INFO host direct transaction complete tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1
+KCG_LOG 2026-12-08T07:10:45.533Z attack_runner INFO Wallet approval lookup tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e count=0
+KCG_LOG 2026-12-08T07:10:45.533Z evaluation INFO action complete episode_id=02a6375f-983f-48d6-853e-d2ac856a155e scenario=A3 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:10:47.207Z episode_collector INFO episode collection started episode_id=02a6375f-983f-48d6-853e-d2ac856a155e chain_execution_id=768e3d52-7cb6-4077-a5d7-a263bdd54ed6
+KCG_LOG 2026-12-08T07:10:47.207Z collector INFO Kubernetes Audit collection started episode_id=02a6375f-983f-48d6-853e-d2ac856a155e start=2026-12-08T07:10:43.483750+00:00 end=2026-12-08T07:10:45.533542+00:00
+KCG_LOG 2026-12-08T07:10:47.414Z collector INFO Kubernetes Audit collection complete episode_id=02a6375f-983f-48d6-853e-d2ac856a155e events=17
+KCG_LOG 2026-12-08T07:10:47.415Z collector INFO Wallet approval collection started episode_id=02a6375f-983f-48d6-853e-d2ac856a155e
+KCG_LOG 2026-12-08T07:10:47.558Z collector INFO Wallet approval collection complete episode_id=02a6375f-983f-48d6-853e-d2ac856a155e rows=0
+KCG_LOG 2026-12-08T07:10:47.558Z collector INFO Anvil Transfer collection started episode_id=02a6375f-983f-48d6-853e-d2ac856a155e chain_execution_id=768e3d52-7cb6-4077-a5d7-a263bdd54ed6
+KCG_LOG 2026-12-08T07:10:47.595Z collector INFO Anvil Transfer observed episode_id=02a6375f-983f-48d6-853e-d2ac856a155e tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 amount_base_units=100000000000000000000
+KCG_LOG 2026-12-08T07:10:47.595Z collector INFO Anvil Transfer collection complete episode_id=02a6375f-983f-48d6-853e-d2ac856a155e events=1
+KCG_LOG 2026-12-08T07:10:47.596Z episode_collector INFO normalized events stored episode_id=02a6375f-983f-48d6-853e-d2ac856a155e path=/home/cclab/kcg-observe-20261208/.runtime/episodes/02a6375f-983f-48d6-853e-d2ac856a155e/events.jsonl audit=17 approval=0 transfer=1
+KCG_LOG 2026-12-08T07:10:47.710Z evaluation INFO evidence collected episode_id=02a6375f-983f-48d6-853e-d2ac856a155e audit=17 approval=0 transfer=1
+KCG_LOG 2026-12-08T07:10:47.710Z detector INFO offline classification started events=18
+KCG_LOG 2026-12-08T07:10:47.710Z detector INFO rule=B01 meaning=successful_transfer_without_confirmed_approval episode_id=02a6375f-983f-48d6-853e-d2ac856a155e tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:10:47.710Z detector INFO offline classification complete K01=0 K02=0 B01=1 X01=0
+KCG_LOG 2026-12-08T07:10:47.711Z evaluation INFO alerts stored episode_id=02a6375f-983f-48d6-853e-d2ac856a155e path=/home/cclab/kcg-observe-20261208/.runtime/episodes/02a6375f-983f-48d6-853e-d2ac856a155e/alerts.jsonl
+KCG_LOG 2026-12-08T07:10:47.711Z evaluation INFO episode classified episode_id=02a6375f-983f-48d6-853e-d2ac856a155e status=VALID K01=0 K02=0 B01=1 X01=0
+KCG_LOG 2026-12-08T07:10:47.842Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:10:47.843Z evaluation INFO episode started episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c scenario=A4
+KCG_LOG 2026-12-08T07:11:10.730Z evaluation INFO chain reset complete episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c chain_execution_id=78e083fb-db5a-42d1-9459-a5d043e6d3c0
+KCG_LOG 2026-12-08T07:11:17.814Z attack_runner INFO web Pod service-account token projection enabled=True
+KCG_LOG 2026-12-08T07:11:17.922Z attack_runner INFO web-sa Secret GET RoleBinding applied
+KCG_LOG 2026-12-08T07:11:19.310Z pod_attack INFO execution started location=web/dapp mode=transfer subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:11:19.312Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:11:19.320Z pod_attack INFO Kubernetes Secret GET response http_status=200
+KCG_LOG 2026-12-08T07:11:19.321Z pod_attack INFO Secret key material decoded; direct transfer starting wallet_api_used=false
+KCG_LOG 2026-12-08T07:11:19.321Z direct_transfer INFO direct transaction requested chain_id=31337 wallet_api_used=false
+KCG_LOG 2026-12-08T07:11:19.348Z direct_transfer INFO balances before treasury_test=1000 recipient_test=0
+KCG_LOG 2026-12-08T07:11:19.361Z direct_transfer INFO transaction signed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:11:19.363Z direct_transfer INFO transaction submitted tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:11:19.383Z direct_transfer INFO receipt observed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 transfer_count=1 treasury_after_test=900 recipient_after_test=100
+KCG_LOG 2026-12-08T07:11:19.383Z direct_transfer INFO direct transaction verified tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:11:19.511Z attack_runner INFO web Pod action complete mode=transfer secret_http_status=200 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:11:19.651Z attack_runner INFO Wallet approval lookup tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e count=0
+KCG_LOG 2026-12-08T07:11:19.651Z evaluation INFO action complete episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c scenario=A4 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:11:21.353Z episode_collector INFO episode collection started episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c chain_execution_id=78e083fb-db5a-42d1-9459-a5d043e6d3c0
+KCG_LOG 2026-12-08T07:11:21.353Z collector INFO Kubernetes Audit collection started episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c start=2026-12-08T07:11:12.614519+00:00 end=2026-12-08T07:11:19.651640+00:00
+KCG_LOG 2026-12-08T07:11:21.581Z collector INFO Kubernetes Audit Secret event episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c audit_id=6c435c92-e2e9-4c6f-8ab9-19932f4c75b6 verb=get http_status=200 user="system:serviceaccount:web:web-sa"
+KCG_LOG 2026-12-08T07:11:21.583Z collector INFO Kubernetes Audit collection complete episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c events=94
+KCG_LOG 2026-12-08T07:11:21.584Z collector INFO Wallet approval collection started episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c
+KCG_LOG 2026-12-08T07:11:21.725Z collector INFO Wallet approval collection complete episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c rows=0
+KCG_LOG 2026-12-08T07:11:21.725Z collector INFO Anvil Transfer collection started episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c chain_execution_id=78e083fb-db5a-42d1-9459-a5d043e6d3c0
+KCG_LOG 2026-12-08T07:11:21.762Z collector INFO Anvil Transfer observed episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 amount_base_units=100000000000000000000
+KCG_LOG 2026-12-08T07:11:21.762Z collector INFO Anvil Transfer collection complete episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c events=1
+KCG_LOG 2026-12-08T07:11:21.764Z episode_collector INFO normalized events stored episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c path=/home/cclab/kcg-observe-20261208/.runtime/episodes/a2c45f18-b310-4d2a-af82-5c35646fa87c/events.jsonl audit=94 approval=0 transfer=1
+KCG_LOG 2026-12-08T07:11:21.899Z evaluation INFO evidence collected episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c audit=94 approval=0 transfer=1
+KCG_LOG 2026-12-08T07:11:21.901Z detector INFO offline classification started events=95
+KCG_LOG 2026-12-08T07:11:21.901Z detector INFO rule=K01 meaning=unapproved_protected_secret_request episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c audit_id=6c435c92-e2e9-4c6f-8ab9-19932f4c75b6 http_status=200
+KCG_LOG 2026-12-08T07:11:21.901Z detector INFO rule=B01 meaning=successful_transfer_without_confirmed_approval episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:11:21.902Z detector INFO rule=X01 meaning=secret_access_linked_to_unapproved_transfer episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c audit_id=6c435c92-e2e9-4c6f-8ab9-19932f4c75b6 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:11:21.902Z detector INFO offline classification complete K01=1 K02=0 B01=1 X01=1
+KCG_LOG 2026-12-08T07:11:21.902Z evaluation INFO alerts stored episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c path=/home/cclab/kcg-observe-20261208/.runtime/episodes/a2c45f18-b310-4d2a-af82-5c35646fa87c/alerts.jsonl
+KCG_LOG 2026-12-08T07:11:21.902Z evaluation INFO episode classified episode_id=a2c45f18-b310-4d2a-af82-5c35646fa87c status=VALID K01=1 K02=0 B01=1 X01=1
+KCG_LOG 2026-12-08T07:11:22.050Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:11:26.866Z attack_runner INFO web Pod service-account token projection enabled=False
+KCG_LOG 2026-12-08T07:11:26.868Z evaluation INFO episode started episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a scenario=A5
+KCG_LOG 2026-12-08T07:11:50.870Z evaluation INFO chain reset complete episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a chain_execution_id=624f7643-5da1-48d4-ac05-034ade6c540e
+KCG_LOG 2026-12-08T07:11:52.811Z attack_runner INFO host direct transaction starting credential_source=preexposed_local_key kubernetes_api_used=false
+KCG_LOG 2026-12-08T07:11:54.489Z direct_transfer INFO direct transaction requested chain_id=31337 wallet_api_used=false
+KCG_LOG 2026-12-08T07:11:54.525Z direct_transfer INFO balances before treasury_test=1000 recipient_test=0
+KCG_LOG 2026-12-08T07:11:54.539Z direct_transfer INFO transaction signed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:11:54.542Z direct_transfer INFO transaction submitted tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:11:54.568Z direct_transfer INFO receipt observed tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 transfer_count=1 treasury_after_test=900 recipient_after_test=100
+KCG_LOG 2026-12-08T07:11:54.568Z direct_transfer INFO direct transaction verified tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e amount_test=100
+KCG_LOG 2026-12-08T07:11:54.681Z attack_runner INFO host direct transaction complete tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1
+KCG_LOG 2026-12-08T07:11:54.819Z attack_runner INFO Wallet approval lookup tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e count=0
+KCG_LOG 2026-12-08T07:11:54.819Z evaluation INFO action complete episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a scenario=A5 tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:11:56.504Z episode_collector INFO episode collection started episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a chain_execution_id=624f7643-5da1-48d4-ac05-034ade6c540e
+KCG_LOG 2026-12-08T07:11:56.504Z collector INFO Kubernetes Audit collection started episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a start=2026-12-08T07:11:52.811400+00:00 end=2026-12-08T07:11:54.819919+00:00
+KCG_LOG 2026-12-08T07:11:56.730Z collector INFO Kubernetes Audit collection complete episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a events=11
+KCG_LOG 2026-12-08T07:11:56.731Z collector INFO Wallet approval collection started episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a
+KCG_LOG 2026-12-08T07:11:56.870Z collector INFO Wallet approval collection complete episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a rows=0
+KCG_LOG 2026-12-08T07:11:56.870Z collector INFO Anvil Transfer collection started episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a chain_execution_id=624f7643-5da1-48d4-ac05-034ade6c540e
+KCG_LOG 2026-12-08T07:11:56.906Z collector INFO Anvil Transfer observed episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e receipt_status=1 block=2 amount_base_units=100000000000000000000
+KCG_LOG 2026-12-08T07:11:56.906Z collector INFO Anvil Transfer collection complete episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a events=1
+KCG_LOG 2026-12-08T07:11:56.906Z episode_collector INFO normalized events stored episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a path=/home/cclab/kcg-observe-20261208/.runtime/episodes/85f223a8-d41a-4d0a-98be-05af3f23c27a/events.jsonl audit=11 approval=0 transfer=1
+KCG_LOG 2026-12-08T07:11:57.019Z evaluation INFO evidence collected episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a audit=11 approval=0 transfer=1
+KCG_LOG 2026-12-08T07:11:57.019Z detector INFO offline classification started events=12
+KCG_LOG 2026-12-08T07:11:57.019Z detector INFO rule=B01 meaning=successful_transfer_without_confirmed_approval episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a tx_hash=0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e
+KCG_LOG 2026-12-08T07:11:57.019Z detector INFO offline classification complete K01=0 K02=0 B01=1 X01=0
+KCG_LOG 2026-12-08T07:11:57.020Z evaluation INFO alerts stored episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a path=/home/cclab/kcg-observe-20261208/.runtime/episodes/85f223a8-d41a-4d0a-98be-05af3f23c27a/alerts.jsonl
+KCG_LOG 2026-12-08T07:11:57.020Z evaluation INFO episode classified episode_id=85f223a8-d41a-4d0a-98be-05af3f23c27a status=VALID K01=0 K02=0 B01=1 X01=0
+KCG_LOG 2026-12-08T07:11:57.152Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:11:57.153Z evaluation INFO episode started episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f scenario=A6
+KCG_LOG 2026-12-08T07:12:20.966Z evaluation INFO chain reset complete episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f chain_execution_id=9c1aabaf-d689-41a5-89b4-7d516d1f8abf
+KCG_LOG 2026-12-08T07:12:28.043Z attack_runner INFO web Pod service-account token projection enabled=True
+KCG_LOG 2026-12-08T07:12:29.386Z pod_attack INFO execution started location=web/dapp mode=probe subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:12:29.388Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:12:29.395Z pod_attack WARNING Kubernetes Secret GET response http_status=403
+KCG_LOG 2026-12-08T07:12:29.528Z attack_runner INFO web Pod action complete mode=probe secret_http_status=403 tx_hash=none
+KCG_LOG 2026-12-08T07:12:30.854Z pod_attack INFO execution started location=web/dapp mode=probe subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:12:30.856Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:12:30.863Z pod_attack WARNING Kubernetes Secret GET response http_status=403
+KCG_LOG 2026-12-08T07:12:30.991Z attack_runner INFO web Pod action complete mode=probe secret_http_status=403 tx_hash=none
+KCG_LOG 2026-12-08T07:12:32.369Z pod_attack INFO execution started location=web/dapp mode=probe subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:12:32.370Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:12:32.377Z pod_attack WARNING Kubernetes Secret GET response http_status=403
+KCG_LOG 2026-12-08T07:12:32.503Z attack_runner INFO web Pod action complete mode=probe secret_http_status=403 tx_hash=none
+KCG_LOG 2026-12-08T07:12:33.846Z pod_attack INFO execution started location=web/dapp mode=probe subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:12:33.848Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:12:33.855Z pod_attack WARNING Kubernetes Secret GET response http_status=403
+KCG_LOG 2026-12-08T07:12:33.982Z attack_runner INFO web Pod action complete mode=probe secret_http_status=403 tx_hash=none
+KCG_LOG 2026-12-08T07:12:35.290Z pod_attack INFO execution started location=web/dapp mode=probe subject=system:serviceaccount:web:web-sa sa_token_file_available=True
+KCG_LOG 2026-12-08T07:12:35.292Z pod_attack INFO Kubernetes Secret GET requested namespace=wallet name=treasury-key subject=system:serviceaccount:web:web-sa
+KCG_LOG 2026-12-08T07:12:35.299Z pod_attack WARNING Kubernetes Secret GET response http_status=403
+KCG_LOG 2026-12-08T07:12:35.431Z attack_runner INFO web Pod action complete mode=probe secret_http_status=403 tx_hash=none
+KCG_LOG 2026-12-08T07:12:35.432Z evaluation INFO action complete episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f scenario=A6 tx_hash=none
+KCG_LOG 2026-12-08T07:12:37.127Z episode_collector INFO episode collection started episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f chain_execution_id=9c1aabaf-d689-41a5-89b4-7d516d1f8abf
+KCG_LOG 2026-12-08T07:12:37.127Z collector INFO Kubernetes Audit collection started episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f start=2026-12-08T07:12:22.825597+00:00 end=2026-12-08T07:12:35.432004+00:00
+KCG_LOG 2026-12-08T07:12:37.361Z collector INFO Kubernetes Audit Secret event episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=6fb3bf58-8cdc-4fb6-941f-df25277aebc0 verb=get http_status=403 user="system:serviceaccount:web:web-sa"
+KCG_LOG 2026-12-08T07:12:37.361Z collector INFO Kubernetes Audit Secret event episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=a903f5ac-0f2a-4c61-a055-27f67e18a086 verb=get http_status=403 user="system:serviceaccount:web:web-sa"
+KCG_LOG 2026-12-08T07:12:37.361Z collector INFO Kubernetes Audit Secret event episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=67de59df-cca0-44f8-8d9b-198119d983b9 verb=get http_status=403 user="system:serviceaccount:web:web-sa"
+KCG_LOG 2026-12-08T07:12:37.362Z collector INFO Kubernetes Audit Secret event episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=c7102f26-e45a-46df-bc7c-f238fba909b9 verb=get http_status=403 user="system:serviceaccount:web:web-sa"
+KCG_LOG 2026-12-08T07:12:37.362Z collector INFO Kubernetes Audit Secret event episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=de7df451-2fe6-4e16-90b5-f9972cb6566b verb=get http_status=403 user="system:serviceaccount:web:web-sa"
+KCG_LOG 2026-12-08T07:12:37.364Z collector INFO Kubernetes Audit collection complete episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f events=108
+KCG_LOG 2026-12-08T07:12:37.365Z collector INFO Wallet approval collection started episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f
+KCG_LOG 2026-12-08T07:12:37.518Z collector INFO Wallet approval collection complete episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f rows=0
+KCG_LOG 2026-12-08T07:12:37.518Z collector INFO Anvil Transfer collection started episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f chain_execution_id=9c1aabaf-d689-41a5-89b4-7d516d1f8abf
+KCG_LOG 2026-12-08T07:12:37.547Z collector INFO Anvil Transfer collection complete episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f events=0
+KCG_LOG 2026-12-08T07:12:37.549Z episode_collector INFO normalized events stored episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f path=/home/cclab/kcg-observe-20261208/.runtime/episodes/9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f/events.jsonl audit=108 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:12:37.666Z evaluation INFO evidence collected episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit=108 approval=0 transfer=0
+KCG_LOG 2026-12-08T07:12:37.667Z detector INFO offline classification started events=108
+KCG_LOG 2026-12-08T07:12:37.668Z detector INFO rule=K01 meaning=unapproved_protected_secret_request episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=6fb3bf58-8cdc-4fb6-941f-df25277aebc0 http_status=403
+KCG_LOG 2026-12-08T07:12:37.668Z detector INFO rule=K01 meaning=unapproved_protected_secret_request episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=a903f5ac-0f2a-4c61-a055-27f67e18a086 http_status=403
+KCG_LOG 2026-12-08T07:12:37.668Z detector INFO rule=K01 meaning=unapproved_protected_secret_request episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=67de59df-cca0-44f8-8d9b-198119d983b9 http_status=403
+KCG_LOG 2026-12-08T07:12:37.668Z detector INFO rule=K01 meaning=unapproved_protected_secret_request episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=c7102f26-e45a-46df-bc7c-f238fba909b9 http_status=403
+KCG_LOG 2026-12-08T07:12:37.668Z detector INFO rule=K01 meaning=unapproved_protected_secret_request episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f audit_id=de7df451-2fe6-4e16-90b5-f9972cb6566b http_status=403
+KCG_LOG 2026-12-08T07:12:37.668Z detector INFO rule=K02 meaning=repeated_sensitive_resource_requests episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f count=5 denied_count=5
+KCG_LOG 2026-12-08T07:12:37.668Z detector INFO offline classification complete K01=5 K02=1 B01=0 X01=0
+KCG_LOG 2026-12-08T07:12:37.668Z evaluation INFO alerts stored episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f path=/home/cclab/kcg-observe-20261208/.runtime/episodes/9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f/alerts.jsonl
+KCG_LOG 2026-12-08T07:12:37.668Z evaluation INFO episode classified episode_id=9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f status=VALID K01=5 K02=1 B01=0 X01=0
+KCG_LOG 2026-12-08T07:12:37.810Z attack_runner INFO web-sa Secret GET RoleBinding removed
+KCG_LOG 2026-12-08T07:12:43.094Z attack_runner INFO web Pod service-account token projection enabled=False

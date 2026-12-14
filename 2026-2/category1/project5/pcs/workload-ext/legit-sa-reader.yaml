@@ -1,0 +1,32 @@
+# normal_2: k8s client 라이브러리처럼 엔트리포인트 프로세스가 주기적으로 SA 토큰을 읽는 정상 앱.
+# 기존 이미지(busybox:1.36.1)를 재사용한다. 토큰을 읽는 cat 은 컨테이너 PID 1(sh 루프)의 직계 자식이므로
+# PCS lineage 매크로에서 app 계열로 분류된다.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pcs-legit-sa-reader
+  namespace: pbl-security
+  labels:
+    app: pcs-legit-sa-reader
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: pcs-legit-sa-reader
+  template:
+    metadata:
+      labels:
+        app: pcs-legit-sa-reader
+        tier: api
+    spec:
+      containers:
+        - name: sa-reader
+          image: busybox:1.36.1
+          imagePullPolicy: IfNotPresent
+          command: ["/bin/sh", "-c"]
+          args:
+            - |
+              while true; do
+                cat /var/run/secrets/kubernetes.io/serviceaccount/token >/dev/null
+                sleep 5
+              done

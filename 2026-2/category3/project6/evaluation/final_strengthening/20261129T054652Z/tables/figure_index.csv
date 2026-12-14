@@ -1,0 +1,19 @@
+figure,inputs,caption,script
+E1-1_object_enforcement,raw/e1_enriched_cases.json,Frozen policy; all 25 inputs retained in denominator; not an RCE blocking rate.,harness/plots.py
+E1-2_normal_compatibility,raw/e1_enriched_cases.json; E1_deserialization/outputs/normal-configurations.json,Frozen v1 rejects Integer property; manually reviewed v2 is evaluation-only and not deployed.,harness/plots.py
+E1-3_boundaries,E1_deserialization/outputs/boundary-confirmation.json,Below-bound limits reject; equal/above-bound limits restore; byte bound rejects before SDK.,harness/plots.py
+E2-1_integrity,raw/e2_cases.json,Nine original negatives plus previously approved revision 1 under revision-2 policy. All three approved categories also tested.,harness/plots.py
+E2-2_ledger_access,raw/e2_cases.json,"D2 rejects before ledger access; denial is application approval, not Fabric MSP access denial.",harness/plots.py
+E3-1_lifecycle_coverage,raw/lifecycle_cases.json,"Snapshot observations, not unique Pod counts or continuous-time coverage. Failed initialization lowers Running coverage while service remains closed.",harness/plots.py
+E3-2_auto_and_serving,raw/lifecycle_cases.json,"Annotations alone are insufficient; runtime D1/D2 result, callback count and ledger access are checked.",harness/plots.py
+E3-3_recovery_and_success,raw/lifecycle_cases.json,"Outage requests are valid requests blocked by controller unavailability, not policy-invalid inputs.",harness/plots.py
+E4-1_restoration,E4_performance/sequential/; performance_run_level.csv,10 warm-ups/run. Per-JVM samples are not independent observations for confidence intervals.,harness/plots.py
+E4-2_cost_breakdown,performance_summary.csv; E4_performance/sequential/,"Read, verification, SDK and post checks timed directly. Diagnostics are separate overlapping work, not noisy end-to-end subtraction.",harness/plots.py
+E4-3_transaction_distribution,E4_performance/sequential/,Sequential transfer + query workload; all valid observed samples retained.,harness/plots.py
+E4-4_concurrent_throughput,performance_run_level.csv; E4_performance/concurrent/,Separate asset per worker avoids artificial same-key MVCC conflicts. Error bars = run SD. No saturation/max-capacity claim.,harness/plots.py
+E4-5_concurrent_latency,performance_run_level.csv; E4_performance/concurrent/,Tail percentiles from 150 transfers/level/config have limited precision.,harness/plots.py
+E4-6_admission_startup,E4_performance/admission-*.json; performance_run_level.csv,API roundtrip includes client/process/TLS/control-plane costs; handler-only distributions are reported separately.,harness/plots.py
+E4-7_resources,performance_run_level.csv; E4_performance/sequential/,"Container includes the same idle service JVM in all arms. Sampled peak, kernel peak, CPU throttling, heap and separate controller resources are also retained.",harness/plots.py
+P1_motivating_example,raw/e1_enriched_cases.json; preflight/IMPLEMENTATION_AUDIT.md,Structural flow plus actual fixture counts; both paths return no Channel for these unauthorized fixtures.,harness/plots.py
+P2_architecture,implementation_manifest/baseline_hashes.json; preflight/IMPLEMENTATION_AUDIT.md,Structural diagram; sample count and measurement axes not applicable.,harness/plots.py
+P8_related_work,related_work/comparison.csv; related_work/verified_references.md,Literature-derived capability descriptions; no fabricated experimental scores.,harness/plots.py

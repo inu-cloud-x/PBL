@@ -1,0 +1,2 @@
+[PCS:normal_3] 운영자 디버깅 명령
+Falco: kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix --since=10m | grep -E 'PBL_EVENT|PCS_EVENT'

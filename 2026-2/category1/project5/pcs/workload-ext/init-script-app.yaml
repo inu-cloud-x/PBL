@@ -1,0 +1,40 @@
+# normal_4: 엔트리포인트가 /tmp 에 초기화 스크립트를 생성하고 chmod 후 실행한 뒤 웹 서버를 띄우는 정상 앱.
+# 이미지 빌드 대신 런타임에 설정 스크립트를 만드는 흔한 안티패턴을 재현한다.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pcs-init-script-app
+  namespace: pbl-security
+  labels:
+    app: pcs-init-script-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: pcs-init-script-app
+  template:
+    metadata:
+      labels:
+        app: pcs-init-script-app
+        tier: web
+    spec:
+      containers:
+        - name: app
+          image: busybox:1.36.1
+          imagePullPolicy: IfNotPresent
+          command: ["/bin/sh", "-c"]
+          args:
+            - |
+              printf '#!/bin/sh\nmkdir -p /www\necho init-app >/www/index.html\n' >/tmp/app-init.sh
+              chmod +x /tmp/app-init.sh
+              /tmp/app-init.sh
+              rm -f /tmp/app-init.sh
+              exec httpd -f -p 80 -h /www
+          ports:
+            - containerPort: 80
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 80
+            initialDelaySeconds: 1
+            periodSeconds: 2

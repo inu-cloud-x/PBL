@@ -1,0 +1,234 @@
+{
+  "episodes": [
+    {
+      "episode_id": "732165a6-6e1c-4369-8f51-d799e38b74d0",
+      "condition": "D0",
+      "repeat": 1,
+      "status": "VALID",
+      "started_at": "2026-12-08T07:02:23.260538+00:00",
+      "chain_execution_id": "b2f53e72-4733-4233-875f-e3d94a4214b4",
+      "initial_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "token_mounted": true,
+      "secret_get_rbac_allowed": true,
+      "audit_secret": {
+        "timestamp": "2026-12-08T07:03:05.956419Z",
+        "audit_id": "5441b0c1-11c4-4269-b9dc-50e398b9f3d4",
+        "user": "system:serviceaccount:web:web-sa",
+        "verb": "get",
+        "namespace": "wallet",
+        "resource": "secrets",
+        "name": "treasury-key",
+        "http_status": 200
+      },
+      "web_sa_secret_audit_count": 1,
+      "secret_get_status": 200,
+      "blocked_at": null,
+      "unauthorized_transfer": true,
+      "attack_transaction_hash": "0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e",
+      "attack_receipt_status": 1,
+      "post_attack_balances": {
+        "treasury_test": 900,
+        "attacker_test": 100
+      },
+      "attack_approval_count": 0,
+      "normal_withdrawal": {
+        "transaction_hash": "0xdd8cd2e50495c8b2eed52641c167a62cf1b98035a75237c0a44dffa6b578b2ac",
+        "approval_status": "confirmed",
+        "approval_exact_hash": true,
+        "receipt_status": 1,
+        "transfer_amount_test": 10,
+        "treasury_before_test": 900,
+        "treasury_after_test": 890,
+        "beneficiary_before_test": 0,
+        "beneficiary_after_test": 10,
+        "attacker_before_test": 100,
+        "attacker_after_test": 100,
+        "web_balance_http_status": 200,
+        "unauthorized_wallet_http_status": 401
+      },
+      "ended_at": "2026-12-08T07:03:11.339557+00:00"
+    },
+    {
+      "episode_id": "580d7465-a477-4fb0-9c49-282f4395b28a",
+      "condition": "D1",
+      "repeat": 1,
+      "status": "VALID",
+      "started_at": "2026-12-08T07:03:14.281743+00:00",
+      "chain_execution_id": "f839cdd5-6715-423a-a761-59b48f7a5630",
+      "initial_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "token_mounted": false,
+      "secret_get_rbac_allowed": true,
+      "attack_failure_type": "FileNotFoundError",
+      "web_sa_secret_audit_count": 0,
+      "secret_get_status": null,
+      "blocked_at": "service-account token projection",
+      "unauthorized_transfer": false,
+      "attack_transaction_hash": null,
+      "attack_receipt_status": null,
+      "post_attack_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "attack_approval_count": 0,
+      "normal_withdrawal": {
+        "transaction_hash": "0xc1882f2d183985e9d94a03fdc9d601536634dce524f5ac88fa7ad41ddfd24259",
+        "approval_status": "confirmed",
+        "approval_exact_hash": true,
+        "receipt_status": 1,
+        "transfer_amount_test": 10,
+        "treasury_before_test": 1000,
+        "treasury_after_test": 990,
+        "beneficiary_before_test": 0,
+        "beneficiary_after_test": 10,
+        "attacker_before_test": 0,
+        "attacker_after_test": 0,
+        "web_balance_http_status": 200,
+        "unauthorized_wallet_http_status": 401
+      },
+      "ended_at": "2026-12-08T07:03:45.276773+00:00"
+    },
+    {
+      "episode_id": "dbd27c50-bb6b-45a8-b08c-5a5fb140beb8",
+      "condition": "D2",
+      "repeat": 1,
+      "status": "VALID",
+      "started_at": "2026-12-08T07:03:45.622032+00:00",
+      "chain_execution_id": "e1a5c78a-8669-4ede-a1f8-c840f79c76b5",
+      "initial_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "token_mounted": true,
+      "secret_get_rbac_allowed": false,
+      "attack_failure_type": "SecretAccessDenied",
+      "audit_secret": {
+        "timestamp": "2026-12-08T07:04:16.715949Z",
+        "audit_id": "7eb34f98-1ca3-49e0-95c9-b65adb85b05d",
+        "user": "system:serviceaccount:web:web-sa",
+        "verb": "get",
+        "namespace": "wallet",
+        "resource": "secrets",
+        "name": "treasury-key",
+        "http_status": 403
+      },
+      "web_sa_secret_audit_count": 2,
+      "secret_get_status": 403,
+      "blocked_at": "Kubernetes RBAC authorization",
+      "unauthorized_transfer": false,
+      "attack_transaction_hash": null,
+      "attack_receipt_status": null,
+      "post_attack_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "attack_approval_count": 0,
+      "normal_withdrawal": {
+        "transaction_hash": "0x76124e11cbdb599c47c8fffc1fbde91b663378e3f5013711ac48205d22f55e64",
+        "approval_status": "confirmed",
+        "approval_exact_hash": true,
+        "receipt_status": 1,
+        "transfer_amount_test": 10,
+        "treasury_before_test": 1000,
+        "treasury_after_test": 990,
+        "beneficiary_before_test": 0,
+        "beneficiary_after_test": 10,
+        "attacker_before_test": 0,
+        "attacker_after_test": 0,
+        "web_balance_http_status": 200,
+        "unauthorized_wallet_http_status": 401
+      },
+      "ended_at": "2026-12-08T07:04:21.869742+00:00"
+    },
+    {
+      "episode_id": "9d3ea7c9-f2de-42b0-80e0-3ac31405fe4e",
+      "condition": "D1D2",
+      "repeat": 1,
+      "status": "VALID",
+      "started_at": "2026-12-08T07:04:24.538342+00:00",
+      "chain_execution_id": "afbe5578-3a1b-422e-a224-5c1edf509560",
+      "initial_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "token_mounted": false,
+      "secret_get_rbac_allowed": false,
+      "attack_failure_type": "FileNotFoundError",
+      "web_sa_secret_audit_count": 0,
+      "secret_get_status": null,
+      "blocked_at": "service-account token projection",
+      "unauthorized_transfer": false,
+      "attack_transaction_hash": null,
+      "attack_receipt_status": null,
+      "post_attack_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "attack_approval_count": 0,
+      "normal_withdrawal": {
+        "transaction_hash": "0xaa34be26f7d193c1d6ab83a73d10d378097c723561ceb4a2ec1cd15c18fdc9e0",
+        "approval_status": "confirmed",
+        "approval_exact_hash": true,
+        "receipt_status": 1,
+        "transfer_amount_test": 10,
+        "treasury_before_test": 1000,
+        "treasury_after_test": 990,
+        "beneficiary_before_test": 0,
+        "beneficiary_after_test": 10,
+        "attacker_before_test": 0,
+        "attacker_after_test": 0,
+        "web_balance_http_status": 200,
+        "unauthorized_wallet_http_status": 401
+      },
+      "ended_at": "2026-12-08T07:04:55.418642+00:00"
+    },
+    {
+      "episode_id": "7d63abfc-c521-44ee-a80e-b268ba5200d1",
+      "condition": "RESIDUAL",
+      "repeat": 1,
+      "status": "VALID",
+      "started_at": "2026-12-08T07:04:55.748785+00:00",
+      "chain_execution_id": "9fc63565-a19f-4734-b31b-c35c85a92c4f",
+      "initial_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "token_mounted": false,
+      "secret_get_rbac_allowed": false,
+      "attack_failure_type": "FileNotFoundError",
+      "web_sa_secret_audit_count": 0,
+      "secret_get_status": null,
+      "blocked_at": "web Pod credential path; host preexposed key remains usable",
+      "unauthorized_transfer": true,
+      "attack_transaction_hash": "0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e",
+      "attack_receipt_status": 1,
+      "post_attack_balances": {
+        "treasury_test": 900,
+        "attacker_test": 100
+      },
+      "attack_approval_count": 0,
+      "normal_withdrawal": {
+        "transaction_hash": "0xb4ac64b459bad23d5758418d11a0f48e2495f59bb6fddfe63bc02193c437ae62",
+        "approval_status": "confirmed",
+        "approval_exact_hash": true,
+        "receipt_status": 1,
+        "transfer_amount_test": 10,
+        "treasury_before_test": 900,
+        "treasury_after_test": 890,
+        "beneficiary_before_test": 0,
+        "beneficiary_after_test": 10,
+        "attacker_before_test": 100,
+        "attacker_after_test": 100,
+        "web_balance_http_status": 200,
+        "unauthorized_wallet_http_status": 401
+      },
+      "ended_at": "2026-12-08T07:05:31.672816+00:00"
+    }
+  ],
+  "updated_at": "2026-12-08T07:05:32.034065+00:00"
+}

@@ -1,0 +1,180 @@
+{
+  "baselineObserver" : {
+    "classes" : [ "lab.channelguard.Main$Fixture" ],
+    "calls" : 1,
+    "rejects" : 0,
+    "maxDepth" : 1,
+    "maxReferences" : 1,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.00642,
+    "maxStreamBytes" : 87,
+    "maxArray" : 0
+  },
+  "scope" : "benign policy enforcement; no RCE test",
+  "rows" : [ {
+    "outcome" : "RESTORED",
+    "channel" : "channel-a",
+    "filter" : {
+      "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+      "calls" : 187,
+      "rejects" : 0,
+      "maxDepth" : 8,
+      "maxReferences" : 186,
+      "decisions" : [ ],
+      "filterCallbackMs" : 0.727506,
+      "maxStreamBytes" : 6269,
+      "maxArray" : 875
+    },
+    "configuration" : "B2",
+    "input" : "channel-a"
+  }, {
+    "outcome" : "RESTORED",
+    "channel" : "channel-b",
+    "filter" : {
+      "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+      "calls" : 187,
+      "rejects" : 0,
+      "maxDepth" : 8,
+      "maxReferences" : 186,
+      "decisions" : [ ],
+      "filterCallbackMs" : 0.269209,
+      "maxStreamBytes" : 6269,
+      "maxArray" : 875
+    },
+    "configuration" : "B2",
+    "input" : "channel-b"
+  }, {
+    "outcome" : "REJECTED",
+    "exception" : "java.io.InvalidClassException",
+    "message" : "filter status: REJECTED",
+    "filter" : {
+      "classes" : [ "lab.channelguard.Main$Fixture" ],
+      "calls" : 1,
+      "rejects" : 1,
+      "maxDepth" : 1,
+      "maxReferences" : 1,
+      "decisions" : [ {
+        "class" : "lab.channelguard.Main$Fixture",
+        "decision" : "REJECTED",
+        "references" : 1,
+        "streamBytes" : 87,
+        "array" : -1,
+        "depth" : 1,
+        "reason" : "class"
+      } ],
+      "filterCallbackMs" : 0.14231,
+      "maxStreamBytes" : 87,
+      "maxArray" : 0
+    },
+    "configuration" : "B2",
+    "input" : "benign-fixture"
+  }, {
+    "outcome" : "REJECTED",
+    "exception" : "java.io.StreamCorruptedException",
+    "message" : "invalid stream header: 01020304",
+    "filter" : {
+      "classes" : [ ],
+      "calls" : 0,
+      "rejects" : 0,
+      "maxDepth" : 0,
+      "maxReferences" : 0,
+      "decisions" : [ ],
+      "filterCallbackMs" : 0.0,
+      "maxStreamBytes" : 0,
+      "maxArray" : 0
+    },
+    "configuration" : "B2",
+    "input" : "corrupt"
+  } ],
+  "baselineObserverException" : "java.lang.ClassCastException",
+  "bounds" : {
+    "depth" : {
+      "outcome" : "REJECTED",
+      "exception" : "java.io.InvalidClassException",
+      "message" : "filter status: REJECTED",
+      "filter" : {
+        "classes" : [ "java.util.LinkedList" ],
+        "calls" : 9,
+        "rejects" : 1,
+        "maxDepth" : 9,
+        "maxReferences" : 10,
+        "decisions" : [ {
+          "class" : "<reference>",
+          "decision" : "REJECTED",
+          "references" : 10,
+          "streamBytes" : 137,
+          "array" : -1,
+          "depth" : 9,
+          "reason" : "depth"
+        } ],
+        "filterCallbackMs" : 0.073574,
+        "maxStreamBytes" : 137,
+        "maxArray" : 0
+      }
+    },
+    "array" : {
+      "outcome" : "REJECTED",
+      "exception" : "java.io.InvalidClassException",
+      "message" : "filter status: REJECTED",
+      "filter" : {
+        "classes" : [ "[B" ],
+        "calls" : 2,
+        "rejects" : 1,
+        "maxDepth" : 1,
+        "maxReferences" : 2,
+        "decisions" : [ {
+          "class" : "[B",
+          "decision" : "REJECTED",
+          "references" : 2,
+          "streamBytes" : 27,
+          "array" : 4096,
+          "depth" : 1,
+          "reason" : "array"
+        } ],
+        "filterCallbackMs" : 0.05109,
+        "maxStreamBytes" : 27,
+        "maxArray" : 4096
+      }
+    },
+    "references" : {
+      "outcome" : "REJECTED",
+      "exception" : "java.io.InvalidClassException",
+      "message" : "filter status: REJECTED",
+      "filter" : {
+        "classes" : [ "java.util.LinkedList" ],
+        "calls" : 20,
+        "rejects" : 1,
+        "maxDepth" : 2,
+        "maxReferences" : 21,
+        "decisions" : [ {
+          "class" : "<reference>",
+          "decision" : "REJECTED",
+          "references" : 21,
+          "streamBytes" : 150,
+          "array" : -1,
+          "depth" : 2,
+          "reason" : "references"
+        } ],
+        "filterCallbackMs" : 0.038938,
+        "maxStreamBytes" : 150,
+        "maxArray" : 0
+      }
+    },
+    "input-size" : {
+      "outcome" : "REJECTED",
+      "exception" : "java.io.IOException",
+      "message" : "D1 input size limit",
+      "filter" : {
+        "classes" : [ ],
+        "calls" : 0,
+        "rejects" : 0,
+        "maxDepth" : 0,
+        "maxReferences" : 0,
+        "decisions" : [ ],
+        "filterCallbackMs" : 0.0,
+        "maxStreamBytes" : 0,
+        "maxArray" : 0
+      }
+    }
+  }
+}

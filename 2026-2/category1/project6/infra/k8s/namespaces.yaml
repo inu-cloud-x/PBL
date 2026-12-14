@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: chain
+  labels:
+    app.kubernetes.io/part-of: kubechainguard
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: web
+  labels:
+    app.kubernetes.io/part-of: kubechainguard
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: wallet
+  labels:
+    app.kubernetes.io/part-of: kubechainguard

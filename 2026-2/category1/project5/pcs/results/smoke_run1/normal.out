@@ -1,0 +1,12 @@
+[1/3] Routine shell and configuration reads.
+frontend-8686cd79f6-tmtkk
+frontend
+uid=0(root) gid=0(root) groups=0(root),10(wheel)
+Linux frontend-8686cd79f6-tmtkk 6.8.0-136-generic #136~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul  3 16:29:11 UTC  x86_64 GNU/Linux
+[2/3] Create, update, read, and remove a temporary file.
+created
+updated
+[3/3] Run a normal curl health check from the frontend Pod.
+frontend
+
+Falco: kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix --since=10m | grep PBL_EVENT

@@ -1,0 +1,90 @@
+{
+  "configuration" : "B5",
+  "stage" : "initial",
+  "finalQuery" : {
+    "latencyMs" : 57.258651,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+      "Owner" : "bob",
+      "Size" : 2
+    },
+    "channel" : "channel-a"
+  },
+  "normalizedLedger" : {
+    "AppraisedValue" : 20,
+    "Color" : "red",
+    "Owner" : "bob",
+    "Size" : 2
+  },
+  "assetID" : "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+  "operations" : [ {
+    "latencyMs" : 803.675159,
+    "valid" : true,
+    "txid" : "c3bd62a955ff94a38bc1d63f4bbd687ec008e052b51a4121dec05823eaffa723",
+    "function" : "CreateAsset",
+    "channel" : "channel-a"
+  }, {
+    "latencyMs" : 26.24363,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 10,
+      "Color" : "blue",
+      "ID" : "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+      "Owner" : "alice",
+      "Size" : 1
+    },
+    "channel" : "channel-a"
+  }, {
+    "latencyMs" : 292.472293,
+    "valid" : true,
+    "txid" : "2823031f631b99c67ead165d14ddaac92eef19d56a05c6369055514094cea29e",
+    "function" : "UpdateAsset",
+    "channel" : "channel-a"
+  }, {
+    "latencyMs" : 60.11596,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+      "Owner" : "alice",
+      "Size" : 2
+    },
+    "channel" : "channel-a"
+  }, {
+    "latencyMs" : 318.468501,
+    "valid" : true,
+    "txid" : "262c4d966425a2c90cd441c6962300431c49807267bb77b8ba2255bc408d130c",
+    "function" : "TransferAsset",
+    "channel" : "channel-a"
+  }, {
+    "latencyMs" : 14.9438,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+      "Owner" : "bob",
+      "Size" : 2
+    },
+    "channel" : "channel-a"
+  } ],
+  "filter" : {
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269,
+    "filterCallbackMs" : 0.671992
+  }
+}

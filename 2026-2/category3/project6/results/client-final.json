@@ -1,0 +1,854 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "metadata": {
+                "annotations": {
+                    "deployment.kubernetes.io/revision": "25",
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"apps/v1\",\"kind\":\"Deployment\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"asset-client\",\"namespace\":\"channelguard-client\"},\"spec\":{\"replicas\":1,\"selector\":{\"matchLabels\":{\"app\":\"asset-client\"}},\"template\":{\"metadata\":{\"annotations\":{\"channelguard/bundle-sha256\":\"a5f3be0acbf535173f9bb7508ca2aa7f97121c33657630d6be6afdcd10e51950\"},\"labels\":{\"app\":\"asset-client\"}},\"spec\":{\"automountServiceAccountToken\":false,\"containers\":[{\"command\":[\"java\",\"-Xms64m\",\"-Xmx384m\",\"-cp\",\"/runtime/classes:/runtime/lib/*\",\"lab.channelguard.Main\",\"serve\"],\"env\":[{\"name\":\"CG_DATA\",\"value\":\"/tmp\"},{\"name\":\"CG_ARTIFACT_DIR\",\"value\":\"/artifacts\"},{\"name\":\"CG_POLICY_DIR\",\"value\":\"/policy\"},{\"name\":\"CG_D1\",\"value\":\"true\"},{\"name\":\"CG_D2\",\"value\":\"true\"},{\"name\":\"OTEL_SDK_DISABLED\",\"value\":\"true\"},{\"name\":\"OTEL_TRACES_EXPORTER\",\"value\":\"none\"},{\"name\":\"OTEL_METRICS_EXPORTER\",\"value\":\"none\"},{\"name\":\"OTEL_LOGS_EXPORTER\",\"value\":\"none\"},{\"name\":\"POD_NAMESPACE\",\"valueFrom\":{\"fieldRef\":{\"fieldPath\":\"metadata.namespace\"}}}],\"image\":\"library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f\",\"name\":\"client\",\"readinessProbe\":{\"failureThreshold\":30,\"httpGet\":{\"path\":\"/ready\",\"port\":8080},\"periodSeconds\":2},\"resources\":{\"limits\":{\"cpu\":\"1\",\"memory\":\"512Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"128Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"drop\":[\"ALL\"]},\"readOnlyRootFilesystem\":true},\"volumeMounts\":[{\"mountPath\":\"/runtime\",\"name\":\"runtime\",\"readOnly\":true},{\"mountPath\":\"/artifacts\",\"name\":\"artifacts\",\"readOnly\":true},{\"mountPath\":\"/policy\",\"name\":\"policy\",\"readOnly\":true},{\"mountPath\":\"/identity\",\"name\":\"identity\",\"readOnly\":true},{\"mountPath\":\"/tmp\",\"name\":\"tmp\"}]}],\"initContainers\":[{\"args\":[\"cd /bundle \\u0026\\u0026 sha256sum -c /policy/bundle.sha256 \\u0026\\u0026 tar xzf client.tgz -C /runtime\"],\"command\":[\"/bin/sh\",\"-ec\"],\"image\":\"library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f\",\"name\":\"verified-bundle\",\"resources\":{\"limits\":{\"cpu\":\"1\",\"memory\":\"128Mi\"},\"requests\":{\"cpu\":\"50m\",\"memory\":\"32Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"drop\":[\"ALL\"]},\"readOnlyRootFilesystem\":true},\"volumeMounts\":[{\"mountPath\":\"/bundle\",\"name\":\"bundle\",\"readOnly\":true},{\"mountPath\":\"/policy\",\"name\":\"policy\",\"readOnly\":true},{\"mountPath\":\"/runtime\",\"name\":\"runtime\"}]}],\"nodeSelector\":{\"kubernetes.io/hostname\":\"master\"},\"securityContext\":{\"runAsGroup\":1000,\"runAsNonRoot\":true,\"runAsUser\":1000,\"seccompProfile\":{\"type\":\"RuntimeDefault\"}},\"tolerations\":[{\"effect\":\"NoSchedule\",\"key\":\"node-role.kubernetes.io/control-plane\",\"operator\":\"Exists\"}],\"volumes\":[{\"name\":\"bundle\",\"persistentVolumeClaim\":{\"claimName\":\"bundle\",\"readOnly\":true}},{\"name\":\"artifacts\",\"persistentVolumeClaim\":{\"claimName\":\"artifacts\",\"readOnly\":true}},{\"emptyDir\":{},\"name\":\"runtime\"},{\"emptyDir\":{},\"name\":\"tmp\"},{\"name\":\"policy\",\"secret\":{\"secretName\":\"runtime-policy\"}},{\"name\":\"identity\",\"secret\":{\"secretName\":\"client-identity\"}}]}}}}\n"
+                },
+                "creationTimestamp": "2026-11-29T05:07:47Z",
+                "generation": 30,
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "asset-client",
+                "namespace": "channelguard-client",
+                "resourceVersion": "154938420",
+                "uid": "9348d344-6ef2-416c-b5f4-275fc26d059b"
+            },
+            "spec": {
+                "progressDeadlineSeconds": 600,
+                "replicas": 1,
+                "revisionHistoryLimit": 10,
+                "selector": {
+                    "matchLabels": {
+                        "app": "asset-client"
+                    }
+                },
+                "strategy": {
+                    "rollingUpdate": {
+                        "maxSurge": "25%",
+                        "maxUnavailable": "25%"
+                    },
+                    "type": "RollingUpdate"
+                },
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "channelguard/bundle-sha256": "a5f3be0acbf535173f9bb7508ca2aa7f97121c33657630d6be6afdcd10e51950",
+                            "kubectl.kubernetes.io/restartedAt": "2026-11-29T05:24:38Z"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "asset-client"
+                        }
+                    },
+                    "spec": {
+                        "automountServiceAccountToken": false,
+                        "containers": [
+                            {
+                                "command": [
+                                    "java",
+                                    "-Xms64m",
+                                    "-Xmx384m",
+                                    "-cp",
+                                    "/runtime/classes:/runtime/lib/*",
+                                    "lab.channelguard.Main",
+                                    "serve"
+                                ],
+                                "env": [
+                                    {
+                                        "name": "CG_DATA",
+                                        "value": "/tmp"
+                                    },
+                                    {
+                                        "name": "CG_ARTIFACT_DIR",
+                                        "value": "/artifacts"
+                                    },
+                                    {
+                                        "name": "CG_POLICY_DIR",
+                                        "value": "/policy"
+                                    },
+                                    {
+                                        "name": "CG_D1",
+                                        "value": "true"
+                                    },
+                                    {
+                                        "name": "CG_D2",
+                                        "value": "true"
+                                    },
+                                    {
+                                        "name": "OTEL_SDK_DISABLED",
+                                        "value": "true"
+                                    },
+                                    {
+                                        "name": "OTEL_TRACES_EXPORTER",
+                                        "value": "none"
+                                    },
+                                    {
+                                        "name": "OTEL_METRICS_EXPORTER",
+                                        "value": "none"
+                                    },
+                                    {
+                                        "name": "OTEL_LOGS_EXPORTER",
+                                        "value": "none"
+                                    },
+                                    {
+                                        "name": "POD_NAMESPACE",
+                                        "valueFrom": {
+                                            "fieldRef": {
+                                                "apiVersion": "v1",
+                                                "fieldPath": "metadata.namespace"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "client",
+                                "readinessProbe": {
+                                    "failureThreshold": 30,
+                                    "httpGet": {
+                                        "path": "/ready",
+                                        "port": 8080,
+                                        "scheme": "HTTP"
+                                    },
+                                    "periodSeconds": 2,
+                                    "successThreshold": 1,
+                                    "timeoutSeconds": 1
+                                },
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "1",
+                                        "memory": "512Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "100m",
+                                        "memory": "128Mi"
+                                    }
+                                },
+                                "securityContext": {
+                                    "allowPrivilegeEscalation": false,
+                                    "capabilities": {
+                                        "drop": [
+                                            "ALL"
+                                        ]
+                                    },
+                                    "readOnlyRootFilesystem": true
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/runtime",
+                                        "name": "runtime",
+                                        "readOnly": true
+                                    },
+                                    {
+                                        "mountPath": "/artifacts",
+                                        "name": "artifacts",
+                                        "readOnly": true
+                                    },
+                                    {
+                                        "mountPath": "/policy",
+                                        "name": "policy",
+                                        "readOnly": true
+                                    },
+                                    {
+                                        "mountPath": "/identity",
+                                        "name": "identity",
+                                        "readOnly": true
+                                    },
+                                    {
+                                        "mountPath": "/tmp",
+                                        "name": "tmp"
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "initContainers": [
+                            {
+                                "args": [
+                                    "cd /bundle \u0026\u0026 sha256sum -c /policy/bundle.sha256 \u0026\u0026 tar xzf client.tgz -C /runtime"
+                                ],
+                                "command": [
+                                    "/bin/sh",
+                                    "-ec"
+                                ],
+                                "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "verified-bundle",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "1",
+                                        "memory": "128Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "securityContext": {
+                                    "allowPrivilegeEscalation": false,
+                                    "capabilities": {
+                                        "drop": [
+                                            "ALL"
+                                        ]
+                                    },
+                                    "readOnlyRootFilesystem": true
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/bundle",
+                                        "name": "bundle",
+                                        "readOnly": true
+                                    },
+                                    {
+                                        "mountPath": "/policy",
+                                        "name": "policy",
+                                        "readOnly": true
+                                    },
+                                    {
+                                        "mountPath": "/runtime",
+                                        "name": "runtime"
+                                    }
+                                ]
+                            }
+                        ],
+                        "nodeSelector": {
+                            "kubernetes.io/hostname": "master"
+                        },
+                        "restartPolicy": "Always",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {
+                            "runAsGroup": 1000,
+                            "runAsNonRoot": true,
+                            "runAsUser": 1000,
+                            "seccompProfile": {
+                                "type": "RuntimeDefault"
+                            }
+                        },
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "node-role.kubernetes.io/control-plane",
+                                "operator": "Exists"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "name": "bundle",
+                                "persistentVolumeClaim": {
+                                    "claimName": "bundle",
+                                    "readOnly": true
+                                }
+                            },
+                            {
+                                "name": "artifacts",
+                                "persistentVolumeClaim": {
+                                    "claimName": "artifacts",
+                                    "readOnly": true
+                                }
+                            },
+                            {
+                                "emptyDir": {},
+                                "name": "runtime"
+                            },
+                            {
+                                "emptyDir": {},
+                                "name": "tmp"
+                            },
+                            {
+                                "name": "policy",
+                                "secret": {
+                                    "defaultMode": 420,
+                                    "secretName": "runtime-policy"
+                                }
+                            },
+                            {
+                                "name": "identity",
+                                "secret": {
+                                    "defaultMode": 420,
+                                    "secretName": "client-identity"
+                                }
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "availableReplicas": 1,
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-11-29T05:19:59Z",
+                        "lastUpdateTime": "2026-11-29T05:19:59Z",
+                        "message": "Deployment has minimum availability.",
+                        "reason": "MinimumReplicasAvailable",
+                        "status": "True",
+                        "type": "Available"
+                    },
+                    {
+                        "lastTransitionTime": "2026-11-29T05:07:47Z",
+                        "lastUpdateTime": "2026-11-29T05:24:51Z",
+                        "message": "ReplicaSet \"asset-client-555cb85656\" has successfully progressed.",
+                        "reason": "NewReplicaSetAvailable",
+                        "status": "True",
+                        "type": "Progressing"
+                    }
+                ],
+                "observedGeneration": 30,
+                "readyReplicas": 1,
+                "replicas": 1,
+                "updatedReplicas": 1
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "channelguard/bundle-sha256": "a5f3be0acbf535173f9bb7508ca2aa7f97121c33657630d6be6afdcd10e51950",
+                    "channelguard/protected-by": "channelguard-v1",
+                    "container.apparmor.security.beta.kubernetes.io/client": "localhost/kubearmor-channelguard-client-asset-client-client",
+                    "kubearmor-policy": "enabled",
+                    "kubearmor-visibility": "process,file,network,capabilities",
+                    "kubectl.kubernetes.io/restartedAt": "2026-11-29T05:24:38Z"
+                },
+                "creationTimestamp": "2026-11-29T05:24:38Z",
+                "generateName": "asset-client-555cb85656-",
+                "labels": {
+                    "app": "asset-client",
+                    "pod-template-hash": "555cb85656"
+                },
+                "name": "asset-client-555cb85656-zqdsr",
+                "namespace": "channelguard-client",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "ReplicaSet",
+                        "name": "asset-client-555cb85656",
+                        "uid": "08a67d5b-f14b-40bb-8b4d-ecfc8b1441f1"
+                    }
+                ],
+                "resourceVersion": "154938407",
+                "uid": "f140b49b-6540-40e1-879d-6cfdf3a988da"
+            },
+            "spec": {
+                "automountServiceAccountToken": false,
+                "containers": [
+                    {
+                        "command": [
+                            "java",
+                            "-Xms64m",
+                            "-Xmx384m",
+                            "-cp",
+                            "/runtime/classes:/runtime/lib/*",
+                            "lab.channelguard.Main",
+                            "serve"
+                        ],
+                        "env": [
+                            {
+                                "name": "CG_DATA",
+                                "value": "/tmp"
+                            },
+                            {
+                                "name": "CG_ARTIFACT_DIR",
+                                "value": "/artifacts"
+                            },
+                            {
+                                "name": "CG_POLICY_DIR",
+                                "value": "/policy"
+                            },
+                            {
+                                "name": "CG_D1",
+                                "value": "true"
+                            },
+                            {
+                                "name": "CG_D2",
+                                "value": "true"
+                            },
+                            {
+                                "name": "OTEL_SDK_DISABLED",
+                                "value": "true"
+                            },
+                            {
+                                "name": "OTEL_TRACES_EXPORTER",
+                                "value": "none"
+                            },
+                            {
+                                "name": "OTEL_METRICS_EXPORTER",
+                                "value": "none"
+                            },
+                            {
+                                "name": "OTEL_LOGS_EXPORTER",
+                                "value": "none"
+                            },
+                            {
+                                "name": "POD_NAMESPACE",
+                                "valueFrom": {
+                                    "fieldRef": {
+                                        "apiVersion": "v1",
+                                        "fieldPath": "metadata.namespace"
+                                    }
+                                }
+                            }
+                        ],
+                        "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "client",
+                        "readinessProbe": {
+                            "failureThreshold": 30,
+                            "httpGet": {
+                                "path": "/ready",
+                                "port": 8080,
+                                "scheme": "HTTP"
+                            },
+                            "periodSeconds": 2,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 1
+                        },
+                        "resources": {
+                            "limits": {
+                                "cpu": "1",
+                                "memory": "512Mi"
+                            },
+                            "requests": {
+                                "cpu": "100m",
+                                "memory": "128Mi"
+                            }
+                        },
+                        "securityContext": {
+                            "allowPrivilegeEscalation": false,
+                            "capabilities": {
+                                "drop": [
+                                    "ALL"
+                                ]
+                            },
+                            "readOnlyRootFilesystem": true
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/runtime",
+                                "name": "runtime",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/artifacts",
+                                "name": "artifacts",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/policy",
+                                "name": "policy",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/identity",
+                                "name": "identity",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/tmp",
+                                "name": "tmp"
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "initContainers": [
+                    {
+                        "args": [
+                            "cd /bundle \u0026\u0026 sha256sum -c /policy/bundle.sha256 \u0026\u0026 tar xzf client.tgz -C /runtime"
+                        ],
+                        "command": [
+                            "/bin/sh",
+                            "-ec"
+                        ],
+                        "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "verified-bundle",
+                        "resources": {
+                            "limits": {
+                                "cpu": "1",
+                                "memory": "128Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "securityContext": {
+                            "allowPrivilegeEscalation": false,
+                            "capabilities": {
+                                "drop": [
+                                    "ALL"
+                                ]
+                            },
+                            "readOnlyRootFilesystem": true
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/bundle",
+                                "name": "bundle",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/policy",
+                                "name": "policy",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/runtime",
+                                "name": "runtime"
+                            }
+                        ]
+                    }
+                ],
+                "nodeName": "master",
+                "nodeSelector": {
+                    "kubernetes.io/hostname": "master"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Always",
+                "schedulerName": "default-scheduler",
+                "securityContext": {
+                    "runAsGroup": 1000,
+                    "runAsNonRoot": true,
+                    "runAsUser": 1000,
+                    "seccompProfile": {
+                        "type": "RuntimeDefault"
+                    }
+                },
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "node-role.kubernetes.io/control-plane",
+                        "operator": "Exists"
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "bundle",
+                        "persistentVolumeClaim": {
+                            "claimName": "bundle",
+                            "readOnly": true
+                        }
+                    },
+                    {
+                        "name": "artifacts",
+                        "persistentVolumeClaim": {
+                            "claimName": "artifacts",
+                            "readOnly": true
+                        }
+                    },
+                    {
+                        "emptyDir": {},
+                        "name": "runtime"
+                    },
+                    {
+                        "emptyDir": {},
+                        "name": "tmp"
+                    },
+                    {
+                        "name": "policy",
+                        "secret": {
+                            "defaultMode": 420,
+                            "secretName": "runtime-policy"
+                        }
+                    },
+                    {
+                        "name": "identity",
+                        "secret": {
+                            "defaultMode": 420,
+                            "secretName": "client-identity"
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:24:40Z",
+                        "status": "True",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:24:41Z",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:24:51Z",
+                        "status": "True",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:24:51Z",
+                        "status": "True",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T05:24:38Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://032852e85b6f5c097674e39253d4a4d6909f1cfec22fb5460c111fd7adfc9c15",
+                        "image": "sha256:6e3184280c2ed001f9bc8c38008bd96904c23f1c065fad808becc5ce92c0b34f",
+                        "imageID": "docker.io/library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+                        "lastState": {},
+                        "name": "client",
+                        "ready": true,
+                        "restartCount": 0,
+                        "started": true,
+                        "state": {
+                            "running": {
+                                "startedAt": "2026-11-29T05:24:41Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/runtime",
+                                "name": "runtime",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/artifacts",
+                                "name": "artifacts",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/policy",
+                                "name": "policy",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/identity",
+                                "name": "identity",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/tmp",
+                                "name": "tmp"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.16.0.104",
+                "hostIPs": [
+                    {
+                        "ip": "172.16.0.104"
+                    }
+                ],
+                "initContainerStatuses": [
+                    {
+                        "containerID": "containerd://a04de3b78d21d16c313e5b712e9da4b091b755c56e78013ed5ef340eeeafc975",
+                        "image": "sha256:6e3184280c2ed001f9bc8c38008bd96904c23f1c065fad808becc5ce92c0b34f",
+                        "imageID": "docker.io/library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+                        "lastState": {},
+                        "name": "verified-bundle",
+                        "ready": true,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://a04de3b78d21d16c313e5b712e9da4b091b755c56e78013ed5ef340eeeafc975",
+                                "exitCode": 0,
+                                "finishedAt": "2026-11-29T05:24:40Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-11-29T05:24:39Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/bundle",
+                                "name": "bundle",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/policy",
+                                "name": "policy",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/runtime",
+                                "name": "runtime"
+                            }
+                        ]
+                    }
+                ],
+                "phase": "Running",
+                "podIP": "10.0.1.62",
+                "podIPs": [
+                    {
+                        "ip": "10.0.1.62"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-11-29T05:24:38Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Service\",\"metadata\":{\"annotations\":{},\"name\":\"asset-client\",\"namespace\":\"channelguard-client\"},\"spec\":{\"ports\":[{\"name\":\"p8080\",\"port\":8080,\"targetPort\":8080}],\"selector\":{\"app\":\"asset-client\"}}}\n"
+                },
+                "creationTimestamp": "2026-11-29T05:07:47Z",
+                "name": "asset-client",
+                "namespace": "channelguard-client",
+                "resourceVersion": "154929776",
+                "uid": "0f75e8f4-0128-4de6-9f90-82777e0b4dac"
+            },
+            "spec": {
+                "clusterIP": "10.99.143.192",
+                "clusterIPs": [
+                    "10.99.143.192"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "p8080",
+                        "port": 8080,
+                        "protocol": "TCP",
+                        "targetPort": 8080
+                    }
+                ],
+                "selector": {
+                    "app": "asset-client"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolumeClaim",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolumeClaim\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"artifacts\",\"namespace\":\"channelguard-client\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"resources\":{\"requests\":{\"storage\":\"512Mi\"}},\"storageClassName\":\"\",\"volumeName\":\"channelguard-client-artifacts\"}}\n",
+                    "pv.kubernetes.io/bind-completed": "yes"
+                },
+                "creationTimestamp": "2026-11-29T05:01:32Z",
+                "finalizers": [
+                    "kubernetes.io/pvc-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "artifacts",
+                "namespace": "channelguard-client",
+                "resourceVersion": "154927290",
+                "uid": "c58b8c6a-79cf-46a9-a963-6db311be55d6"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "resources": {
+                    "requests": {
+                        "storage": "512Mi"
+                    }
+                },
+                "storageClassName": "",
+                "volumeMode": "Filesystem",
+                "volumeName": "channelguard-client-artifacts"
+            },
+            "status": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "phase": "Bound"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolumeClaim",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolumeClaim\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"bundle\",\"namespace\":\"channelguard-client\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"resources\":{\"requests\":{\"storage\":\"512Mi\"}},\"storageClassName\":\"\",\"volumeName\":\"channelguard-client-bundle\"}}\n",
+                    "pv.kubernetes.io/bind-completed": "yes"
+                },
+                "creationTimestamp": "2026-11-29T05:01:31Z",
+                "finalizers": [
+                    "kubernetes.io/pvc-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "bundle",
+                "namespace": "channelguard-client",
+                "resourceVersion": "154927288",
+                "uid": "fb067ce5-7317-43cf-90ee-526c8c9f5034"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "resources": {
+                    "requests": {
+                        "storage": "512Mi"
+                    }
+                },
+                "storageClassName": "",
+                "volumeMode": "Filesystem",
+                "volumeName": "channelguard-client-bundle"
+            },
+            "status": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "phase": "Bound"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

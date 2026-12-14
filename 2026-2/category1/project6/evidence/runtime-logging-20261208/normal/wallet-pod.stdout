@@ -1,0 +1,14 @@
+KCG_LOG 2026-12-08T06:59:16.957Z wallet WARNING administrator authentication denied path="/withdraw" http_status=401
+KCG_LOG 2026-12-08T06:59:18.872Z wallet WARNING administrator authentication denied path="/withdraw" http_status=401
+KCG_LOG 2026-12-08T06:59:18.877Z wallet INFO administrator authentication allowed path="/withdraw"
+KCG_LOG 2026-12-08T06:59:18.878Z wallet INFO withdrawal received request_id="8a14a5de-d414-4d6f-8fae-fc31a94e9c9c" recipient=0x50a641F9C0F3D1a844c11fD8Abb6133634fDC353 amount_test=10
+KCG_LOG 2026-12-08T06:59:18.903Z wallet INFO transaction signed request_id="8a14a5de-d414-4d6f-8fae-fc31a94e9c9c" tx_hash=0x18371e01ff34a7ff723eb90ffe24f3cc111e43f1e7fe4a5672037c96f5a60019 chain_id=31337
+KCG_LOG 2026-12-08T06:59:18.953Z wallet INFO approval stored request_id="8a14a5de-d414-4d6f-8fae-fc31a94e9c9c" tx_hash=0x18371e01ff34a7ff723eb90ffe24f3cc111e43f1e7fe4a5672037c96f5a60019 status=signed
+KCG_LOG 2026-12-08T06:59:18.956Z wallet INFO transaction submitted request_id="8a14a5de-d414-4d6f-8fae-fc31a94e9c9c" tx_hash=0x18371e01ff34a7ff723eb90ffe24f3cc111e43f1e7fe4a5672037c96f5a60019
+KCG_LOG 2026-12-08T06:59:18.988Z wallet INFO receipt verified request_id="8a14a5de-d414-4d6f-8fae-fc31a94e9c9c" tx_hash=0x18371e01ff34a7ff723eb90ffe24f3cc111e43f1e7fe4a5672037c96f5a60019 receipt_status=1 block=2 transfer_count=1 amount_test=10
+KCG_LOG 2026-12-08T06:59:19.004Z wallet INFO approval updated request_id="8a14a5de-d414-4d6f-8fae-fc31a94e9c9c" tx_hash=0x18371e01ff34a7ff723eb90ffe24f3cc111e43f1e7fe4a5672037c96f5a60019 status=confirmed
+KCG_LOG 2026-12-08T06:59:19.004Z wallet INFO withdrawal response request_id="8a14a5de-d414-4d6f-8fae-fc31a94e9c9c" tx_hash=0x18371e01ff34a7ff723eb90ffe24f3cc111e43f1e7fe4a5672037c96f5a60019 http_status=200
+KCG_LOG 2026-12-08T06:59:19.010Z wallet INFO administrator authentication allowed path="/withdraw"
+KCG_LOG 2026-12-08T06:59:19.011Z wallet INFO withdrawal received request_id="8a14a5de-d414-4d6f-8fae-fc31a94e9c9c" recipient=0x50a641F9C0F3D1a844c11fD8Abb6133634fDC353 amount_test=10
+KCG_LOG 2026-12-08T06:59:19.011Z wallet INFO withdrawal idempotent response request_id="8a14a5de-d414-4d6f-8fae-fc31a94e9c9c" tx_hash=0x18371e01ff34a7ff723eb90ffe24f3cc111e43f1e7fe4a5672037c96f5a60019 status=confirmed http_status=200
+KCG_LOG 2026-12-08T06:59:19.016Z wallet INFO administrator authentication allowed path="/approvals/8a14a5de-d414-4d6f-8fae-fc31a94e9c9c"

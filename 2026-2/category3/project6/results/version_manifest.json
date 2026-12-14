@@ -1,0 +1,86 @@
+{
+  "recorded_at": "2026-11-29T04:48:47.296156+00:00",
+  "platform": "Linux-6.8.0-137-generic-x86_64-with-glibc2.39",
+  "tools": {
+    "java": {
+      "command": [
+        "java",
+        "-version"
+      ],
+      "exit_code": 0,
+      "output": "openjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)\nOpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)\n"
+    },
+    "maven": {
+      "command": [
+        "mvn",
+        "-version"
+      ],
+      "exit_code": 0,
+      "output": "Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)\nMaven home: /home/cclab/ChannelGuard/tools/apache-maven-3.9.9\nJava version: 17.0.21.1, vendor: Eclipse Adoptium, runtime: /home/cclab/ChannelGuard/tools/jdk-17.0.21.1+2\nDefault locale: en, platform encoding: UTF-8\nOS name: \"linux\", version: \"6.8.0-137-generic\", arch: \"amd64\", family: \"unix\"\n"
+    },
+    "go": {
+      "command": [
+        "go",
+        "version"
+      ],
+      "exit_code": 0,
+      "output": "go version go1.25.1 linux/amd64\n"
+    },
+    "kubernetes": {
+      "command": [
+        "kubectl",
+        "version",
+        "-o",
+        "json"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"clientVersion\": {\n    \"major\": \"1\",\n    \"minor\": \"32\",\n    \"gitVersion\": \"v1.32.0\",\n    \"gitCommit\": \"70d3cc986aa8221cd1dfb1121852688902d3bf53\",\n    \"gitTreeState\": \"clean\",\n    \"buildDate\": \"2024-12-11T18:05:36Z\",\n    \"goVersion\": \"go1.23.3\",\n    \"compiler\": \"gc\",\n    \"platform\": \"linux/amd64\"\n  },\n  \"kustomizeVersion\": \"v5.5.0\",\n  \"serverVersion\": {\n    \"major\": \"1\",\n    \"minor\": \"32\",\n    \"gitVersion\": \"v1.32.2\",\n    \"gitCommit\": \"67a30c0adcf52bd3f56ff0893ce19966be12991f\",\n    \"gitTreeState\": \"clean\",\n    \"buildDate\": \"2025-02-12T21:19:47Z\",\n    \"goVersion\": \"go1.23.6\",\n    \"compiler\": \"gc\",\n    \"platform\": \"linux/amd64\"\n  }\n}\n"
+    },
+    "sdk": {
+      "command": [
+        "echo",
+        "2.2.26"
+      ],
+      "exit_code": 0,
+      "output": "2.2.26\n"
+    },
+    "fabric": {
+      "command": [
+        "peer",
+        "version"
+      ],
+      "exit_code": 0,
+      "output": "peer:\n Version: v2.5.12\n Commit SHA: af0b647\n Go version: go1.23.5\n OS/Arch: linux/amd64\n Chaincode:\n  Base Docker Label: org.hyperledger.fabric\n  Docker Namespace: hyperledger\n\n"
+    }
+  },
+  "fabric_samples_commit": "5789681b4f4d24e58fa40f19a69f5496892374b6",
+  "images": {
+    "peer": "hyperledger/fabric-peer@sha256:18f7503cfc82f062708f93199d372e3f63b6a1b8ce168f20f387d2ce87aaf2eb",
+    "orderer": "hyperledger/fabric-orderer@sha256:d33a2714b6628d38a46b2e054d558e002cf2ee991828189741b3417c54e1ac0c",
+    "ca": "hyperledger/fabric-ca@sha256:1b64dc702bd400e14c8f452dedc0359b7dc06679b751b08937eb2bf2865fed40",
+    "java": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+    "alpine": "library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab"
+  },
+  "archives": {
+    "fabric.tar.gz": "248be10de7f030a85eaecee118043e84f7b107aa3a8d3c48e6208f5fce0543b6",
+    "maven.tar.gz": "7a9cdf674fc1703d6382f5f330b3d110ea1b512b51f1652846d9e4e8a588d766",
+    "jdk.tar.gz": "0b0ac5eab6db6abaec68c9913bcddb31321e5da411c45073d520d9c125e6f7b4"
+  },
+  "application_bundle_sha256": "a5f3be0acbf535173f9bb7508ca2aa7f97121c33657630d6be6afdcd10e51950",
+  "sdk_jar_sha256": "73d3f8facdfafade5f2e0a6292c9495ec066d38a0a02ab25d57da290f8fb7888",
+  "controller_binary_sha256": "55519d647e621a668432aa8025c875643105e8c09ed222ffe98d44b1d4800377",
+  "runtime_java": "openjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)\nOpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)\n",
+  "plotting_packages": {
+    "pillow": "13.0.0",
+    "cycler": "0.12.1",
+    "tzdata": "2026.6",
+    "pyparsing": "3.3.3",
+    "fonttools": "4.69.1",
+    "contourpy": "1.4.0",
+    "packaging": "26.4",
+    "matplotlib": "3.10.7",
+    "python-dateutil": "4.0.0",
+    "kiwisolver": "1.5.1",
+    "numpy": "2.5.5"
+  }
+}

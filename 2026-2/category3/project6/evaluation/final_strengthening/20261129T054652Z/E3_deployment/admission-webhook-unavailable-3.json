@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-29T06:14:18.999956+00:00",
+  "test": "webhook-unavailable",
+  "repeat": 3,
+  "dryRun": true,
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "Error from server (InternalError): error when creating \"STDIN\": Internal error occurred: failed calling webhook \"mutate.channelguard.lab\": failed to call webhook: Post \"https://channelguard-webhook.channelguard-system.svc:8443/mutate?timeout=5s\": dial tcp 10.100.172.7:8443: connect: connection refused\n",
+  "seconds": 0.1910497699991538
+}

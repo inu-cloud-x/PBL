@@ -1,0 +1,192 @@
+[
+  {
+    "figure": "E1-1_object_enforcement",
+    "png": "figures/E1-1_object_enforcement.png",
+    "svg": "figures/E1-1_object_enforcement.svg",
+    "inputs": [
+      "raw/e1_enriched_cases.json"
+    ],
+    "caption": "Frozen policy; all 25 inputs retained in denominator; not an RCE blocking rate.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E1-2_normal_compatibility",
+    "png": "figures/E1-2_normal_compatibility.png",
+    "svg": "figures/E1-2_normal_compatibility.svg",
+    "inputs": [
+      "raw/e1_enriched_cases.json",
+      "E1_deserialization/outputs/normal-configurations.json"
+    ],
+    "caption": "Frozen v1 rejects Integer property; manually reviewed v2 is evaluation-only and not deployed.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E1-3_boundaries",
+    "png": "figures/E1-3_boundaries.png",
+    "svg": "figures/E1-3_boundaries.svg",
+    "inputs": [
+      "E1_deserialization/outputs/boundary-confirmation.json"
+    ],
+    "caption": "Below-bound limits reject; equal/above-bound limits restore; byte bound rejects before SDK.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E2-1_integrity",
+    "png": "figures/E2-1_integrity.png",
+    "svg": "figures/E2-1_integrity.svg",
+    "inputs": [
+      "raw/e2_cases.json"
+    ],
+    "caption": "Nine original negatives plus previously approved revision 1 under revision-2 policy. All three approved categories also tested.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E2-2_ledger_access",
+    "png": "figures/E2-2_ledger_access.png",
+    "svg": "figures/E2-2_ledger_access.svg",
+    "inputs": [
+      "raw/e2_cases.json"
+    ],
+    "caption": "D2 rejects before ledger access; denial is application approval, not Fabric MSP access denial.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E3-1_lifecycle_coverage",
+    "png": "figures/E3-1_lifecycle_coverage.png",
+    "svg": "figures/E3-1_lifecycle_coverage.svg",
+    "inputs": [
+      "raw/lifecycle_cases.json"
+    ],
+    "caption": "Snapshot observations, not unique Pod counts or continuous-time coverage. Failed initialization lowers Running coverage while service remains closed.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E3-2_auto_and_serving",
+    "png": "figures/E3-2_auto_and_serving.png",
+    "svg": "figures/E3-2_auto_and_serving.svg",
+    "inputs": [
+      "raw/lifecycle_cases.json"
+    ],
+    "caption": "Annotations alone are insufficient; runtime D1/D2 result, callback count and ledger access are checked.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E3-3_recovery_and_success",
+    "png": "figures/E3-3_recovery_and_success.png",
+    "svg": "figures/E3-3_recovery_and_success.svg",
+    "inputs": [
+      "raw/lifecycle_cases.json"
+    ],
+    "caption": "Outage requests are valid requests blocked by controller unavailability, not policy-invalid inputs.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E4-1_restoration",
+    "png": "figures/E4-1_restoration.png",
+    "svg": "figures/E4-1_restoration.svg",
+    "inputs": [
+      "E4_performance/sequential/",
+      "performance_run_level.csv"
+    ],
+    "caption": "10 warm-ups/run. Per-JVM samples are not independent observations for confidence intervals.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E4-2_cost_breakdown",
+    "png": "figures/E4-2_cost_breakdown.png",
+    "svg": "figures/E4-2_cost_breakdown.svg",
+    "inputs": [
+      "performance_summary.csv",
+      "E4_performance/sequential/"
+    ],
+    "caption": "Read, verification, SDK and post checks timed directly. Diagnostics are separate overlapping work, not noisy end-to-end subtraction.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E4-3_transaction_distribution",
+    "png": "figures/E4-3_transaction_distribution.png",
+    "svg": "figures/E4-3_transaction_distribution.svg",
+    "inputs": [
+      "E4_performance/sequential/"
+    ],
+    "caption": "Sequential transfer + query workload; all valid observed samples retained.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E4-4_concurrent_throughput",
+    "png": "figures/E4-4_concurrent_throughput.png",
+    "svg": "figures/E4-4_concurrent_throughput.svg",
+    "inputs": [
+      "performance_run_level.csv",
+      "E4_performance/concurrent/"
+    ],
+    "caption": "Separate asset per worker avoids artificial same-key MVCC conflicts. Error bars = run SD. No saturation/max-capacity claim.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E4-5_concurrent_latency",
+    "png": "figures/E4-5_concurrent_latency.png",
+    "svg": "figures/E4-5_concurrent_latency.svg",
+    "inputs": [
+      "performance_run_level.csv",
+      "E4_performance/concurrent/"
+    ],
+    "caption": "Tail percentiles from 150 transfers/level/config have limited precision.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E4-6_admission_startup",
+    "png": "figures/E4-6_admission_startup.png",
+    "svg": "figures/E4-6_admission_startup.svg",
+    "inputs": [
+      "E4_performance/admission-*.json",
+      "performance_run_level.csv"
+    ],
+    "caption": "API roundtrip includes client/process/TLS/control-plane costs; handler-only distributions are reported separately.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "E4-7_resources",
+    "png": "figures/E4-7_resources.png",
+    "svg": "figures/E4-7_resources.svg",
+    "inputs": [
+      "performance_run_level.csv",
+      "E4_performance/sequential/"
+    ],
+    "caption": "Container includes the same idle service JVM in all arms. Sampled peak, kernel peak, CPU throttling, heap and separate controller resources are also retained.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "P1_motivating_example",
+    "png": "figures/P1_motivating_example.png",
+    "svg": "figures/P1_motivating_example.svg",
+    "inputs": [
+      "raw/e1_enriched_cases.json",
+      "preflight/IMPLEMENTATION_AUDIT.md"
+    ],
+    "caption": "Structural flow plus actual fixture counts; both paths return no Channel for these unauthorized fixtures.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "P2_architecture",
+    "png": "figures/P2_architecture.png",
+    "svg": "figures/P2_architecture.svg",
+    "inputs": [
+      "implementation_manifest/baseline_hashes.json",
+      "preflight/IMPLEMENTATION_AUDIT.md"
+    ],
+    "caption": "Structural diagram; sample count and measurement axes not applicable.",
+    "plotScript": "harness/plots.py"
+  },
+  {
+    "figure": "P8_related_work",
+    "png": "figures/P8_related_work.png",
+    "svg": "figures/P8_related_work.svg",
+    "inputs": [
+      "related_work/comparison.csv",
+      "related_work/verified_references.md"
+    ],
+    "caption": "Literature-derived capability descriptions; no fabricated experimental scores.",
+    "plotScript": "harness/plots.py"
+  }
+]

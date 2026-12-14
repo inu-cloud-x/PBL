@@ -1,0 +1,2 @@
+[OpenMetadata:abnormal_1] Reconnaissance of environment and credential locations.
+Falco: kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix --since=10m | grep PBL_EVENT

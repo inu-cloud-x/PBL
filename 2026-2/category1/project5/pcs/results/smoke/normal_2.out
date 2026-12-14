@@ -1,0 +1,2 @@
+[PCS:normal_2] pcs-legit-sa-reader 관찰 25s (앱이 5초마다 토큰을 읽음)
+Falco: kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix --since=10m | grep -E 'PBL_EVENT|PCS_EVENT'

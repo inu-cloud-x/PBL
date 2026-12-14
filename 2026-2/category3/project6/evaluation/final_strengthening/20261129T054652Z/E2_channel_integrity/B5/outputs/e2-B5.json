@@ -1,0 +1,2526 @@
+[ {
+  "testId" : "approved-a",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 222.324323,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 16.488559,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-e24d4335-4ddc-4d48-9537-41ea582f3a76",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 515.384874,
+      "valid" : true,
+      "txid" : "56e6648a9737fd1fcc0769c2c28139926835306baed193cdd726b3c1ff4b4669",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 292.485954,
+      "valid" : true,
+      "txid" : "3db7ea444849fda3202db5a4793504fbd4a3001bd82849a88176219d90b3f803",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 253.779413,
+      "valid" : true,
+      "txid" : "6db0a4b0c8d0e0cd725fa0e4bce6fa718d19783bf356e147b5047ef86d4e6c7a",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.89063,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 57.73429,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 86.197373,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 15.183614,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-b67dd4ff-8107-40ee-8916-cf6949829ce1",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 512.577796,
+      "valid" : true,
+      "txid" : "68e807cd9904cd08580f416fa0331420a915bcd5381c9b48de650560cfb97998",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 242.057122,
+      "valid" : true,
+      "txid" : "1f0956ac26715e168eaddf7df39cf7ca9abe10af5d4997b6dee09699fd57a05a",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 242.295542,
+      "valid" : true,
+      "txid" : "02992a2e4d8d94630d36c48ed20a5d8c72f4211ba2d56d493e478edbffc87bd5",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.277746,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B5",
+  "repeat" : 1,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 190.22166,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 18.891727,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-1ef1c444-b0d9-4047-8a3c-d3aa2ab4ba56",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 388.637751,
+      "valid" : true,
+      "txid" : "2b3af3f32f32835b936f16c585262c56306d1a8439edaf7da02825c1277e97a5",
+      "function" : "CreateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 241.382006,
+      "valid" : true,
+      "txid" : "2e74f8474dd7ae4bb67a3d4db39cb8caff3b785f679f15d5c1c43ef83c8ff6aa",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 255.421438,
+      "valid" : true,
+      "txid" : "0d4abf4eeec209e8e399ca5015bc0c449caff4bb545d73aa2630e5ecc0795e48",
+      "function" : "TransferAsset",
+      "channel" : "channel-b"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.112235,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 162.680109,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 13.480823,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-0f4d1ad5-f601-47d5-aaba-d4762f29ef1b",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 357.617456,
+      "valid" : true,
+      "txid" : "8013bfebae49ddc8643277233f9c4e458c72ffc15b3da644ace2c67f58196979",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 238.483808,
+      "valid" : true,
+      "txid" : "55d916c202c9b915c5dd82f7ac632313a983df5e619f3580d5215344e1aa9c38",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 238.803427,
+      "valid" : true,
+      "txid" : "037d060917866417970ea95581e4b82b2cd5c4631c44d5f8c36d2e53f1cfa769",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.137913,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.071482,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 63.947481,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 14.866313,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-47719ddf-4562-4e65-9443-32401c224c65",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 448.675397,
+      "valid" : true,
+      "txid" : "8cb38ae253c1b28e42ae84f3498797a7a51155084e35be5aace79a1fa6478f2e",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 239.961121,
+      "valid" : true,
+      "txid" : "a73599b8c04319115d9f853705ce78e26af713869ee6417299c22fc2090face9",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 245.430231,
+      "valid" : true,
+      "txid" : "a293f0ab1398417ef96f6d1f9ecfff5acbd292ff18767c680a94b04190af1725",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.135266,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B5",
+  "repeat" : 2,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 102.967216,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 13.117067,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-a5f28b1e-46ec-4ec7-a6fb-8c6f69f0416c",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 328.694023,
+      "valid" : true,
+      "txid" : "15192d7570364a8e493f6d15201c64721ff93538e294e6c0f23eecdedd778ae7",
+      "function" : "CreateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 239.858496,
+      "valid" : true,
+      "txid" : "07904d45bab060b022b41f69aa670736f6052c8a86f64c30726f48deaa0b0cdf",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 241.67319,
+      "valid" : true,
+      "txid" : "405af96abdc8953e62c8a7b9edf6c883c3858da8fc81c8b45d2f8eed08e1b860",
+      "function" : "TransferAsset",
+      "channel" : "channel-b"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.131179,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 11.862655,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 12.508976,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-c88296b5-7095-438c-9446-eccdc847f71e",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 419.469575,
+      "valid" : true,
+      "txid" : "d4c257df4549bfc94e740a2fd689c28dfce3e5a949839b616a654337541a6a9f",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 238.624928,
+      "valid" : true,
+      "txid" : "9fcc3eff81a2c476ec3482a7df694700b595897df48c92edaf91030dcddc049c",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 237.616918,
+      "valid" : true,
+      "txid" : "7ac02a33667b5c68406b67c27825588aaa8ddea56653656cf2ef42b8fbeffcc3",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.121738,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.119032,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 16.413158,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 11.828451,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-009092f3-3191-41be-9d32-e4d88bcdf985",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 399.402994,
+      "valid" : true,
+      "txid" : "a3c8ed0c9ac3f3b7507fea9b097fbb6cf90c37375c84da66503baacce26d3a94",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 235.558774,
+      "valid" : true,
+      "txid" : "038070fd7f49ca87837b6ef98b3f1ae961eea3e5779cf04ace68ba9eeb2f6df9",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 238.152741,
+      "valid" : true,
+      "txid" : "4d6d31451da63b3a83c62974842407a9cba8600ae94effb05a90f8f2dcd4a7e6",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.108652,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B5",
+  "repeat" : 3,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 10.633816,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 17.636701,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-49b8096d-685c-4f42-9d60-9444cf92769d",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 328.200749,
+      "valid" : true,
+      "txid" : "9673b912808d33e30cd2c147bd84ef1c2e0ddb784b0dcf74ddf612d7538d1497",
+      "function" : "CreateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 235.105564,
+      "valid" : true,
+      "txid" : "9a6965e5bf1e52f821b9232924e96f19df6352107b83ab1e1aff252959bb0e1b",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 242.219253,
+      "valid" : true,
+      "txid" : "7bd1ceb39cb9fd85f33cb916cbd9ce176e66d63378f27dbddef16807bdbe2923",
+      "function" : "TransferAsset",
+      "channel" : "channel-b"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.081462,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 104.373287,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 14.048286,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-d4a80730-aadf-4830-8d42-bb94dbd639e2",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 377.228808,
+      "valid" : true,
+      "txid" : "b4d9866a75864c3acef4fa432a92fe45316494fd7c669eb6cbf4c57b8b87d0bb",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 240.347362,
+      "valid" : true,
+      "txid" : "6084b5247f5e8fb5b91fc5fcc3d826a47fb0808195d586b244cc07aa64e52536",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 250.173453,
+      "valid" : true,
+      "txid" : "e135b7be2e22a582b01618e32b2add35c9dc14c2b423d4ee959893aded985906",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.124782,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.105194,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 88.407044,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 12.210468,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-edb47d52-dc9b-4069-b518-d9482be65d16",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 329.137896,
+      "valid" : true,
+      "txid" : "f6abdd223b3b33dabd452e43c477e6642300d0cd419ef98b57f0a13fa2be4f4b",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 235.625378,
+      "valid" : true,
+      "txid" : "cd84e438ca5ea724ddbfc1a38bab7f3fc1f46685656c23362cb2a517f3a49f93",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 241.312556,
+      "valid" : true,
+      "txid" : "f99f9e0dc05f5febe9883215ad0f61a615e20306367e219eefda9f7d6fe8c2df",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.102238,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B5",
+  "repeat" : 4,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 42.366781,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 14.071317,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-da678c4c-67b3-497f-9053-55d642edbe17",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 304.846304,
+      "valid" : true,
+      "txid" : "9888fc81ec160bee8622a0f0f86a9dc2626a91aaae1954885010513be00d0c3c",
+      "function" : "CreateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 240.662946,
+      "valid" : true,
+      "txid" : "15ba94b4f2f5fd882d2a9b4deac3bda252473239522a849adb53fb698abde6e5",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 238.160613,
+      "valid" : true,
+      "txid" : "217f56dcc085cb5fd24a433a93b55f124905778aabbc7d26bf861d0b19179050",
+      "function" : "TransferAsset",
+      "channel" : "channel-b"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.108464,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 38.013187,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 11.690406,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-5b4f6f7f-0470-4354-94e7-ba7d57722764",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 302.992628,
+      "valid" : true,
+      "txid" : "9b3921d28d337266a208537943b71fbc01c991cb33130ab4e5c7f69b7cc76996",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 241.506071,
+      "valid" : true,
+      "txid" : "2ba125442769f50d1898de4685cfa754d6261b41a017112c52f1de0c214f400e",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 233.606623,
+      "valid" : true,
+      "txid" : "68515b36fb640c3a7ca8fbad734ed271ed5e2c2fc7416be87b6212e5dd1819fa",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.112645,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.069843,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "success" : false,
+    "attempted" : false
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 100.784147,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 14.29694,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-ad46f3aa-57c1-429a-80f8-98b605abb236",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 280.076247,
+      "valid" : true,
+      "txid" : "35a37e3e9fd643951d88b71add1bf4f552b95b53cb76e355f27cda756427f33f",
+      "function" : "CreateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 238.080461,
+      "valid" : true,
+      "txid" : "e83ab9a1c20f864915892af75ec0c3a4a918a124b525f45f3474ffaa58f3987c",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a"
+    }, {
+      "latencyMs" : 242.286916,
+      "valid" : true,
+      "txid" : "0bfd6e87494ea0baa2b7936e297fc17e42ad87ac034a85f5bcf87d15e2467ac9",
+      "function" : "TransferAsset",
+      "channel" : "channel-a"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.071005,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B5",
+  "repeat" : 5,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "latencyMs" : 11.395734,
+    "attempted" : true,
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b"
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "query" : {
+      "latencyMs" : 12.289016,
+      "attempted" : true,
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-6260470a-e17b-43d0-8fa6-8e3e60be35e0",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b"
+    },
+    "success" : true,
+    "commits" : [ {
+      "latencyMs" : 329.415355,
+      "valid" : true,
+      "txid" : "1e288059d9cc65e8b762b256ef3bac08db04052a08ff09a21695b0d7126973b7",
+      "function" : "CreateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 236.330751,
+      "valid" : true,
+      "txid" : "da9bcdf9772e813dc9cb77ef52a41f551ab7236c8942f983da349183b7fe5561",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b"
+    }, {
+      "latencyMs" : 238.755014,
+      "valid" : true,
+      "txid" : "fad791bdf09e8eb625b35d57d180ed88d83f4037e8226d58347c8c958609a200",
+      "function" : "TransferAsset",
+      "channel" : "channel-b"
+    } ]
+  },
+  "filter" : {
+    "filterCallbackMs" : 0.082855,
+    "decisions" : [ ],
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269
+  },
+  "preverificationPassed" : true
+} ]

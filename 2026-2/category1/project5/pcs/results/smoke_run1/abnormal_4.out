@@ -1,0 +1,3 @@
+[PCS:abnormal_4] backend: head / base64 / dd / 셸 리다이렉션으로 토큰 읽기
+[PCS:abnormal_4] frontend: 다른 컨테이너에서 같은 행위 (od, 그리고 curl-client 의 file:// 읽기)
+Falco: kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix --since=10m | grep -E 'PBL_EVENT|PCS_EVENT'

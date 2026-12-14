@@ -1,0 +1,761 @@
+{
+  "verdict": "PASS",
+  "unitTests": {
+    "java": {
+      "exitCode": 0,
+      "tests": 11
+    },
+    "go": {
+      "exitCode": 0,
+      "tests": 5
+    },
+    "note": "Original source copied to isolated test worktree; original build reports are preserved."
+  },
+  "legacyIntegrationInvocations": [
+    {
+      "test": "e1",
+      "configuration": "B0",
+      "exitCode": 0,
+      "pod": "runner-b0-65978fb6b8-pj9c5",
+      "sdkAndApplicationUnmodified": true,
+      "outputDirectory": "/tmp/cg-strength-20261129T054652Z/legacy/0"
+    },
+    {
+      "test": "e1",
+      "configuration": "B1",
+      "exitCode": 0,
+      "pod": "runner-bdb564b46-2vzp7",
+      "sdkAndApplicationUnmodified": true,
+      "outputDirectory": "/tmp/cg-strength-20261129T054652Z/legacy/1"
+    },
+    {
+      "test": "e1",
+      "configuration": "B2",
+      "exitCode": 0,
+      "pod": "runner-bdb564b46-2vzp7",
+      "sdkAndApplicationUnmodified": true,
+      "outputDirectory": "/tmp/cg-strength-20261129T054652Z/legacy/2"
+    },
+    {
+      "test": "e2",
+      "configuration": null,
+      "exitCode": 0,
+      "pod": "runner-bdb564b46-2vzp7",
+      "sdkAndApplicationUnmodified": true,
+      "outputDirectory": "/tmp/cg-strength-20261129T054652Z/legacy/3"
+    },
+    {
+      "test": "smoke",
+      "configuration": "B0",
+      "exitCode": 0,
+      "pod": "runner-b0-65978fb6b8-pj9c5",
+      "sdkAndApplicationUnmodified": true,
+      "outputDirectory": "/tmp/cg-strength-20261129T054652Z/legacy/4"
+    },
+    {
+      "test": "smoke",
+      "configuration": "B4",
+      "exitCode": 0,
+      "pod": "runner-bdb564b46-2vzp7",
+      "sdkAndApplicationUnmodified": true,
+      "outputDirectory": "/tmp/cg-strength-20261129T054652Z/legacy/5"
+    },
+    {
+      "test": "smoke",
+      "configuration": "B5",
+      "exitCode": 0,
+      "pod": "runner-bdb564b46-2vzp7",
+      "sdkAndApplicationUnmodified": true,
+      "outputDirectory": "/tmp/cg-strength-20261129T054652Z/legacy/6"
+    }
+  ],
+  "legacyScenarioCoverage": [
+    {
+      "original": "scripts/regression.py: Fabric health, artifact generation, signing and protected redeployment",
+      "newEvidence": [
+        "E5_functional_regression/preparation/outputs/functional-created.json",
+        "E5_functional_regression/approved/",
+        "E5_functional_regression/runtime-B5-initial.json",
+        "E1_deserialization/outputs/normal-configurations.json"
+      ],
+      "execution": "Fresh SDK Channel preparation, real A/B queries, canonical signatures, protected temporary deployment"
+    },
+    {
+      "original": "scripts/regression.py: real create/query/update/transfer, benign fixture and omitted protection",
+      "newEvidence": [
+        "functional_regression.json",
+        "E5_functional_regression/outputs/final-regression-checks.json",
+        "E5_functional_regression/omitted-config-admission.json"
+      ],
+      "execution": "Real semantic sequence, independent native filter denial, repaired serving Pod"
+    },
+    {
+      "original": "scripts/regression.py: JVM override rejection; scripts/evaluate.py: admission/create/update/outage/scope/recovery",
+      "newEvidence": [
+        "E3_deployment/",
+        "raw/lifecycle_cases.json"
+      ],
+      "execution": "Five repeats of all five policy-invalid categories, valid omission, outage and recovery; outside-namespace dry-run"
+    },
+    {
+      "original": "scripts/evaluate.py: B4/B5 lifecycle, omission and both initialization failures",
+      "newEvidence": [
+        "raw/lifecycle_cases.json",
+        "raw/lifecycle_timeline.json"
+      ],
+      "execution": "Five paired repetitions; actual runtime, ledger, failed-start logs and closed-service checks"
+    },
+    {
+      "original": "Main.e1 B0/B1/B2; Main.e2; Main.smoke B0/B4/B5",
+      "newEvidence": [
+        "E5_functional_regression/legacy-integrations.json",
+        "E5_functional_regression/legacy-results/"
+      ],
+      "execution": "Seven original compiled Main invocations; output-directory redirection only"
+    }
+  ],
+  "originalMutatingOrchestratorsExecutedVerbatim": false,
+  "orchestrationReason": "Original regression/evaluation scripts overwrite original artifacts/results and restart the original client. Their scenarios are rerun through isolated owned resources, while compiled Main commands and module APIs are unchanged.",
+  "functionalMatrix": {
+    "B0": {
+      "channelObjectCreation": true,
+      "serialization": true,
+      "restoration": true,
+      "initialization": true,
+      "assetCreation": true,
+      "assetQuery": true,
+      "assetUpdate": true,
+      "assetTransfer": true,
+      "podRecreation": true,
+      "rollingUpdate": true
+    },
+    "B5": {
+      "channelObjectCreation": true,
+      "serialization": true,
+      "restoration": true,
+      "initialization": true,
+      "assetCreation": true,
+      "assetQuery": true,
+      "assetUpdate": true,
+      "assetTransfer": true,
+      "podRecreation": true,
+      "rollingUpdate": true
+    }
+  },
+  "passCount": 20,
+  "testCount": 20,
+  "expectedLedgerAgreement": true,
+  "normalizedLedger": {
+    "B0": {
+      "initial": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "bob",
+        "Size": 2
+      },
+      "recreation": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "carol",
+        "Size": 2
+      },
+      "rolling": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "carol",
+        "Size": 2
+      }
+    },
+    "B5": {
+      "initial": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "bob",
+        "Size": 2
+      },
+      "recreation": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "carol",
+        "Size": 2
+      },
+      "rolling": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "carol",
+        "Size": 2
+      }
+    }
+  },
+  "rawRows": [
+    {
+      "finalQuery": {
+        "attempted": true,
+        "latencyMs": 82.215434,
+        "channel": "channel-a",
+        "ledger": {
+          "AppraisedValue": 20,
+          "Color": "red",
+          "ID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+          "Owner": "bob",
+          "Size": 2
+        },
+        "success": true
+      },
+      "stage": "initial",
+      "configuration": "B0",
+      "filter": {
+        "maxDepth": 0,
+        "maxReferences": 0,
+        "decisions": [],
+        "filterCallbackMs": 0.0,
+        "maxStreamBytes": 0,
+        "maxArray": 0,
+        "classes": [],
+        "calls": 0,
+        "rejects": 0
+      },
+      "operations": [
+        {
+          "valid": true,
+          "latencyMs": 737.010926,
+          "channel": "channel-a",
+          "function": "CreateAsset",
+          "txid": "f01c50a7fbf19b449c6d4a3591f20454bb36239f3b560b2321f1d87eb7467b9e"
+        },
+        {
+          "attempted": true,
+          "latencyMs": 73.783724,
+          "channel": "channel-a",
+          "ledger": {
+            "AppraisedValue": 10,
+            "Color": "blue",
+            "ID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+            "Owner": "alice",
+            "Size": 1
+          },
+          "success": true
+        },
+        {
+          "valid": true,
+          "latencyMs": 367.159118,
+          "channel": "channel-a",
+          "function": "UpdateAsset",
+          "txid": "e461170cb3172fb34aa68a8bf0d67e9aabd1813396cedf0d572c7b0af1ddad07"
+        },
+        {
+          "attempted": true,
+          "latencyMs": 34.761333,
+          "channel": "channel-a",
+          "ledger": {
+            "AppraisedValue": 20,
+            "Color": "red",
+            "ID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+            "Owner": "alice",
+            "Size": 2
+          },
+          "success": true
+        },
+        {
+          "valid": true,
+          "latencyMs": 298.060898,
+          "channel": "channel-a",
+          "function": "TransferAsset",
+          "txid": "e67da4fb8a829aaacdfb54be655fab4580afb753da8fa92d27615ddd4fe427d5"
+        },
+        {
+          "attempted": true,
+          "latencyMs": 12.481891,
+          "channel": "channel-a",
+          "ledger": {
+            "AppraisedValue": 20,
+            "Color": "red",
+            "ID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+            "Owner": "bob",
+            "Size": 2
+          },
+          "success": true
+        }
+      ],
+      "assetID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+      "normalizedLedger": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "bob",
+        "Size": 2
+      }
+    },
+    {
+      "configuration": "B0",
+      "filter": {
+        "maxReferences": 0,
+        "decisions": [],
+        "filterCallbackMs": 0.0,
+        "maxStreamBytes": 0,
+        "maxArray": 0,
+        "classes": [],
+        "calls": 0,
+        "rejects": 0,
+        "maxDepth": 0
+      },
+      "operations": [
+        {
+          "latencyMs": 113.18311,
+          "channel": "channel-a",
+          "ledger": {
+            "AppraisedValue": 20,
+            "Color": "red",
+            "ID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+            "Owner": "bob",
+            "Size": 2
+          },
+          "success": true,
+          "attempted": true
+        },
+        {
+          "latencyMs": 722.565276,
+          "channel": "channel-a",
+          "function": "TransferAsset",
+          "txid": "76fb5d2d792a468120dce3332e1d19ab55636a9bf5315e8289a3cfdeba7112c4",
+          "valid": true
+        }
+      ],
+      "assetID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+      "normalizedLedger": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "carol",
+        "Size": 2
+      },
+      "finalQuery": {
+        "latencyMs": 17.057829,
+        "channel": "channel-a",
+        "ledger": {
+          "AppraisedValue": 20,
+          "Color": "red",
+          "ID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+          "Owner": "carol",
+          "Size": 2
+        },
+        "success": true,
+        "attempted": true
+      },
+      "stage": "recreation"
+    },
+    {
+      "stage": "rolling",
+      "configuration": "B0",
+      "filter": {
+        "maxReferences": 0,
+        "decisions": [],
+        "filterCallbackMs": 0.0,
+        "maxStreamBytes": 0,
+        "maxArray": 0,
+        "classes": [],
+        "calls": 0,
+        "rejects": 0,
+        "maxDepth": 0
+      },
+      "operations": [
+        {
+          "latencyMs": 334.706397,
+          "channel": "channel-a",
+          "ledger": {
+            "AppraisedValue": 20,
+            "Color": "red",
+            "ID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+            "Owner": "carol",
+            "Size": 2
+          },
+          "success": true,
+          "attempted": true
+        }
+      ],
+      "assetID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+      "normalizedLedger": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "carol",
+        "Size": 2
+      },
+      "finalQuery": {
+        "latencyMs": 80.284808,
+        "channel": "channel-a",
+        "ledger": {
+          "AppraisedValue": 20,
+          "Color": "red",
+          "ID": "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+          "Owner": "carol",
+          "Size": 2
+        },
+        "success": true,
+        "attempted": true
+      }
+    },
+    {
+      "configuration": "B5",
+      "stage": "initial",
+      "finalQuery": {
+        "latencyMs": 57.258651,
+        "attempted": true,
+        "success": true,
+        "ledger": {
+          "AppraisedValue": 20,
+          "Color": "red",
+          "ID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+          "Owner": "bob",
+          "Size": 2
+        },
+        "channel": "channel-a"
+      },
+      "normalizedLedger": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "bob",
+        "Size": 2
+      },
+      "assetID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+      "operations": [
+        {
+          "latencyMs": 803.675159,
+          "valid": true,
+          "txid": "c3bd62a955ff94a38bc1d63f4bbd687ec008e052b51a4121dec05823eaffa723",
+          "function": "CreateAsset",
+          "channel": "channel-a"
+        },
+        {
+          "latencyMs": 26.24363,
+          "attempted": true,
+          "success": true,
+          "ledger": {
+            "AppraisedValue": 10,
+            "Color": "blue",
+            "ID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+            "Owner": "alice",
+            "Size": 1
+          },
+          "channel": "channel-a"
+        },
+        {
+          "latencyMs": 292.472293,
+          "valid": true,
+          "txid": "2823031f631b99c67ead165d14ddaac92eef19d56a05c6369055514094cea29e",
+          "function": "UpdateAsset",
+          "channel": "channel-a"
+        },
+        {
+          "latencyMs": 60.11596,
+          "attempted": true,
+          "success": true,
+          "ledger": {
+            "AppraisedValue": 20,
+            "Color": "red",
+            "ID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+            "Owner": "alice",
+            "Size": 2
+          },
+          "channel": "channel-a"
+        },
+        {
+          "latencyMs": 318.468501,
+          "valid": true,
+          "txid": "262c4d966425a2c90cd441c6962300431c49807267bb77b8ba2255bc408d130c",
+          "function": "TransferAsset",
+          "channel": "channel-a"
+        },
+        {
+          "latencyMs": 14.9438,
+          "attempted": true,
+          "success": true,
+          "ledger": {
+            "AppraisedValue": 20,
+            "Color": "red",
+            "ID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+            "Owner": "bob",
+            "Size": 2
+          },
+          "channel": "channel-a"
+        }
+      ],
+      "filter": {
+        "decisions": [],
+        "maxReferences": 186,
+        "maxDepth": 8,
+        "rejects": 0,
+        "calls": 187,
+        "classes": [
+          "[B",
+          "[Ljava.lang.Enum;",
+          "[Ljava.lang.Object;",
+          "[Ljava.util.Map$Entry;",
+          "java.lang.Boolean",
+          "java.lang.Enum",
+          "java.lang.Long",
+          "java.lang.Number",
+          "java.util.Collections$SynchronizedCollection",
+          "java.util.Collections$SynchronizedMap",
+          "java.util.Collections$SynchronizedSet",
+          "java.util.EnumSet$SerializationProxy",
+          "java.util.HashMap",
+          "java.util.HashSet",
+          "java.util.Hashtable",
+          "java.util.LinkedList",
+          "java.util.Properties",
+          "java.util.RegularEnumSet",
+          "java.util.concurrent.TimeUnit",
+          "org.hyperledger.fabric.sdk.BlockInfo$Type",
+          "org.hyperledger.fabric.sdk.Channel",
+          "org.hyperledger.fabric.sdk.Channel$PeerOptions",
+          "org.hyperledger.fabric.sdk.Orderer",
+          "org.hyperledger.fabric.sdk.Peer",
+          "org.hyperledger.fabric.sdk.Peer$PeerRole"
+        ],
+        "maxArray": 875,
+        "maxStreamBytes": 6269,
+        "filterCallbackMs": 0.671992
+      }
+    },
+    {
+      "normalizedLedger": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "carol",
+        "Size": 2
+      },
+      "finalQuery": {
+        "attempted": true,
+        "latencyMs": 62.44823,
+        "channel": "channel-a",
+        "ledger": {
+          "AppraisedValue": 20,
+          "Color": "red",
+          "ID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+          "Owner": "carol",
+          "Size": 2
+        },
+        "success": true
+      },
+      "stage": "recreation",
+      "configuration": "B5",
+      "filter": {
+        "maxDepth": 8,
+        "maxReferences": 186,
+        "decisions": [],
+        "filterCallbackMs": 0.484372,
+        "maxStreamBytes": 6269,
+        "maxArray": 875,
+        "classes": [
+          "[B",
+          "[Ljava.lang.Enum;",
+          "[Ljava.lang.Object;",
+          "[Ljava.util.Map$Entry;",
+          "java.lang.Boolean",
+          "java.lang.Enum",
+          "java.lang.Long",
+          "java.lang.Number",
+          "java.util.Collections$SynchronizedCollection",
+          "java.util.Collections$SynchronizedMap",
+          "java.util.Collections$SynchronizedSet",
+          "java.util.EnumSet$SerializationProxy",
+          "java.util.HashMap",
+          "java.util.HashSet",
+          "java.util.Hashtable",
+          "java.util.LinkedList",
+          "java.util.Properties",
+          "java.util.RegularEnumSet",
+          "java.util.concurrent.TimeUnit",
+          "org.hyperledger.fabric.sdk.BlockInfo$Type",
+          "org.hyperledger.fabric.sdk.Channel",
+          "org.hyperledger.fabric.sdk.Channel$PeerOptions",
+          "org.hyperledger.fabric.sdk.Orderer",
+          "org.hyperledger.fabric.sdk.Peer",
+          "org.hyperledger.fabric.sdk.Peer$PeerRole"
+        ],
+        "calls": 187,
+        "rejects": 0
+      },
+      "operations": [
+        {
+          "attempted": true,
+          "latencyMs": 306.42378,
+          "channel": "channel-a",
+          "ledger": {
+            "AppraisedValue": 20,
+            "Color": "red",
+            "ID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+            "Owner": "bob",
+            "Size": 2
+          },
+          "success": true
+        },
+        {
+          "valid": true,
+          "latencyMs": 641.172533,
+          "channel": "channel-a",
+          "function": "TransferAsset",
+          "txid": "1487a0b775fe0ffe1813d0aaa99d89906912914ec902fcf0eb9c0e82c79af535"
+        }
+      ],
+      "assetID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896"
+    },
+    {
+      "configuration": "B5",
+      "stage": "rolling",
+      "finalQuery": {
+        "latencyMs": 19.152688,
+        "attempted": true,
+        "success": true,
+        "ledger": {
+          "AppraisedValue": 20,
+          "Color": "red",
+          "ID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+          "Owner": "carol",
+          "Size": 2
+        },
+        "channel": "channel-a"
+      },
+      "normalizedLedger": {
+        "AppraisedValue": 20,
+        "Color": "red",
+        "Owner": "carol",
+        "Size": 2
+      },
+      "assetID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+      "operations": [
+        {
+          "latencyMs": 133.539274,
+          "attempted": true,
+          "success": true,
+          "ledger": {
+            "AppraisedValue": 20,
+            "Color": "red",
+            "ID": "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+            "Owner": "carol",
+            "Size": 2
+          },
+          "channel": "channel-a"
+        }
+      ],
+      "filter": {
+        "filterCallbackMs": 0.782902,
+        "decisions": [],
+        "maxReferences": 186,
+        "maxDepth": 8,
+        "rejects": 0,
+        "calls": 187,
+        "classes": [
+          "[B",
+          "[Ljava.lang.Enum;",
+          "[Ljava.lang.Object;",
+          "[Ljava.util.Map$Entry;",
+          "java.lang.Boolean",
+          "java.lang.Enum",
+          "java.lang.Long",
+          "java.lang.Number",
+          "java.util.Collections$SynchronizedCollection",
+          "java.util.Collections$SynchronizedMap",
+          "java.util.Collections$SynchronizedSet",
+          "java.util.EnumSet$SerializationProxy",
+          "java.util.HashMap",
+          "java.util.HashSet",
+          "java.util.Hashtable",
+          "java.util.LinkedList",
+          "java.util.Properties",
+          "java.util.RegularEnumSet",
+          "java.util.concurrent.TimeUnit",
+          "org.hyperledger.fabric.sdk.BlockInfo$Type",
+          "org.hyperledger.fabric.sdk.Channel",
+          "org.hyperledger.fabric.sdk.Channel$PeerOptions",
+          "org.hyperledger.fabric.sdk.Orderer",
+          "org.hyperledger.fabric.sdk.Peer",
+          "org.hyperledger.fabric.sdk.Peer$PeerRole"
+        ],
+        "maxArray": 875,
+        "maxStreamBytes": 6269
+      }
+    }
+  ],
+  "endToEndSteps": [
+    {
+      "step": 1,
+      "name": "real-fabric-network-health",
+      "pass": true
+    },
+    {
+      "step": 2,
+      "name": "approved-SDK-channel-preparation",
+      "pass": true
+    },
+    {
+      "step": 3,
+      "name": "manifest-generation-and-signing",
+      "pass": true
+    },
+    {
+      "step": 4,
+      "name": "trusted-policy-preparation",
+      "pass": true
+    },
+    {
+      "step": 5,
+      "name": "live-controller-confirmation",
+      "pass": true
+    },
+    {
+      "step": 6,
+      "name": "protected-client-deployment",
+      "pass": true
+    },
+    {
+      "step": 7,
+      "name": "D1-D2-startup",
+      "pass": true
+    },
+    {
+      "step": 8,
+      "name": "approved-restoration",
+      "pass": true
+    },
+    {
+      "step": 9,
+      "name": "real-create-and-query",
+      "pass": true
+    },
+    {
+      "step": 10,
+      "name": "real-transfer",
+      "pass": true
+    },
+    {
+      "step": 11,
+      "name": "pod-recreation",
+      "pass": true
+    },
+    {
+      "step": 12,
+      "name": "approved-re-restoration",
+      "pass": true
+    },
+    {
+      "step": 13,
+      "name": "post-recreation-transaction",
+      "pass": true
+    },
+    {
+      "step": 14,
+      "name": "independent-benign-object-policy",
+      "pass": true
+    },
+    {
+      "step": 15,
+      "name": "unapproved-channel-context",
+      "pass": true
+    },
+    {
+      "step": 16,
+      "name": "omitted-config-admission",
+      "pass": true
+    }
+  ],
+  "freshClusterInstallationTested": false
+}

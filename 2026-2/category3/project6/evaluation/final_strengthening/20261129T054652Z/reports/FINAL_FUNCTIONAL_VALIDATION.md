@@ -1,0 +1,11 @@
+# Final functional validation
+
+Verdict: **PASS**. B0/B5 normal functional matrix: 20/20; normalized ledger states agree after initial sequence, recreation and rolling update. Expected intermediate/final colors, sizes, appraised values and owners are asserted, ignoring generated IDs, commit IDs and timestamps.
+
+The common trusted preparation creates/initializes a real SDK Channel object, serializes it and queries the real ledger. It does not create another Fabric server-side ledger channel. Dedicated approved copies are signed for each namespace. Initial sequence: create blue/size1/alice/value10 → query → update red/size2/alice/value20 → query → transfer bob → query. After Pod recreation the same artifact restores and the asset is transferred to carol; rolling update preserves the resulting state. Separate asset IDs provide the same absent-key initial state without modifying other data.
+
+Java unit tests: 11 passed; Go tests: 5 passed. Unchanged source is copied to an isolated test worktree; original reports are not overwritten. Seven original Main integration invocations (E1 B0/B1/B2, E2, smoke B0/B4/B5) are rerun with only their output directory redirected to new temporary paths. The original mutating regression/evaluation orchestrators are not invoked verbatim because they overwrite original artifacts/results and restart the original service. Their preparation, admission, lifecycle and failure scenarios are rerun on isolated owned resources; `legacyScenarioCoverage` in `functional_regression.json` maps each original scenario to new actual evidence. This is not reported as a byte-identical invocation of those orchestration scripts.
+
+The final 16-step flow checks actual Fabric health, artifact/signature preparation, trusted policy, live D3 deployment, D1/D2 startup, real operations, Pod recreation, re-restoration, benign-object policy, wrong-channel approval and an actual omitted-configuration Pod repaired by admission. Each accepted service reports active protection only after a real startup ledger query. No full shared-cluster teardown or fresh installation is performed.
+
+Machine data: `../functional_regression.json`; detailed SDK commit/query rows, old/new Pod UIDs, startup logs, original integration logs and unit reports are under `../E5_functional_regression/`.

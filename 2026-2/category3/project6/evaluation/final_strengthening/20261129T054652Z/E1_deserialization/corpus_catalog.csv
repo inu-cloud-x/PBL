@@ -1,0 +1,26 @@
+testId,category,rootClass,description,customSerializableModel
+model-Person,T2,lab.channelguard.Strengthening$Person,Distinct data-only Serializable model; no custom serialization hook,True
+model-AssetModel,T3,lab.channelguard.Strengthening$AssetModel,Distinct data-only Serializable model; no custom serialization hook,True
+model-Balance,T3,lab.channelguard.Strengthening$Balance,Distinct data-only Serializable model; no custom serialization hook,True
+model-Device,T2,lab.channelguard.Strengthening$Device,Distinct data-only Serializable model; no custom serialization hook,True
+model-Event,T3,lab.channelguard.Strengthening$Event,Distinct data-only Serializable model; no custom serialization hook,True
+model-Measurement,T3,lab.channelguard.Strengthening$Measurement,Distinct data-only Serializable model; no custom serialization hook,True
+model-EndpointModel,T2,lab.channelguard.Strengthening$EndpointModel,Distinct data-only Serializable model; no custom serialization hook,True
+model-Settings,T4,lab.channelguard.Strengthening$Settings,Distinct data-only Serializable model; no custom serialization hook,True
+model-Batch,T4,lab.channelguard.Strengthening$Batch,Distinct data-only Serializable model; no custom serialization hook,True
+model-Matrix,T4,lab.channelguard.Strengthening$Matrix,Distinct data-only Serializable model; no custom serialization hook,True
+model-BinaryRecord,T4,lab.channelguard.Strengthening$BinaryRecord,Distinct data-only Serializable model; no custom serialization hook,True
+model-GraphRoot,T3,lab.channelguard.Strengthening$GraphRoot,Distinct data-only Serializable model; no custom serialization hook,True
+model-Envelope,T3,lab.channelguard.Strengthening$Envelope,Distinct data-only Serializable model; no custom serialization hook,True
+model-StateRecord,T3,lab.channelguard.Strengthening$StateRecord,Distinct data-only Serializable model; no custom serialization hook,True
+model-Flags,T2,lab.channelguard.Strengthening$Flags,Distinct data-only Serializable model; no custom serialization hook,True
+model-ArrayRecord,T4,lab.channelguard.Strengthening$ArrayRecord,Distinct data-only Serializable model; no custom serialization hook,True
+model-Coordinates,T2,lab.channelguard.Strengthening$Coordinates,Distinct data-only Serializable model; no custom serialization hook,True
+model-AuditRecord,T2,lab.channelguard.Strengthening$AuditRecord,Distinct data-only Serializable model; no custom serialization hook,True
+model-MixedModel,T4,lab.channelguard.Strengthening$MixedModel,Distinct data-only Serializable model; no custom serialization hook,True
+model-TreeNode,T4,lab.channelguard.Strengthening$TreeNode,Distinct data-only Serializable model; no custom serialization hook,True
+linked-list-with-person,T5,java.util.LinkedList,Approved container graph with a data-only unlisted child,False
+hash-map-with-device,T5,java.util.HashMap,Approved container graph with a data-only unlisted child,False
+object-array-with-asset,T5,[Ljava.lang.Object;,Approved container graph with a data-only unlisted child,False
+nested-approved-collections,T5,java.util.LinkedList,Approved container graph with a data-only unlisted child,False
+concrete-string-special-case,T2_STRING_SPECIAL,java.lang.String,Concrete String native-filter special case,False
