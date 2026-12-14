@@ -1,0 +1,60 @@
+scenario,rule,events,events_per_run
+normal,PBL Normal Configuration Read,10,2.0
+normal,PBL Normal Curl Health Check,5,1.0
+normal,PBL Normal Temporary File Activity,15,3.0
+normal,PCS Recon Command in App Container,10,2.0
+normal,[stock] Redirect STDOUT/STDIN to Network Connection in Container,16,3.2
+normal_2,PCS Credential File Read by App,29,5.8
+normal_3,PBL OpenMetadata Environment Discovery,5,1.0
+normal_3,PCS Environment Discovery,5,1.0
+normal_3,PCS Recon Command in App Container,20,4.0
+normal_3,[stock] Redirect STDOUT/STDIN to Network Connection in Container,18,3.6
+normal_4,PCS Chmod in Writable Path,5,1.0
+normal_4,PCS Exec From Writable Path,5,1.0
+normal_4,[stock] Drop and execute new binary in container,15,3.0
+normal_4,[stock] Redirect STDOUT/STDIN to Network Connection in Container,66,13.2
+abnormal_1,PBL OpenMetadata Environment Discovery,10,2.0
+abnormal_1,PCS Credential Path Probing,25,5.0
+abnormal_1,PCS Credential Search,5,1.0
+abnormal_1,PCS Environment Discovery,10,2.0
+abnormal_1,[stock] Redirect STDOUT/STDIN to Network Connection in Container,16,3.2
+abnormal_2,PBL OpenMetadata ServiceAccount Token Access,5,1.0
+abnormal_2,PCS Credential File Read,5,1.0
+abnormal_2,[stock] Redirect STDOUT/STDIN to Network Connection in Container,18,3.6
+abnormal_3,PBL OpenMetadata Payload Execution,10,2.0
+abnormal_3,PCS Chmod in Writable Path,5,1.0
+abnormal_3,PCS Exec From Writable Path,5,1.0
+abnormal_3,PCS Recon Command in App Container,10,2.0
+abnormal_3,[stock] Redirect STDOUT/STDIN to Network Connection in Container,18,3.6
+abnormal_4,PCS Credential File Read,30,6.0
+abnormal_4,[stock] Redirect STDOUT/STDIN to Network Connection in Container,66,13.2
+abnormal_5,PCS Chmod in Writable Path,10,2.0
+abnormal_5,PCS Exec From Writable Path,15,3.0
+abnormal_5,PCS Recon Command in App Container,20,4.0
+abnormal_5,[stock] Drop and execute new binary in container,5,1.0
+abnormal_5,[stock] Execution from /dev/shm,5,1.0
+abnormal_5,[stock] Redirect STDOUT/STDIN to Network Connection in Container,56,11.2
+abnormal_6,PCS Credential Path Probing,20,4.0
+abnormal_6,PCS Credential Search,5,1.0
+abnormal_6,PCS Environment Discovery,15,3.0
+abnormal_6,[stock] Redirect STDOUT/STDIN to Network Connection in Container,62,12.4
+abnormal_6,[stock] Search Private Keys or Passwords,5,1.0
+abnormal_7,PBL Normal Curl Health Check,5,1.0
+abnormal_7,PBL Normal Temporary File Activity,5,1.0
+abnormal_7,PCS Credential File Read,5,1.0
+abnormal_7,PCS Environment Discovery,5,1.0
+abnormal_7,[stock] Redirect STDOUT/STDIN to Network Connection in Container,26,5.2
+abnormal_chain,PCS Chmod in Writable Path,5,1.0
+abnormal_chain,PCS Credential File Read,5,1.0
+abnormal_chain,PCS Credential Path Probing,20,4.0
+abnormal_chain,PCS Credential Search,5,1.0
+abnormal_chain,PCS Environment Discovery,5,1.0
+abnormal_chain,PCS Exec From Writable Path,5,1.0
+abnormal_chain,PCS Recon Command in App Container,15,3.0
+abnormal_chain,[stock] Redirect STDOUT/STDIN to Network Connection in Container,66,13.2
+heldout_1,PCS Credential File Read,20,4.0
+heldout_1,PCS Credential Path Probing,20,4.0
+heldout_1,PCS Environment Discovery,10,2.0
+heldout_1,[stock] Redirect STDOUT/STDIN to Network Connection in Container,22,4.4
+heldout_2,PCS Recon Command in App Container,50,10.0
+heldout_2,[stock] Redirect STDOUT/STDIN to Network Connection in Container,40,8.0

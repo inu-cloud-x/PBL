@@ -1,0 +1,53 @@
+{
+  "fixture" : {
+    "testId" : "final-person-fixture",
+    "category" : "T2",
+    "configuration" : "B2",
+    "repeat" : 1,
+    "serializedBytes" : 107,
+    "sdkInvoked" : true,
+    "enforcerInvoked" : true,
+    "exception" : "java.io.InvalidClassException",
+    "message" : "filter status: REJECTED",
+    "actualOutcome" : "NATIVE_FILTER_REJECTED",
+    "filter" : {
+      "calls" : 1,
+      "classes" : [ "lab.channelguard.Strengthening$Person" ],
+      "maxArray" : 0,
+      "maxStreamBytes" : 89,
+      "filterCallbackMs" : 0.089317,
+      "decisions" : [ {
+        "decision" : "REJECTED",
+        "class" : "lab.channelguard.Strengthening$Person",
+        "reason" : "class",
+        "depth" : 1,
+        "array" : -1,
+        "streamBytes" : 89,
+        "references" : 1
+      } ],
+      "maxReferences" : 1,
+      "maxDepth" : 1,
+      "rejects" : 1
+    },
+    "filterInvoked" : true,
+    "restorationCompleted" : false,
+    "transaction" : {
+      "attempted" : false
+    }
+  },
+  "wrongChannel" : {
+    "rejected" : true,
+    "exception" : "java.lang.SecurityException: unapproved channel",
+    "filter" : {
+      "calls" : 0,
+      "classes" : [ ],
+      "maxArray" : 0,
+      "maxStreamBytes" : 0,
+      "filterCallbackMs" : 0.0,
+      "decisions" : [ ],
+      "maxReferences" : 0,
+      "maxDepth" : 0,
+      "rejects" : 0
+    }
+  }
+}

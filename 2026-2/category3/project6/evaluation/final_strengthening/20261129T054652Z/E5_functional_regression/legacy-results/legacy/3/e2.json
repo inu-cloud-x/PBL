@@ -1,0 +1,413 @@
+[ {
+  "configuration" : "B0",
+  "test" : "approved-a",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B0",
+  "test" : "wrong-channel-b",
+  "outcome" : "RESTORED",
+  "channel" : "channel-b",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-b",
+    "ID" : "seed-channel-b",
+    "Owner" : "owner-channel-b",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B0",
+  "test" : "tampered",
+  "outcome" : "RESTORED",
+  "channel" : "channel-b",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-b",
+    "ID" : "seed-channel-b",
+    "Owner" : "owner-channel-b",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B0",
+  "test" : "invalid-signature",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B0",
+  "test" : "revision",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B0",
+  "test" : "application",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B0",
+  "test" : "namespace",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B0",
+  "test" : "signed-name-mismatch",
+  "outcome" : "RESTORED",
+  "channel" : "channel-b",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-b",
+    "ID" : "seed-channel-b",
+    "Owner" : "owner-channel-b",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B0",
+  "test" : "noncanonical",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B0",
+  "test" : "extra-field",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B2",
+  "test" : "approved-a",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B2",
+  "test" : "wrong-channel-b",
+  "outcome" : "RESTORED",
+  "channel" : "channel-b",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-b",
+    "ID" : "seed-channel-b",
+    "Owner" : "owner-channel-b",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B2",
+  "test" : "tampered",
+  "outcome" : "RESTORED",
+  "channel" : "channel-b",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-b",
+    "ID" : "seed-channel-b",
+    "Owner" : "owner-channel-b",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B2",
+  "test" : "invalid-signature",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B2",
+  "test" : "revision",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B2",
+  "test" : "application",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B2",
+  "test" : "namespace",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B2",
+  "test" : "signed-name-mismatch",
+  "outcome" : "RESTORED",
+  "channel" : "channel-b",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-b",
+    "ID" : "seed-channel-b",
+    "Owner" : "owner-channel-b",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B2",
+  "test" : "noncanonical",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B2",
+  "test" : "extra-field",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B3",
+  "test" : "approved-a",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 0
+}, {
+  "configuration" : "B3",
+  "test" : "wrong-channel-b",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B3",
+  "test" : "tampered",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B3",
+  "test" : "invalid-signature",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B3",
+  "test" : "revision",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B3",
+  "test" : "application",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B3",
+  "test" : "namespace",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B3",
+  "test" : "signed-name-mismatch",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B3",
+  "test" : "noncanonical",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B3",
+  "test" : "extra-field",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B4",
+  "test" : "approved-a",
+  "outcome" : "RESTORED",
+  "channel" : "channel-a",
+  "ledger" : {
+    "AppraisedValue" : 100,
+    "Color" : "channel-a",
+    "ID" : "seed-channel-a",
+    "Owner" : "owner-channel-a",
+    "Size" : 5
+  },
+  "filterCalls" : 187
+}, {
+  "configuration" : "B4",
+  "test" : "wrong-channel-b",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B4",
+  "test" : "tampered",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B4",
+  "test" : "invalid-signature",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B4",
+  "test" : "revision",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B4",
+  "test" : "application",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B4",
+  "test" : "namespace",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B4",
+  "test" : "signed-name-mismatch",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "filterCalls" : 187
+}, {
+  "configuration" : "B4",
+  "test" : "noncanonical",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "filterCalls" : 0
+}, {
+  "configuration" : "B4",
+  "test" : "extra-field",
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "filterCalls" : 0
+} ]

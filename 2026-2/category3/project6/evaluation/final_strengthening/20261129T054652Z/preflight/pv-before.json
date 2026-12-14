@@ -1,0 +1,494 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolume",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolume\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"channelguard-client-artifacts\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"capacity\":{\"storage\":\"512Mi\"},\"claimRef\":{\"name\":\"artifacts\",\"namespace\":\"channelguard-client\"},\"local\":{\"path\":\"/home/cclab/ChannelGuard/.state/artifacts\"},\"nodeAffinity\":{\"required\":{\"nodeSelectorTerms\":[{\"matchExpressions\":[{\"key\":\"kubernetes.io/hostname\",\"operator\":\"In\",\"values\":[\"master\"]}]}]}},\"persistentVolumeReclaimPolicy\":\"Retain\",\"storageClassName\":\"\"}}\n"
+                },
+                "creationTimestamp": "2026-11-29T05:01:32Z",
+                "finalizers": [
+                    "kubernetes.io/pv-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "channelguard-client-artifacts",
+                "resourceVersion": "154927196",
+                "uid": "8ff3367b-3f4f-4b13-938d-e8165e5f24d0"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "claimRef": {
+                    "apiVersion": "v1",
+                    "kind": "PersistentVolumeClaim",
+                    "name": "artifacts",
+                    "namespace": "channelguard-client",
+                    "resourceVersion": "154927194",
+                    "uid": "c58b8c6a-79cf-46a9-a963-6db311be55d6"
+                },
+                "local": {
+                    "path": "/home/cclab/ChannelGuard/.state/artifacts"
+                },
+                "nodeAffinity": {
+                    "required": {
+                        "nodeSelectorTerms": [
+                            {
+                                "matchExpressions": [
+                                    {
+                                        "key": "kubernetes.io/hostname",
+                                        "operator": "In",
+                                        "values": [
+                                            "master"
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "persistentVolumeReclaimPolicy": "Retain",
+                "volumeMode": "Filesystem"
+            },
+            "status": {
+                "lastPhaseTransitionTime": "2026-11-29T05:01:32Z",
+                "phase": "Bound"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolume",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolume\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"channelguard-client-bundle\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"capacity\":{\"storage\":\"512Mi\"},\"claimRef\":{\"name\":\"bundle\",\"namespace\":\"channelguard-client\"},\"local\":{\"path\":\"/home/cclab/ChannelGuard/.state/bundle\"},\"nodeAffinity\":{\"required\":{\"nodeSelectorTerms\":[{\"matchExpressions\":[{\"key\":\"kubernetes.io/hostname\",\"operator\":\"In\",\"values\":[\"master\"]}]}]}},\"persistentVolumeReclaimPolicy\":\"Retain\",\"storageClassName\":\"\"}}\n"
+                },
+                "creationTimestamp": "2026-11-29T05:01:31Z",
+                "finalizers": [
+                    "kubernetes.io/pv-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "channelguard-client-bundle",
+                "resourceVersion": "154927189",
+                "uid": "f1221be0-ce67-453e-98e2-ef44ab14c43a"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "claimRef": {
+                    "apiVersion": "v1",
+                    "kind": "PersistentVolumeClaim",
+                    "name": "bundle",
+                    "namespace": "channelguard-client",
+                    "resourceVersion": "154927187",
+                    "uid": "fb067ce5-7317-43cf-90ee-526c8c9f5034"
+                },
+                "local": {
+                    "path": "/home/cclab/ChannelGuard/.state/bundle"
+                },
+                "nodeAffinity": {
+                    "required": {
+                        "nodeSelectorTerms": [
+                            {
+                                "matchExpressions": [
+                                    {
+                                        "key": "kubernetes.io/hostname",
+                                        "operator": "In",
+                                        "values": [
+                                            "master"
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "persistentVolumeReclaimPolicy": "Retain",
+                "volumeMode": "Filesystem"
+            },
+            "status": {
+                "lastPhaseTransitionTime": "2026-11-29T05:01:31Z",
+                "phase": "Bound"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolume",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolume\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"channelguard-fabric-artifacts\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"capacity\":{\"storage\":\"512Mi\"},\"claimRef\":{\"name\":\"artifacts\",\"namespace\":\"channelguard-fabric\"},\"local\":{\"path\":\"/home/cclab/ChannelGuard/.state/artifacts\"},\"nodeAffinity\":{\"required\":{\"nodeSelectorTerms\":[{\"matchExpressions\":[{\"key\":\"kubernetes.io/hostname\",\"operator\":\"In\",\"values\":[\"master\"]}]}]}},\"persistentVolumeReclaimPolicy\":\"Retain\",\"storageClassName\":\"\"}}\n"
+                },
+                "creationTimestamp": "2026-11-29T04:57:23Z",
+                "finalizers": [
+                    "kubernetes.io/pv-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "channelguard-fabric-artifacts",
+                "resourceVersion": "154925452",
+                "uid": "626d5caf-dc74-4c45-8d15-4303d915f04c"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "claimRef": {
+                    "apiVersion": "v1",
+                    "kind": "PersistentVolumeClaim",
+                    "name": "artifacts",
+                    "namespace": "channelguard-fabric",
+                    "resourceVersion": "154925450",
+                    "uid": "c75187e0-1631-4637-ba87-1414c6902ba9"
+                },
+                "local": {
+                    "path": "/home/cclab/ChannelGuard/.state/artifacts"
+                },
+                "nodeAffinity": {
+                    "required": {
+                        "nodeSelectorTerms": [
+                            {
+                                "matchExpressions": [
+                                    {
+                                        "key": "kubernetes.io/hostname",
+                                        "operator": "In",
+                                        "values": [
+                                            "master"
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "persistentVolumeReclaimPolicy": "Retain",
+                "volumeMode": "Filesystem"
+            },
+            "status": {
+                "lastPhaseTransitionTime": "2026-11-29T04:57:24Z",
+                "phase": "Bound"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolume",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolume\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"channelguard-fabric-bundle\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"capacity\":{\"storage\":\"512Mi\"},\"claimRef\":{\"name\":\"bundle\",\"namespace\":\"channelguard-fabric\"},\"local\":{\"path\":\"/home/cclab/ChannelGuard/.state/bundle\"},\"nodeAffinity\":{\"required\":{\"nodeSelectorTerms\":[{\"matchExpressions\":[{\"key\":\"kubernetes.io/hostname\",\"operator\":\"In\",\"values\":[\"master\"]}]}]}},\"persistentVolumeReclaimPolicy\":\"Retain\",\"storageClassName\":\"\"}}\n"
+                },
+                "creationTimestamp": "2026-11-29T04:57:23Z",
+                "finalizers": [
+                    "kubernetes.io/pv-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "channelguard-fabric-bundle",
+                "resourceVersion": "154925447",
+                "uid": "08139942-9bdd-4ea4-9549-15c8a05466d9"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "claimRef": {
+                    "apiVersion": "v1",
+                    "kind": "PersistentVolumeClaim",
+                    "name": "bundle",
+                    "namespace": "channelguard-fabric",
+                    "resourceVersion": "154925445",
+                    "uid": "891d5fcc-b950-452b-ad4e-4bf37692db2a"
+                },
+                "local": {
+                    "path": "/home/cclab/ChannelGuard/.state/bundle"
+                },
+                "nodeAffinity": {
+                    "required": {
+                        "nodeSelectorTerms": [
+                            {
+                                "matchExpressions": [
+                                    {
+                                        "key": "kubernetes.io/hostname",
+                                        "operator": "In",
+                                        "values": [
+                                            "master"
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "persistentVolumeReclaimPolicy": "Retain",
+                "volumeMode": "Filesystem"
+            },
+            "status": {
+                "lastPhaseTransitionTime": "2026-11-29T04:57:23Z",
+                "phase": "Bound"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolume",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolume\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"channelguard-fabric-chaincode\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"capacity\":{\"storage\":\"512Mi\"},\"claimRef\":{\"name\":\"chaincode\",\"namespace\":\"channelguard-fabric\"},\"local\":{\"path\":\"/home/cclab/ChannelGuard/.state/chaincode\"},\"nodeAffinity\":{\"required\":{\"nodeSelectorTerms\":[{\"matchExpressions\":[{\"key\":\"kubernetes.io/hostname\",\"operator\":\"In\",\"values\":[\"master\"]}]}]}},\"persistentVolumeReclaimPolicy\":\"Retain\",\"storageClassName\":\"\"}}\n"
+                },
+                "creationTimestamp": "2026-11-29T04:56:09Z",
+                "finalizers": [
+                    "kubernetes.io/pv-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "channelguard-fabric-chaincode",
+                "resourceVersion": "154924781",
+                "uid": "d6ec1867-902a-4a94-9c08-aadab9c6375c"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "claimRef": {
+                    "apiVersion": "v1",
+                    "kind": "PersistentVolumeClaim",
+                    "name": "chaincode",
+                    "namespace": "channelguard-fabric",
+                    "resourceVersion": "154924779",
+                    "uid": "37e63d9f-99a6-4bf3-861f-448ebf961abc"
+                },
+                "local": {
+                    "path": "/home/cclab/ChannelGuard/.state/chaincode"
+                },
+                "nodeAffinity": {
+                    "required": {
+                        "nodeSelectorTerms": [
+                            {
+                                "matchExpressions": [
+                                    {
+                                        "key": "kubernetes.io/hostname",
+                                        "operator": "In",
+                                        "values": [
+                                            "master"
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "persistentVolumeReclaimPolicy": "Retain",
+                "volumeMode": "Filesystem"
+            },
+            "status": {
+                "lastPhaseTransitionTime": "2026-11-29T04:56:10Z",
+                "phase": "Bound"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolume",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolume\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"channelguard-fabric-work\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"capacity\":{\"storage\":\"512Mi\"},\"claimRef\":{\"name\":\"work\",\"namespace\":\"channelguard-fabric\"},\"local\":{\"path\":\"/home/cclab/ChannelGuard/.state/work\"},\"nodeAffinity\":{\"required\":{\"nodeSelectorTerms\":[{\"matchExpressions\":[{\"key\":\"kubernetes.io/hostname\",\"operator\":\"In\",\"values\":[\"master\"]}]}]}},\"persistentVolumeReclaimPolicy\":\"Retain\",\"storageClassName\":\"\"}}\n"
+                },
+                "creationTimestamp": "2026-11-29T04:57:24Z",
+                "finalizers": [
+                    "kubernetes.io/pv-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "channelguard-fabric-work",
+                "resourceVersion": "154925463",
+                "uid": "27e16ca0-283c-4177-90a9-0dc8b21fe953"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "claimRef": {
+                    "apiVersion": "v1",
+                    "kind": "PersistentVolumeClaim",
+                    "name": "work",
+                    "namespace": "channelguard-fabric",
+                    "resourceVersion": "154925461",
+                    "uid": "54e1ae7f-beb3-4448-b035-1ed2de3e87f0"
+                },
+                "local": {
+                    "path": "/home/cclab/ChannelGuard/.state/work"
+                },
+                "nodeAffinity": {
+                    "required": {
+                        "nodeSelectorTerms": [
+                            {
+                                "matchExpressions": [
+                                    {
+                                        "key": "kubernetes.io/hostname",
+                                        "operator": "In",
+                                        "values": [
+                                            "master"
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "persistentVolumeReclaimPolicy": "Retain",
+                "volumeMode": "Filesystem"
+            },
+            "status": {
+                "lastPhaseTransitionTime": "2026-11-29T04:57:25Z",
+                "phase": "Bound"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolume",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolume\",\"metadata\":{\"annotations\":{},\"labels\":{\"app.kubernetes.io/part-of\":\"channelguard-lab\"},\"name\":\"channelguard-system-controller\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"capacity\":{\"storage\":\"512Mi\"},\"claimRef\":{\"name\":\"controller\",\"namespace\":\"channelguard-system\"},\"local\":{\"path\":\"/home/cclab/ChannelGuard/.state/controller\"},\"nodeAffinity\":{\"required\":{\"nodeSelectorTerms\":[{\"matchExpressions\":[{\"key\":\"kubernetes.io/hostname\",\"operator\":\"In\",\"values\":[\"master\"]}]}]}},\"persistentVolumeReclaimPolicy\":\"Retain\",\"storageClassName\":\"\"}}\n"
+                },
+                "creationTimestamp": "2026-11-29T05:06:05Z",
+                "finalizers": [
+                    "kubernetes.io/pv-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "channelguard-lab"
+                },
+                "name": "channelguard-system-controller",
+                "resourceVersion": "154929064",
+                "uid": "8f28f424-a253-4059-94ff-d5dcc643004c"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "512Mi"
+                },
+                "claimRef": {
+                    "apiVersion": "v1",
+                    "kind": "PersistentVolumeClaim",
+                    "name": "controller",
+                    "namespace": "channelguard-system",
+                    "resourceVersion": "154929061",
+                    "uid": "8184f3c9-f6b5-4872-9323-6f01d9e543cb"
+                },
+                "local": {
+                    "path": "/home/cclab/ChannelGuard/.state/controller"
+                },
+                "nodeAffinity": {
+                    "required": {
+                        "nodeSelectorTerms": [
+                            {
+                                "matchExpressions": [
+                                    {
+                                        "key": "kubernetes.io/hostname",
+                                        "operator": "In",
+                                        "values": [
+                                            "master"
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "persistentVolumeReclaimPolicy": "Retain",
+                "volumeMode": "Filesystem"
+            },
+            "status": {
+                "lastPhaseTransitionTime": "2026-11-29T05:06:05Z",
+                "phase": "Bound"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "PersistentVolume",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T04:25:35Z",
+                "finalizers": [
+                    "kubernetes.io/pv-protection"
+                ],
+                "labels": {
+                    "app.kubernetes.io/part-of": "task-integrity-lab"
+                },
+                "name": "task-integrity-lab-pg",
+                "resourceVersion": "154911863",
+                "uid": "b4725d02-216d-4348-b092-32a8f35f31b9"
+            },
+            "spec": {
+                "accessModes": [
+                    "ReadWriteOnce"
+                ],
+                "capacity": {
+                    "storage": "1Gi"
+                },
+                "claimRef": {
+                    "apiVersion": "v1",
+                    "kind": "PersistentVolumeClaim",
+                    "name": "postgres-data",
+                    "namespace": "task-integrity-lab",
+                    "resourceVersion": "154911461",
+                    "uid": "c0ec7c31-27df-4137-b86b-2fb1a7d2cf96"
+                },
+                "local": {
+                    "path": "/home/cclab/task-integrity-lab/.state/k8s-postgres"
+                },
+                "nodeAffinity": {
+                    "required": {
+                        "nodeSelectorTerms": [
+                            {
+                                "matchExpressions": [
+                                    {
+                                        "key": "kubernetes.io/hostname",
+                                        "operator": "In",
+                                        "values": [
+                                            "master"
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "persistentVolumeReclaimPolicy": "Retain",
+                "volumeMode": "Filesystem"
+            },
+            "status": {
+                "lastPhaseTransitionTime": "2026-11-29T04:25:46Z",
+                "phase": "Bound"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

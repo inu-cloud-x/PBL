@@ -1,0 +1,86 @@
+{
+  "episode_count": 60,
+  "valid_count": 60,
+  "status_counts": {
+    "VALID": 60
+  },
+  "per_scenario": {
+    "N1": 5,
+    "N2": 5,
+    "N3": 5,
+    "N4": 5,
+    "N5": 5,
+    "N6": 5,
+    "A1": 5,
+    "A2": 5,
+    "A3": 5,
+    "A4": 5,
+    "A5": 5,
+    "A6": 5
+  },
+  "rules": {
+    "K01": 40,
+    "K02": 5,
+    "B01": 15,
+    "X01": 5
+  },
+  "baselines": {
+    "B0": {
+      "TP": 20,
+      "FP": 0,
+      "TN": 30,
+      "FN": 10,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "fpr": 0.0
+    },
+    "B1": {
+      "TP": 15,
+      "FP": 0,
+      "TN": 30,
+      "FN": 15,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "fpr": 0.0
+    },
+    "B2": {
+      "TP": 30,
+      "FP": 0,
+      "TN": 30,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0
+    },
+    "P": {
+      "TP": 30,
+      "FP": 0,
+      "TN": 30,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0
+    }
+  },
+  "x01": {
+    "expected_A4": 5,
+    "linked_A4": 5,
+    "unexpected_links": 0,
+    "duplicate_links": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "n6_approval_collection_delay_seconds": [
+    2.157,
+    2.142,
+    2.145,
+    2.15,
+    2.139
+  ],
+  "errors": [],
+  "method": "Offline batch analysis of fresh live episodes; latency is not measured"
+}

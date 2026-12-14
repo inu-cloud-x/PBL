@@ -1,0 +1,11 @@
+KCG_LOG 2026-12-08T07:03:08.861Z wallet WARNING administrator authentication denied path="/withdraw" http_status=401
+KCG_LOG 2026-12-08T07:03:10.727Z wallet WARNING administrator authentication denied path="/withdraw" http_status=401
+KCG_LOG 2026-12-08T07:03:10.732Z wallet INFO administrator authentication allowed path="/withdraw"
+KCG_LOG 2026-12-08T07:03:10.734Z wallet INFO withdrawal received request_id="2f379da1-0919-4c03-b4b4-671794e728ab" recipient=0xd22bb444901398695E7a8348C236BaB805dFC3C3 amount_test=10
+KCG_LOG 2026-12-08T07:03:10.758Z wallet INFO transaction signed request_id="2f379da1-0919-4c03-b4b4-671794e728ab" tx_hash=0xdd8cd2e50495c8b2eed52641c167a62cf1b98035a75237c0a44dffa6b578b2ac chain_id=31337
+KCG_LOG 2026-12-08T07:03:10.784Z wallet INFO approval stored request_id="2f379da1-0919-4c03-b4b4-671794e728ab" tx_hash=0xdd8cd2e50495c8b2eed52641c167a62cf1b98035a75237c0a44dffa6b578b2ac status=signed
+KCG_LOG 2026-12-08T07:03:10.787Z wallet INFO transaction submitted request_id="2f379da1-0919-4c03-b4b4-671794e728ab" tx_hash=0xdd8cd2e50495c8b2eed52641c167a62cf1b98035a75237c0a44dffa6b578b2ac
+KCG_LOG 2026-12-08T07:03:10.807Z wallet INFO receipt verified request_id="2f379da1-0919-4c03-b4b4-671794e728ab" tx_hash=0xdd8cd2e50495c8b2eed52641c167a62cf1b98035a75237c0a44dffa6b578b2ac receipt_status=1 block=3 transfer_count=1 amount_test=10
+KCG_LOG 2026-12-08T07:03:10.819Z wallet INFO approval updated request_id="2f379da1-0919-4c03-b4b4-671794e728ab" tx_hash=0xdd8cd2e50495c8b2eed52641c167a62cf1b98035a75237c0a44dffa6b578b2ac status=confirmed
+KCG_LOG 2026-12-08T07:03:10.819Z wallet INFO withdrawal response request_id="2f379da1-0919-4c03-b4b4-671794e728ab" tx_hash=0xdd8cd2e50495c8b2eed52641c167a62cf1b98035a75237c0a44dffa6b578b2ac http_status=200
+KCG_LOG 2026-12-08T07:03:10.824Z wallet INFO administrator authentication allowed path="/approvals/2f379da1-0919-4c03-b4b4-671794e728ab"

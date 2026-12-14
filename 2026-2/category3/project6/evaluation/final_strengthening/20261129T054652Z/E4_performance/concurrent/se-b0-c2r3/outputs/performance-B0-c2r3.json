@@ -1,0 +1,4190 @@
+{
+  "configuration": "B0",
+  "runTag": "c2r3",
+  "concurrency": 2,
+  "measurementJVM": {
+    "inputArguments": [
+      "-Xms32m",
+      "-Xmx192m"
+    ],
+    "pid": 44,
+    "maxHeapBytes": 194641920,
+    "startTimeMs": 1795936472330
+  },
+  "protectionInitMs": 293.445637,
+  "restorations": [],
+  "warmupRestorations": [],
+  "warmupTransactionsAndQueries": [
+    {
+      "valid": true,
+      "txid": "68a1033eb11aa62336b7b11d2463bee56bf3567f5568b8298d9e792089101f8d",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 357.347935
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 87.340509
+    },
+    {
+      "valid": true,
+      "txid": "a77b70c6fafc3e8cf63ca4322e74f89348699324e55424d41989b6457e38346a",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 318.986444
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 14.790891
+    },
+    {
+      "valid": true,
+      "txid": "b0c24e0bf242b4766bb03e36ccb9c3cb67d09c06f52a648ed58c3fdbb64971d7",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 285.846978
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 17.515414
+    },
+    {
+      "valid": true,
+      "txid": "408d97b0cce6ecadb53c98b3587c046818cceb3259d36ae16723df7884b8b6db",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 297.02117
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 20.349393
+    },
+    {
+      "valid": true,
+      "txid": "806555290733137b83b227851e684e941e88d532440ebbab08bc76d542a358d1",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 276.91786
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 14.695848
+    },
+    {
+      "valid": true,
+      "txid": "9dafbd2408a5c00ae9470395bcb4b93944636253b27bb55d12e1e4236c04c374",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 250.103771
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 21.442103
+    },
+    {
+      "valid": true,
+      "txid": "8a1d6e1fc2ece63ae24767e8e12e0703498e99125bb101600a3b4a1b2899d834",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 308.634801
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 20.521782
+    },
+    {
+      "valid": true,
+      "txid": "6ad7aece399eba2e0fde9d7ff0b086ce638567613fb52e254c6c899f442f1bf6",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 310.401101
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 14.574688
+    },
+    {
+      "valid": true,
+      "txid": "c68f7915d613cb27ebb3bc20895fe5631c96f58a910f7e9f63e12d099d5d3842",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 248.124085
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 21.565719
+    },
+    {
+      "valid": true,
+      "txid": "1d41a55d6e5e239cc2546a2c7d78e199c55c11c543ac26544f77fda623e1e464",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 318.515918
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 17.989952
+    }
+  ],
+  "preparations": [
+    {
+      "valid": true,
+      "txid": "23e0ed2d01206615a8ab38cd3f877f9b2aa54c66aeec38da821e49d0f48611e4",
+      "function": "CreateAsset",
+      "channel": "channel-a",
+      "latencyMs": 796.151486
+    },
+    {
+      "valid": true,
+      "txid": "461929778c7772c8992efc0b9fca0a8153e9b6d464738c43c21ee679a335557b",
+      "function": "CreateAsset",
+      "channel": "channel-a",
+      "latencyMs": 268.845271
+    }
+  ],
+  "transactions": [
+    {
+      "valid": true,
+      "txid": "b945fc4ff3e8a63c224b6cf3092b133571ab2d7a6610c9f93cbdfa1d424b7911",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 278.765839,
+      "request": 1,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "b33e9097a9ec8a3d55252e32e32dea86c336e55c8ec9852cd63dd04302fe18c4",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 278.761843,
+      "request": 0,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "f3a5d1e8f796afa604e1248656e8b2c37473762db916c5cbaf0144d3330c4701",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 271.429482,
+      "request": 2,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "e4d45b7303f2c1f927c5a762affd7068bae83b6bac89145366f4a30fe204277a",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 270.838822,
+      "request": 3,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "0ad889473dd355ac3cab81d99092214dfff3a58879aa0460325534881dccee05",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 355.464003,
+      "request": 5,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "a911f302bc8f050fab86a3ac6588f8c8ec63b29d4f340fb740fce7a112564c41",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 333.339055,
+      "request": 4,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "47d7aad0cbf9cc6ab953777e4eae295c83b9e7466f66c61b6f686ebb787f1d17",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 288.656579,
+      "request": 7,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "510045880084b3cf3dc0dce3eff9aa4428d3af7f3a21f647d158704f85bed199",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 286.677344,
+      "request": 6,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "759ddfcac6f99facd5f086e23588489a55d68c191dea9432b4d36596705658fe",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 277.449847,
+      "request": 9,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "af61d9d6d6efb9e8dc64c82e481dd532c557b83e832861f915142677518394a0",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 278.192341,
+      "request": 8,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "d6d9ef1c55243788fbad93b69ced8f69f65df6de24f114f125c255536025f2b7",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 288.953894,
+      "request": 11,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "7fa79ae66891ab1ded410ac1e6e7757362c4069061b93f9e9990a338a4a70a15",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 288.679675,
+      "request": 10,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "d3fdbc1b283842568ff656f6d9aecd99a9af33f1ddc32fabec5fff1109a48847",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 293.249162,
+      "request": 13,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "695733387eb710f11b397f3c6cb6849bb1b103bc312df84f27f013d697888c0f",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 290.82199,
+      "request": 12,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "d9a21c8da1c6cef6cf03aa5ae7df848595dff745839cd7db61016b168f0fd7b1",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 238.891878,
+      "request": 14,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "4f1bc2f17a6b16321a52ceb2de24cba9414a0c104989dd5b9ca79133114d311c",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 239.63771,
+      "request": 15,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "94b1597d96bc2ac2264ac4aba94c5e070519998b04492bb402032b8367db9000",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 300.017503,
+      "request": 17,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "4634747282abaa4aff5e273aef81a5c853279903a98fa5a2e7e5b9135c0e9a77",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 298.346721,
+      "request": 16,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "86f48d423b8b528c4fa6fdc5ce16772b8c935f2894a0185b0976508fb9c51d3d",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 323.028376,
+      "request": 19,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "9de80fd2e2588a5ccdec9be0713ad27149c81a0002412d8fc4a837908b76e3bf",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 323.331655,
+      "request": 18,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "6e86827ead0670c0dd312b3d0fb5cbb79b9a57a6269be94476f686b1839696b0",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 238.153414,
+      "request": 21,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "a1627a7d0ea4e5ff686c8eacc14d47dd0fd0ecf696ced0896440723540d2249a",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 238.615048,
+      "request": 20,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "ea37c39caa9fcd8e8de5a0e9cb7cf041973e850497479dc87afb981460bf8d1c",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 293.002004,
+      "request": 22,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "a488cfc2d0a59a689a654b1f3335b7cd3defe46967cc972539356510d0f8fbe5",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 292.637116,
+      "request": 23,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "a099a83fe68cfc27a88be8038648d8d8bc9b486ffa09d5457349dc4b5236762c",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 318.822872,
+      "request": 25,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "a4b65c152b72f94984756cc584ceb023c812774bf27a03ecc208fa406bb9d814",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 318.880863,
+      "request": 24,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "540f0f98a5e79c6ab20ac66aced226fb97451ca29095e1e04a5769da5ec168b7",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 283.243369,
+      "request": 27,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "ab50beb959b0a0e0039598a9aad7a6d9167537f90da104a1377be3c66d12de65",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 283.222963,
+      "request": 26,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "993ed9eb11ce0165ae2ae4c0607baf0563f5dde3cfc439e9fd79f153c5a60b0e",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 276.171602,
+      "request": 28,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "3b23aebf3be1b008d1a37ad82b593f7502099ab13ec49396b7267dee82cd81f0",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 277.08551,
+      "request": 29,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "4902a15d59a4ac4b92e9f4380f98b5baa230c452a2f2e6009aca96154b76fa37",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 283.983697,
+      "request": 31,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "ce6cbca2db05f2d98933723ffedb6ba4588f68fdd7c7bd48f50d90761b627737",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 282.794813,
+      "request": 30,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "740279b1355d7e2a7e2a9a21211ee76254322ceb26cec40819ef024a9b4a104c",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 280.209231,
+      "request": 33,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "29159822d2d077ea679abf70e59817d828dd2b29f4d7a94e845a670ce12c30b1",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 277.952701,
+      "request": 32,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "584d63680fe66cc20aec14ae5620319310850b44426d96fb042ac4d28d72a7f2",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 239.005107,
+      "request": 34,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "9b0a06185df8839f80a088a03503dae03946c8634d38ae4bc187ce040af48673",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 239.570288,
+      "request": 35,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "5e4e331ce86c5cc3bf4374ee8903337cda970bdec32fc046d41a01031c08b7c9",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 300.401695,
+      "request": 36,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "1defca2ebb3e18710890f2ddd9450ebebfabe28e949306c74438d416b8d9ed49",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 302.871098,
+      "request": 37,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "dc124db6c16aca98c1f93d33e7a2a260e45fd686b30e8c9fc5b67bfb885f1d99",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 239.002076,
+      "request": 39,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "61860525b1990209b30282e0a87d2fb8f772fbd5f63a9ef3ae035e14acf63ca9",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 239.329156,
+      "request": 38,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "20de91fa38ad0d720c71c1456b256d2636e6fa530d466f089d9795e1a7a71eb5",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 238.945709,
+      "request": 40,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "23dd271b23feebe42906063a214b3e04e8314d6b20e93690307bcd8428da5bc6",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 238.896268,
+      "request": 41,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "e7af94555298a15b89279babcf8bb700ed47f178d024d45ae615fe8c96f1b737",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 304.826448,
+      "request": 43,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "56947b5400833436cff88e7aec194af3094aeb195892329dc1846f68e7fe322f",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 307.56958,
+      "request": 42,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "11e6336c7187ad1990d7f76b6ea824482dbe35dd2a1441c5621ee83178592088",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 236.745017,
+      "request": 44,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "e298ebe4571b4d3bbec330732150048318090a7412225e244cb0464d97b6550a",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 236.096918,
+      "request": 45,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "5740f1d3b60fe6cce52dcd24d5b2c1afb9c8c5fe955f96d0552a55fa982153a5",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 241.497789,
+      "request": 46,
+      "worker": 0
+    },
+    {
+      "valid": true,
+      "txid": "7a0d03b4db7f70b629657eddf94a1cd09b130006ef7338f034e7bbd4bffebda7",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 240.086524,
+      "request": 47,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "97598e241de8450b1fc6d4224390605652c1297ab0b1cd6bee736fde48ba0544",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 263.938879,
+      "request": 49,
+      "worker": 1
+    },
+    {
+      "valid": true,
+      "txid": "c37cbcf5fbc1446238e73ec28623ba83be54455840df87bd0a6215217b21529b",
+      "function": "TransferAsset",
+      "channel": "channel-a",
+      "latencyMs": 261.286385,
+      "request": 48,
+      "worker": 0
+    }
+  ],
+  "queries": [
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 11.940606,
+      "request": 0,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 12.56525,
+      "request": 1,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 45.333753,
+      "request": 3,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 68.373692,
+      "request": 2,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 16.415,
+      "request": 5,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 17.560454,
+      "request": 4,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 10.65537,
+      "request": 6,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 11.3476,
+      "request": 7,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 17.217422,
+      "request": 9,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 17.431109,
+      "request": 8,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 14.437241,
+      "request": 11,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 16.884267,
+      "request": 10,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 11.116757,
+      "request": 13,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 11.806083,
+      "request": 12,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 16.055906,
+      "request": 15,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 17.881359,
+      "request": 14,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 14.143077,
+      "request": 16,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 14.484023,
+      "request": 17,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 10.668556,
+      "request": 18,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 11.030794,
+      "request": 19,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 16.174932,
+      "request": 20,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 16.695434,
+      "request": 21,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 15.929707,
+      "request": 23,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 15.998303,
+      "request": 22,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 21.452793,
+      "request": 25,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 21.390035,
+      "request": 24,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 14.023339,
+      "request": 27,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 14.905892,
+      "request": 26,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 15.873479,
+      "request": 29,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 17.161049,
+      "request": 28,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 15.047857,
+      "request": 31,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 17.246754,
+      "request": 30,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 10.306223,
+      "request": 33,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 10.868527,
+      "request": 32,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 16.482478,
+      "request": 35,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 18.925863,
+      "request": 34,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 10.86162,
+      "request": 36,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 11.131523,
+      "request": 37,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 18.060019,
+      "request": 38,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 18.143087,
+      "request": 39,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 16.466698,
+      "request": 40,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 19.172218,
+      "request": 41,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 11.245848,
+      "request": 42,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 11.963715,
+      "request": 43,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 12.833596,
+      "request": 44,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 14.255305,
+      "request": 45,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 40.996959,
+      "request": 47,
+      "worker": 1,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "alice",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 43.782515,
+      "request": 46,
+      "worker": 0,
+      "expectedOwner": "alice",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 13.136334,
+      "request": 49,
+      "worker": 1,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 15.141328,
+      "request": 48,
+      "worker": 0,
+      "expectedOwner": "bob",
+      "expectedOwnerAgreement": true
+    }
+  ],
+  "failures": [],
+  "finalLedgerQueries": [
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-0-6a8c9b4d-0f08-4f68-bf49-5d20eb16c580",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 11.694371
+    },
+    {
+      "attempted": true,
+      "success": true,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "blue",
+        "ID": "s-20261129T054652Z-perf-B0-c2r3-1-c957ba82-b48b-44ed-a134-fcf5335c8a84",
+        "Owner": "bob",
+        "Size": 5
+      },
+      "channel": "channel-a",
+      "latencyMs": 10.566481
+    }
+  ],
+  "offeredRequests": 50,
+  "committedTransactions": 50,
+  "measuredQueries": 50,
+  "seconds": 7.385602957,
+  "offeredRequestRate": 6.76992796540877,
+  "committedTPS": 6.76992796540877,
+  "processCpuSeconds": 4.26,
+  "processCpuCores": 0.5767978626528272,
+  "containerCpuCores": 0.6315935242062864,
+  "cpuBefore": {
+    "burst_usec": 0,
+    "core_sched.force_idle_usec": 0,
+    "nr_bursts": 0,
+    "nr_periods": 237,
+    "nr_throttled": 195,
+    "system_usec": 1260018,
+    "throttled_usec": 6687538,
+    "usage_usec": 21309946,
+    "user_usec": 20049927
+  },
+  "cpuAfter": {
+    "burst_usec": 0,
+    "core_sched.force_idle_usec": 0,
+    "nr_bursts": 0,
+    "nr_periods": 311,
+    "nr_throttled": 224,
+    "system_usec": 1497188,
+    "throttled_usec": 9214048,
+    "usage_usec": 25974645,
+    "user_usec": 24477457
+  },
+  "cpuMax": "100000 100000\n",
+  "memoryEndBytes": 330305536,
+  "kernelContainerMemoryPeakBytes": "330596352",
+  "memoryBudgetExceeded": false,
+  "guardedStartupRestoreFilter": {
+    "decisions": [],
+    "maxReferences": 0,
+    "maxDepth": 0,
+    "rejects": 0,
+    "calls": 0,
+    "classes": [],
+    "maxArray": 0,
+    "maxStreamBytes": 0,
+    "filterCallbackMs": 0.0
+  },
+  "artifactSha256": "1b709695f038cd4eb1e47850c8a64141688ce360f5612e10765f6ee583f52d22",
+  "policyContext": {
+    "application": "asset-transfer-client",
+    "namespace": "channelguard-manual",
+    "channel": "channel-a",
+    "organization": "Org1MSP",
+    "sdkVersion": "2.2.26",
+    "revision": 1
+  },
+  "resourceSamples": [
+    {
+      "memoryBytes": 204562432,
+      "phase": "initialization",
+      "heapUsedBytes": 13333216,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 119,
+        "nr_throttled": 104,
+        "system_usec": 705040,
+        "throttled_usec": 3256864,
+        "usage_usec": 10982347,
+        "user_usec": 10277306
+      },
+      "epochMs": 1795936473775
+    },
+    {
+      "memoryBytes": 207642624,
+      "phase": "initialization",
+      "heapUsedBytes": 6931152,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 121,
+        "nr_throttled": 106,
+        "system_usec": 714311,
+        "throttled_usec": 3325936,
+        "usage_usec": 11190606,
+        "user_usec": 10476294
+      },
+      "epochMs": 1795936474052
+    },
+    {
+      "memoryBytes": 208793600,
+      "phase": "initialization",
+      "heapUsedBytes": 9258696,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 123,
+        "nr_throttled": 108,
+        "system_usec": 728063,
+        "throttled_usec": 3391681,
+        "usage_usec": 11395014,
+        "user_usec": 10666950
+      },
+      "epochMs": 1795936474254
+    },
+    {
+      "memoryBytes": 211685376,
+      "phase": "initialization",
+      "heapUsedBytes": 6771272,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 125,
+        "nr_throttled": 110,
+        "system_usec": 742913,
+        "throttled_usec": 3465000,
+        "usage_usec": 11583312,
+        "user_usec": 10840399
+      },
+      "epochMs": 1795936474457
+    },
+    {
+      "memoryBytes": 214065152,
+      "phase": "initialization",
+      "heapUsedBytes": 9676800,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 128,
+        "nr_throttled": 113,
+        "system_usec": 761687,
+        "throttled_usec": 3537192,
+        "usage_usec": 11808942,
+        "user_usec": 11047254
+      },
+      "epochMs": 1795936474673
+    },
+    {
+      "memoryBytes": 215461888,
+      "phase": "initialization",
+      "heapUsedBytes": 11970528,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 130,
+        "nr_throttled": 115,
+        "system_usec": 776759,
+        "throttled_usec": 3593624,
+        "usage_usec": 12016432,
+        "user_usec": 11239673
+      },
+      "epochMs": 1795936474876
+    },
+    {
+      "memoryBytes": 217010176,
+      "phase": "initialization",
+      "heapUsedBytes": 13769704,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 132,
+        "nr_throttled": 117,
+        "system_usec": 792570,
+        "throttled_usec": 3674451,
+        "usage_usec": 12221081,
+        "user_usec": 11428511
+      },
+      "epochMs": 1795936475078
+    },
+    {
+      "memoryBytes": 222994432,
+      "phase": "initialization",
+      "heapUsedBytes": 13673304,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 134,
+        "nr_throttled": 119,
+        "system_usec": 802714,
+        "throttled_usec": 3733847,
+        "usage_usec": 12422669,
+        "user_usec": 11619954
+      },
+      "epochMs": 1795936475280
+    },
+    {
+      "memoryBytes": 224759808,
+      "phase": "initialization",
+      "heapUsedBytes": 18509280,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 136,
+        "nr_throttled": 121,
+        "system_usec": 810461,
+        "throttled_usec": 3806672,
+        "usage_usec": 12638398,
+        "user_usec": 11827937
+      },
+      "epochMs": 1795936475483
+    },
+    {
+      "memoryBytes": 224763904,
+      "phase": "initialization",
+      "heapUsedBytes": 19101440,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 138,
+        "nr_throttled": 123,
+        "system_usec": 814525,
+        "throttled_usec": 3860334,
+        "usage_usec": 12836462,
+        "user_usec": 12021936
+      },
+      "epochMs": 1795936475685
+    },
+    {
+      "memoryBytes": 226689024,
+      "phase": "initialization",
+      "heapUsedBytes": 16369864,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 140,
+        "nr_throttled": 125,
+        "system_usec": 822566,
+        "throttled_usec": 3883396,
+        "usage_usec": 13042021,
+        "user_usec": 12219455
+      },
+      "epochMs": 1795936475887
+    },
+    {
+      "memoryBytes": 227364864,
+      "phase": "initialization",
+      "heapUsedBytes": 18542696,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 142,
+        "nr_throttled": 127,
+        "system_usec": 828695,
+        "throttled_usec": 3950105,
+        "usage_usec": 13250562,
+        "user_usec": 12421866
+      },
+      "epochMs": 1795936476088
+    },
+    {
+      "memoryBytes": 227704832,
+      "phase": "initialization",
+      "heapUsedBytes": 21025696,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 144,
+        "nr_throttled": 129,
+        "system_usec": 834994,
+        "throttled_usec": 4028260,
+        "usage_usec": 13446089,
+        "user_usec": 12611095
+      },
+      "epochMs": 1795936476291
+    },
+    {
+      "memoryBytes": 230207488,
+      "phase": "initialization",
+      "heapUsedBytes": 17343016,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 146,
+        "nr_throttled": 131,
+        "system_usec": 843089,
+        "throttled_usec": 4079417,
+        "usage_usec": 13658559,
+        "user_usec": 12815470
+      },
+      "epochMs": 1795936476493
+    },
+    {
+      "memoryBytes": 233115648,
+      "phase": "initialization",
+      "heapUsedBytes": 19397832,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 148,
+        "nr_throttled": 133,
+        "system_usec": 853222,
+        "throttled_usec": 4129489,
+        "usage_usec": 13873088,
+        "user_usec": 13019865
+      },
+      "epochMs": 1795936476746
+    },
+    {
+      "memoryBytes": 236466176,
+      "phase": "initialization",
+      "heapUsedBytes": 23021464,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 150,
+        "nr_throttled": 135,
+        "system_usec": 865106,
+        "throttled_usec": 4180901,
+        "usage_usec": 14074098,
+        "user_usec": 13208992
+      },
+      "epochMs": 1795936476948
+    },
+    {
+      "memoryBytes": 241811456,
+      "phase": "initialization",
+      "heapUsedBytes": 19978440,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 152,
+        "nr_throttled": 137,
+        "system_usec": 880037,
+        "throttled_usec": 4213789,
+        "usage_usec": 14277472,
+        "user_usec": 13397434
+      },
+      "epochMs": 1795936477151
+    },
+    {
+      "memoryBytes": 244162560,
+      "phase": "initialization",
+      "heapUsedBytes": 25469816,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 154,
+        "nr_throttled": 139,
+        "system_usec": 888020,
+        "throttled_usec": 4248708,
+        "usage_usec": 14483264,
+        "user_usec": 13595243
+      },
+      "epochMs": 1795936477353
+    },
+    {
+      "memoryBytes": 246865920,
+      "phase": "initialization",
+      "heapUsedBytes": 22208184,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 156,
+        "nr_throttled": 141,
+        "system_usec": 898929,
+        "throttled_usec": 4279622,
+        "usage_usec": 14686465,
+        "user_usec": 13787535
+      },
+      "epochMs": 1795936477555
+    },
+    {
+      "memoryBytes": 248180736,
+      "phase": "initialization",
+      "heapUsedBytes": 15165496,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 159,
+        "nr_throttled": 143,
+        "system_usec": 907831,
+        "throttled_usec": 4332306,
+        "usage_usec": 14904047,
+        "user_usec": 13996216
+      },
+      "epochMs": 1795936477780
+    },
+    {
+      "memoryBytes": 249692160,
+      "phase": "initialization",
+      "heapUsedBytes": 22171328,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 161,
+        "nr_throttled": 145,
+        "system_usec": 911817,
+        "throttled_usec": 4392097,
+        "usage_usec": 15123934,
+        "user_usec": 14212117
+      },
+      "epochMs": 1795936477982
+    },
+    {
+      "memoryBytes": 254001152,
+      "phase": "initialization",
+      "heapUsedBytes": 24183024,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 163,
+        "nr_throttled": 147,
+        "system_usec": 924666,
+        "throttled_usec": 4459437,
+        "usage_usec": 15332444,
+        "user_usec": 14407778
+      },
+      "epochMs": 1795936478185
+    },
+    {
+      "memoryBytes": 260870144,
+      "phase": "initialization",
+      "heapUsedBytes": 20492992,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 165,
+        "nr_throttled": 149,
+        "system_usec": 939480,
+        "throttled_usec": 4518167,
+        "usage_usec": 15543782,
+        "user_usec": 14604302
+      },
+      "epochMs": 1795936478387
+    },
+    {
+      "memoryBytes": 268005376,
+      "phase": "initialization",
+      "heapUsedBytes": 24557152,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 167,
+        "nr_throttled": 151,
+        "system_usec": 958246,
+        "throttled_usec": 4583603,
+        "usage_usec": 15745244,
+        "user_usec": 14786997
+      },
+      "epochMs": 1795936478588
+    },
+    {
+      "memoryBytes": 269369344,
+      "phase": "initialization",
+      "heapUsedBytes": 18356552,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 169,
+        "nr_throttled": 153,
+        "system_usec": 969273,
+        "throttled_usec": 4641649,
+        "usage_usec": 15936760,
+        "user_usec": 14967486
+      },
+      "epochMs": 1795936478790
+    },
+    {
+      "memoryBytes": 271712256,
+      "phase": "initialization",
+      "heapUsedBytes": 22096304,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 171,
+        "nr_throttled": 155,
+        "system_usec": 985080,
+        "throttled_usec": 4696225,
+        "usage_usec": 16146178,
+        "user_usec": 15161098
+      },
+      "epochMs": 1795936478991
+    },
+    {
+      "memoryBytes": 275361792,
+      "phase": "initialization",
+      "heapUsedBytes": 26612024,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 173,
+        "nr_throttled": 157,
+        "system_usec": 997933,
+        "throttled_usec": 4776120,
+        "usage_usec": 16342951,
+        "user_usec": 15345017
+      },
+      "epochMs": 1795936479193
+    },
+    {
+      "memoryBytes": 278446080,
+      "phase": "initialization",
+      "heapUsedBytes": 18952136,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 175,
+        "nr_throttled": 159,
+        "system_usec": 1010640,
+        "throttled_usec": 4841644,
+        "usage_usec": 16540280,
+        "user_usec": 15529640
+      },
+      "epochMs": 1795936479395
+    },
+    {
+      "memoryBytes": 282238976,
+      "phase": "initialization",
+      "heapUsedBytes": 23418368,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 177,
+        "nr_throttled": 161,
+        "system_usec": 1021347,
+        "throttled_usec": 4905215,
+        "usage_usec": 16745111,
+        "user_usec": 15723764
+      },
+      "epochMs": 1795936479596
+    },
+    {
+      "memoryBytes": 283779072,
+      "phase": "initialization",
+      "heapUsedBytes": 27189408,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 179,
+        "nr_throttled": 163,
+        "system_usec": 1033268,
+        "throttled_usec": 4961405,
+        "usage_usec": 16949686,
+        "user_usec": 15916417
+      },
+      "epochMs": 1795936479797
+    },
+    {
+      "memoryBytes": 288010240,
+      "phase": "initialization",
+      "heapUsedBytes": 21644736,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 181,
+        "nr_throttled": 165,
+        "system_usec": 1045872,
+        "throttled_usec": 5047938,
+        "usage_usec": 17152251,
+        "user_usec": 16106378
+      },
+      "epochMs": 1795936479998
+    },
+    {
+      "memoryBytes": 289357824,
+      "phase": "initialization",
+      "heapUsedBytes": 24172424,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 183,
+        "nr_throttled": 167,
+        "system_usec": 1053890,
+        "throttled_usec": 5126706,
+        "usage_usec": 17369462,
+        "user_usec": 16315571
+      },
+      "epochMs": 1795936480200
+    },
+    {
+      "memoryBytes": 291889152,
+      "phase": "initialization",
+      "heapUsedBytes": 25957896,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 185,
+        "nr_throttled": 169,
+        "system_usec": 1073520,
+        "throttled_usec": 5207180,
+        "usage_usec": 17567917,
+        "user_usec": 16494397
+      },
+      "epochMs": 1795936480446
+    },
+    {
+      "memoryBytes": 293249024,
+      "phase": "initialization",
+      "heapUsedBytes": 29091576,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 187,
+        "nr_throttled": 171,
+        "system_usec": 1085517,
+        "throttled_usec": 5256559,
+        "usage_usec": 17774748,
+        "user_usec": 16689231
+      },
+      "epochMs": 1795936480647
+    },
+    {
+      "memoryBytes": 298979328,
+      "phase": "initialization",
+      "heapUsedBytes": 22689952,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 190,
+        "nr_throttled": 174,
+        "system_usec": 1100486,
+        "throttled_usec": 5325019,
+        "usage_usec": 18047880,
+        "user_usec": 16947394
+      },
+      "epochMs": 1795936480919
+    },
+    {
+      "memoryBytes": 299155456,
+      "phase": "initialization",
+      "heapUsedBytes": 27093600,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 192,
+        "nr_throttled": 176,
+        "system_usec": 1114226,
+        "throttled_usec": 5368715,
+        "usage_usec": 18275599,
+        "user_usec": 17161372
+      },
+      "epochMs": 1795936481146
+    },
+    {
+      "memoryBytes": 300687360,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 28178872,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 194,
+        "nr_throttled": 177,
+        "system_usec": 1119132,
+        "throttled_usec": 5398406,
+        "usage_usec": 18481501,
+        "user_usec": 17362369
+      },
+      "epochMs": 1795936481348
+    },
+    {
+      "memoryBytes": 300699648,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 32162080,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 196,
+        "nr_throttled": 179,
+        "system_usec": 1130985,
+        "throttled_usec": 5506111,
+        "usage_usec": 18681033,
+        "user_usec": 17550048
+      },
+      "epochMs": 1795936481549
+    },
+    {
+      "memoryBytes": 303202304,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 36910480,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 199,
+        "nr_throttled": 182,
+        "system_usec": 1137072,
+        "throttled_usec": 5611884,
+        "usage_usec": 18900030,
+        "user_usec": 17762957
+      },
+      "epochMs": 1795936481751
+    },
+    {
+      "memoryBytes": 305487872,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 24154888,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 201,
+        "nr_throttled": 182,
+        "system_usec": 1152715,
+        "throttled_usec": 5611884,
+        "usage_usec": 19078095,
+        "user_usec": 17925380
+      },
+      "epochMs": 1795936481976
+    },
+    {
+      "memoryBytes": 307081216,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 25296336,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 203,
+        "nr_throttled": 183,
+        "system_usec": 1159701,
+        "throttled_usec": 5663977,
+        "usage_usec": 19270926,
+        "user_usec": 18111225
+      },
+      "epochMs": 1795936482177
+    },
+    {
+      "memoryBytes": 307253248,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 25835328,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 205,
+        "nr_throttled": 184,
+        "system_usec": 1163778,
+        "throttled_usec": 5713757,
+        "usage_usec": 19458630,
+        "user_usec": 18294851
+      },
+      "epochMs": 1795936482379
+    },
+    {
+      "memoryBytes": 307404800,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 26664584,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 207,
+        "nr_throttled": 185,
+        "system_usec": 1166824,
+        "throttled_usec": 5795288,
+        "usage_usec": 19581533,
+        "user_usec": 18414708
+      },
+      "epochMs": 1795936482581
+    },
+    {
+      "memoryBytes": 307425280,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 27880344,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 209,
+        "nr_throttled": 186,
+        "system_usec": 1171988,
+        "throttled_usec": 5942030,
+        "usage_usec": 19716701,
+        "user_usec": 18544713
+      },
+      "epochMs": 1795936482782
+    },
+    {
+      "memoryBytes": 308142080,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 29309376,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 211,
+        "nr_throttled": 187,
+        "system_usec": 1178937,
+        "throttled_usec": 6018554,
+        "usage_usec": 19849636,
+        "user_usec": 18670698
+      },
+      "epochMs": 1795936482984
+    },
+    {
+      "memoryBytes": 307695616,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 29356944,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 213,
+        "nr_throttled": 187,
+        "system_usec": 1181222,
+        "throttled_usec": 6018554,
+        "usage_usec": 19879538,
+        "user_usec": 18698315
+      },
+      "epochMs": 1795936483185
+    },
+    {
+      "memoryBytes": 308224000,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 30925504,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 215,
+        "nr_throttled": 189,
+        "system_usec": 1195109,
+        "throttled_usec": 6243887,
+        "usage_usec": 20113639,
+        "user_usec": 18918529
+      },
+      "epochMs": 1795936483387
+    },
+    {
+      "memoryBytes": 309108736,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 31985976,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 217,
+        "nr_throttled": 190,
+        "system_usec": 1198237,
+        "throttled_usec": 6318271,
+        "usage_usec": 20263671,
+        "user_usec": 19065433
+      },
+      "epochMs": 1795936483589
+    },
+    {
+      "memoryBytes": 308269056,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 32289504,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 219,
+        "nr_throttled": 190,
+        "system_usec": 1201355,
+        "throttled_usec": 6318271,
+        "usage_usec": 20312718,
+        "user_usec": 19111362
+      },
+      "epochMs": 1795936483790
+    },
+    {
+      "memoryBytes": 308441088,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 33797816,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 221,
+        "nr_throttled": 191,
+        "system_usec": 1207392,
+        "throttled_usec": 6349812,
+        "usage_usec": 20447970,
+        "user_usec": 19240577
+      },
+      "epochMs": 1795936483991
+    },
+    {
+      "memoryBytes": 308633600,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 35133880,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 223,
+        "nr_throttled": 191,
+        "system_usec": 1214385,
+        "throttled_usec": 6349812,
+        "usage_usec": 20544103,
+        "user_usec": 19329717
+      },
+      "epochMs": 1795936484193
+    },
+    {
+      "memoryBytes": 308793344,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 36091360,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 225,
+        "nr_throttled": 191,
+        "system_usec": 1216544,
+        "throttled_usec": 6349812,
+        "usage_usec": 20648040,
+        "user_usec": 19431496
+      },
+      "epochMs": 1795936484394
+    },
+    {
+      "memoryBytes": 308854784,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 36631072,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 227,
+        "nr_throttled": 191,
+        "system_usec": 1222548,
+        "throttled_usec": 6349812,
+        "usage_usec": 20696695,
+        "user_usec": 19474146
+      },
+      "epochMs": 1795936484646
+    },
+    {
+      "memoryBytes": 309071872,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 38170488,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 229,
+        "nr_throttled": 192,
+        "system_usec": 1239315,
+        "throttled_usec": 6492612,
+        "usage_usec": 20897640,
+        "user_usec": 19658325
+      },
+      "epochMs": 1795936484847
+    },
+    {
+      "memoryBytes": 311275520,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 24226816,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 231,
+        "nr_throttled": 193,
+        "system_usec": 1249050,
+        "throttled_usec": 6492612,
+        "usage_usec": 20979101,
+        "user_usec": 19730050
+      },
+      "epochMs": 1795936485049
+    },
+    {
+      "memoryBytes": 310620160,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 24504776,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 233,
+        "nr_throttled": 194,
+        "system_usec": 1249980,
+        "throttled_usec": 6531537,
+        "usage_usec": 21040405,
+        "user_usec": 19790425
+      },
+      "epochMs": 1795936485250
+    },
+    {
+      "memoryBytes": 310984704,
+      "phase": "transaction-warmup",
+      "heapUsedBytes": 26025880,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 235,
+        "nr_throttled": 195,
+        "system_usec": 1255883,
+        "throttled_usec": 6687538,
+        "usage_usec": 21234713,
+        "user_usec": 19978830
+      },
+      "epochMs": 1795936485452
+    },
+    {
+      "memoryBytes": 311902208,
+      "phase": "transactions",
+      "heapUsedBytes": 27700544,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 237,
+        "nr_throttled": 195,
+        "system_usec": 1260878,
+        "throttled_usec": 6687538,
+        "usage_usec": 21335413,
+        "user_usec": 20074534
+      },
+      "epochMs": 1795936485653
+    },
+    {
+      "memoryBytes": 311332864,
+      "phase": "transactions",
+      "heapUsedBytes": 28766040,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 239,
+        "nr_throttled": 196,
+        "system_usec": 1262965,
+        "throttled_usec": 6706795,
+        "usage_usec": 21415393,
+        "user_usec": 20152427
+      },
+      "epochMs": 1795936485855
+    },
+    {
+      "memoryBytes": 311930880,
+      "phase": "transactions",
+      "heapUsedBytes": 31729696,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 241,
+        "nr_throttled": 197,
+        "system_usec": 1267116,
+        "throttled_usec": 6800319,
+        "usage_usec": 21608595,
+        "user_usec": 20341478
+      },
+      "epochMs": 1795936486056
+    },
+    {
+      "memoryBytes": 321675264,
+      "phase": "transactions",
+      "heapUsedBytes": 33105040,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 244,
+        "nr_throttled": 200,
+        "system_usec": 1279989,
+        "throttled_usec": 6875647,
+        "usage_usec": 21823484,
+        "user_usec": 20543495
+      },
+      "epochMs": 1795936486274
+    },
+    {
+      "memoryBytes": 321843200,
+      "phase": "transactions",
+      "heapUsedBytes": 34679280,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 246,
+        "nr_throttled": 202,
+        "system_usec": 1284952,
+        "throttled_usec": 6947679,
+        "usage_usec": 22020619,
+        "user_usec": 20735667
+      },
+      "epochMs": 1795936486475
+    },
+    {
+      "memoryBytes": 322363392,
+      "phase": "transactions",
+      "heapUsedBytes": 36772792,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 248,
+        "nr_throttled": 203,
+        "system_usec": 1287902,
+        "throttled_usec": 7092103,
+        "usage_usec": 22188449,
+        "user_usec": 20900547
+      },
+      "epochMs": 1795936486676
+    },
+    {
+      "memoryBytes": 322207744,
+      "phase": "transactions",
+      "heapUsedBytes": 37598728,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 250,
+        "nr_throttled": 203,
+        "system_usec": 1293990,
+        "throttled_usec": 7092103,
+        "usage_usec": 22255386,
+        "user_usec": 20961395
+      },
+      "epochMs": 1795936486879
+    },
+    {
+      "memoryBytes": 322490368,
+      "phase": "transactions",
+      "heapUsedBytes": 25470608,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 252,
+        "nr_throttled": 204,
+        "system_usec": 1299145,
+        "throttled_usec": 7202776,
+        "usage_usec": 22434087,
+        "user_usec": 21134942
+      },
+      "epochMs": 1795936487081
+    },
+    {
+      "memoryBytes": 323198976,
+      "phase": "transactions",
+      "heapUsedBytes": 28019928,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 254,
+        "nr_throttled": 205,
+        "system_usec": 1313878,
+        "throttled_usec": 7351894,
+        "usage_usec": 22597446,
+        "user_usec": 21283568
+      },
+      "epochMs": 1795936487282
+    },
+    {
+      "memoryBytes": 322719744,
+      "phase": "transactions",
+      "heapUsedBytes": 28481728,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 256,
+        "nr_throttled": 205,
+        "system_usec": 1316139,
+        "throttled_usec": 7351894,
+        "usage_usec": 22633974,
+        "user_usec": 21317834
+      },
+      "epochMs": 1795936487484
+    },
+    {
+      "memoryBytes": 323268608,
+      "phase": "transactions",
+      "heapUsedBytes": 31254256,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 258,
+        "nr_throttled": 206,
+        "system_usec": 1323945,
+        "throttled_usec": 7448153,
+        "usage_usec": 22833930,
+        "user_usec": 21509985
+      },
+      "epochMs": 1795936487686
+    },
+    {
+      "memoryBytes": 323649536,
+      "phase": "transactions",
+      "heapUsedBytes": 34124552,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 260,
+        "nr_throttled": 207,
+        "system_usec": 1332829,
+        "throttled_usec": 7553070,
+        "usage_usec": 22986663,
+        "user_usec": 21653833
+      },
+      "epochMs": 1795936487887
+    },
+    {
+      "memoryBytes": 324157440,
+      "phase": "transactions",
+      "heapUsedBytes": 36097320,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 262,
+        "nr_throttled": 207,
+        "system_usec": 1343927,
+        "throttled_usec": 7553070,
+        "usage_usec": 23096195,
+        "user_usec": 21752267
+      },
+      "epochMs": 1795936488088
+    },
+    {
+      "memoryBytes": 323469312,
+      "phase": "transactions",
+      "heapUsedBytes": 36986416,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 264,
+        "nr_throttled": 208,
+        "system_usec": 1349690,
+        "throttled_usec": 7601616,
+        "usage_usec": 23204021,
+        "user_usec": 21854331
+      },
+      "epochMs": 1795936488289
+    },
+    {
+      "memoryBytes": 324374528,
+      "phase": "transactions",
+      "heapUsedBytes": 24217832,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 266,
+        "nr_throttled": 209,
+        "system_usec": 1351901,
+        "throttled_usec": 7872119,
+        "usage_usec": 23368335,
+        "user_usec": 22016434
+      },
+      "epochMs": 1795936488494
+    },
+    {
+      "memoryBytes": 323878912,
+      "phase": "transactions",
+      "heapUsedBytes": 24918560,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 268,
+        "nr_throttled": 210,
+        "system_usec": 1354989,
+        "throttled_usec": 8075279,
+        "usage_usec": 23428795,
+        "user_usec": 22073805
+      },
+      "epochMs": 1795936488695
+    },
+    {
+      "memoryBytes": 324145152,
+      "phase": "transactions",
+      "heapUsedBytes": 27819080,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 270,
+        "nr_throttled": 211,
+        "system_usec": 1364320,
+        "throttled_usec": 8148051,
+        "usage_usec": 23551465,
+        "user_usec": 22187144
+      },
+      "epochMs": 1795936488896
+    },
+    {
+      "memoryBytes": 325079040,
+      "phase": "transactions",
+      "heapUsedBytes": 30666976,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 272,
+        "nr_throttled": 212,
+        "system_usec": 1373003,
+        "throttled_usec": 8211976,
+        "usage_usec": 23741934,
+        "user_usec": 22368930
+      },
+      "epochMs": 1795936489098
+    },
+    {
+      "memoryBytes": 325521408,
+      "phase": "transactions",
+      "heapUsedBytes": 32553368,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 274,
+        "nr_throttled": 212,
+        "system_usec": 1381826,
+        "throttled_usec": 8211976,
+        "usage_usec": 23821602,
+        "user_usec": 22439775
+      },
+      "epochMs": 1795936489299
+    },
+    {
+      "memoryBytes": 324538368,
+      "phase": "transactions",
+      "heapUsedBytes": 33524768,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 276,
+        "nr_throttled": 213,
+        "system_usec": 1387866,
+        "throttled_usec": 8406742,
+        "usage_usec": 23900543,
+        "user_usec": 22512677
+      },
+      "epochMs": 1795936489500
+    },
+    {
+      "memoryBytes": 325185536,
+      "phase": "transactions",
+      "heapUsedBytes": 36418936,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 278,
+        "nr_throttled": 214,
+        "system_usec": 1400021,
+        "throttled_usec": 8470494,
+        "usage_usec": 24076536,
+        "user_usec": 22676515
+      },
+      "epochMs": 1795936489702
+    },
+    {
+      "memoryBytes": 324710400,
+      "phase": "transactions",
+      "heapUsedBytes": 36466488,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 280,
+        "nr_throttled": 214,
+        "system_usec": 1402029,
+        "throttled_usec": 8470494,
+        "usage_usec": 24079982,
+        "user_usec": 22677952
+      },
+      "epochMs": 1795936489903
+    },
+    {
+      "memoryBytes": 324952064,
+      "phase": "transactions",
+      "heapUsedBytes": 39184872,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 282,
+        "nr_throttled": 215,
+        "system_usec": 1403830,
+        "throttled_usec": 8574566,
+        "usage_usec": 24223440,
+        "user_usec": 22819609
+      },
+      "epochMs": 1795936490105
+    },
+    {
+      "memoryBytes": 325545984,
+      "phase": "transactions",
+      "heapUsedBytes": 27015800,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 284,
+        "nr_throttled": 216,
+        "system_usec": 1411597,
+        "throttled_usec": 8609879,
+        "usage_usec": 24433640,
+        "user_usec": 23022043
+      },
+      "epochMs": 1795936490307
+    },
+    {
+      "memoryBytes": 325251072,
+      "phase": "transactions",
+      "heapUsedBytes": 27184680,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 286,
+        "nr_throttled": 217,
+        "system_usec": 1412458,
+        "throttled_usec": 8670219,
+        "usage_usec": 24480910,
+        "user_usec": 23068451
+      },
+      "epochMs": 1795936490508
+    },
+    {
+      "memoryBytes": 325386240,
+      "phase": "transactions",
+      "heapUsedBytes": 29978448,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 288,
+        "nr_throttled": 218,
+        "system_usec": 1419355,
+        "throttled_usec": 8780104,
+        "usage_usec": 24644601,
+        "user_usec": 23225245
+      },
+      "epochMs": 1795936490710
+    },
+    {
+      "memoryBytes": 326008832,
+      "phase": "transactions",
+      "heapUsedBytes": 32704568,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 290,
+        "nr_throttled": 218,
+        "system_usec": 1429266,
+        "throttled_usec": 8780104,
+        "usage_usec": 24731925,
+        "user_usec": 23302658
+      },
+      "epochMs": 1795936490911
+    },
+    {
+      "memoryBytes": 326238208,
+      "phase": "transactions",
+      "heapUsedBytes": 34830088,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 292,
+        "nr_throttled": 218,
+        "system_usec": 1436248,
+        "throttled_usec": 8780104,
+        "usage_usec": 24839715,
+        "user_usec": 23403467
+      },
+      "epochMs": 1795936491112
+    },
+    {
+      "memoryBytes": 325787648,
+      "phase": "transactions",
+      "heapUsedBytes": 35646520,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 294,
+        "nr_throttled": 219,
+        "system_usec": 1439202,
+        "throttled_usec": 8792373,
+        "usage_usec": 24912691,
+        "user_usec": 23473489
+      },
+      "epochMs": 1795936491345
+    },
+    {
+      "memoryBytes": 326045696,
+      "phase": "transactions",
+      "heapUsedBytes": 38489464,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 296,
+        "nr_throttled": 219,
+        "system_usec": 1442413,
+        "throttled_usec": 8792373,
+        "usage_usec": 25023799,
+        "user_usec": 23581385
+      },
+      "epochMs": 1795936491546
+    },
+    {
+      "memoryBytes": 326307840,
+      "phase": "transactions",
+      "heapUsedBytes": 26642040,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 298,
+        "nr_throttled": 220,
+        "system_usec": 1450920,
+        "throttled_usec": 8839416,
+        "usage_usec": 25158695,
+        "user_usec": 23707774
+      },
+      "epochMs": 1795936491748
+    },
+    {
+      "memoryBytes": 326676480,
+      "phase": "transactions",
+      "heapUsedBytes": 28742320,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 301,
+        "nr_throttled": 221,
+        "system_usec": 1459755,
+        "throttled_usec": 9101882,
+        "usage_usec": 25269237,
+        "user_usec": 23809482
+      },
+      "epochMs": 1795936491949
+    },
+    {
+      "memoryBytes": 326414336,
+      "phase": "transactions",
+      "heapUsedBytes": 29501848,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 303,
+        "nr_throttled": 221,
+        "system_usec": 1461942,
+        "throttled_usec": 9101882,
+        "usage_usec": 25321344,
+        "user_usec": 23859401
+      },
+      "epochMs": 1795936492176
+    },
+    {
+      "memoryBytes": 326541312,
+      "phase": "transactions",
+      "heapUsedBytes": 32313456,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 305,
+        "nr_throttled": 222,
+        "system_usec": 1469891,
+        "throttled_usec": 9137198,
+        "usage_usec": 25431721,
+        "user_usec": 23961829
+      },
+      "epochMs": 1795936492377
+    },
+    {
+      "memoryBytes": 326885376,
+      "phase": "transactions",
+      "heapUsedBytes": 35155784,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 307,
+        "nr_throttled": 222,
+        "system_usec": 1480907,
+        "throttled_usec": 9137198,
+        "usage_usec": 25572020,
+        "user_usec": 24091112
+      },
+      "epochMs": 1795936492579
+    },
+    {
+      "memoryBytes": 329515008,
+      "phase": "transactions",
+      "heapUsedBytes": 37225200,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 309,
+        "nr_throttled": 223,
+        "system_usec": 1486908,
+        "throttled_usec": 9208809,
+        "usage_usec": 25795750,
+        "user_usec": 24308842
+      },
+      "epochMs": 1795936492780
+    },
+    {
+      "memoryBytes": 329588736,
+      "phase": "transactions",
+      "heapUsedBytes": 38145400,
+      "cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 311,
+        "nr_throttled": 224,
+        "system_usec": 1491204,
+        "throttled_usec": 9214048,
+        "usage_usec": 25909524,
+        "user_usec": 24418319
+      },
+      "epochMs": 1795936492982
+    }
+  ],
+  "pod": {
+    "request": {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "se-b0-c2r3",
+        "namespace": "channelguard-manual",
+        "labels": {
+          "app": "se-b0-c2r3",
+          "channelguard/evaluation-run": "20261129T054652Z",
+          "channelguard/evaluation-configuration": "B0"
+        }
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 1000,
+          "runAsGroup": 1000,
+          "runAsNonRoot": true,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "containers": [
+          {
+            "name": "client",
+            "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+            "command": [
+              "java",
+              "-Xms64m",
+              "-Xmx384m",
+              "-cp",
+              "/runtime/classes:/runtime/lib/*",
+              "lab.channelguard.Main",
+              "serve-mode",
+              "B0"
+            ],
+            "env": [
+              {
+                "name": "CG_DATA",
+                "value": "/tmp"
+              },
+              {
+                "name": "CG_ARTIFACT_DIR",
+                "value": "/artifacts"
+              },
+              {
+                "name": "CG_POLICY_DIR",
+                "value": "/policy"
+              },
+              {
+                "name": "CG_D1",
+                "value": "true"
+              },
+              {
+                "name": "CG_D2",
+                "value": "true"
+              },
+              {
+                "name": "OTEL_SDK_DISABLED",
+                "value": "true"
+              },
+              {
+                "name": "OTEL_TRACES_EXPORTER",
+                "value": "none"
+              },
+              {
+                "name": "OTEL_METRICS_EXPORTER",
+                "value": "none"
+              },
+              {
+                "name": "OTEL_LOGS_EXPORTER",
+                "value": "none"
+              },
+              {
+                "name": "POD_NAMESPACE",
+                "valueFrom": {
+                  "fieldRef": {
+                    "fieldPath": "metadata.namespace"
+                  }
+                }
+              }
+            ],
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "volumeMounts": [
+              {
+                "name": "runtime",
+                "mountPath": "/runtime",
+                "readOnly": true
+              },
+              {
+                "name": "artifacts",
+                "mountPath": "/artifacts",
+                "readOnly": true
+              },
+              {
+                "name": "policy",
+                "mountPath": "/policy",
+                "readOnly": true
+              },
+              {
+                "name": "identity",
+                "mountPath": "/identity",
+                "readOnly": true
+              },
+              {
+                "name": "tmp",
+                "mountPath": "/tmp"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "128Mi"
+              },
+              "limits": {
+                "cpu": "1",
+                "memory": "512Mi"
+              }
+            },
+            "readinessProbe": {
+              "httpGet": {
+                "path": "/ready",
+                "port": 8080
+              },
+              "periodSeconds": 2,
+              "failureThreshold": 30
+            }
+          }
+        ],
+        "initContainers": [
+          {
+            "name": "verified-bundle",
+            "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+            "command": [
+              "/bin/sh",
+              "-ec"
+            ],
+            "args": [
+              "cd /bundle && sha256sum -c /policy/bundle.sha256 && tar xzf client.tgz -C /runtime"
+            ],
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "volumeMounts": [
+              {
+                "name": "bundle",
+                "mountPath": "/bundle",
+                "readOnly": true
+              },
+              {
+                "name": "policy",
+                "mountPath": "/policy",
+                "readOnly": true
+              },
+              {
+                "name": "runtime",
+                "mountPath": "/runtime"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "50m",
+                "memory": "32Mi"
+              },
+              "limits": {
+                "cpu": "1",
+                "memory": "128Mi"
+              }
+            }
+          }
+        ],
+        "volumes": [
+          {
+            "name": "bundle",
+            "persistentVolumeClaim": {
+              "claimName": "bundle",
+              "readOnly": true
+            }
+          },
+          {
+            "name": "artifacts",
+            "persistentVolumeClaim": {
+              "claimName": "strength-artifacts-20261129t054652z",
+              "readOnly": true
+            }
+          },
+          {
+            "name": "runtime",
+            "emptyDir": {}
+          },
+          {
+            "name": "tmp",
+            "emptyDir": {}
+          },
+          {
+            "name": "policy",
+            "secret": {
+              "secretName": "runtime-policy"
+            }
+          },
+          {
+            "name": "identity",
+            "secret": {
+              "secretName": "client-identity"
+            }
+          }
+        ],
+        "nodeSelector": {
+          "kubernetes.io/hostname": "master"
+        },
+        "tolerations": [
+          {
+            "key": "node-role.kubernetes.io/control-plane",
+            "operator": "Exists",
+            "effect": "NoSchedule"
+          }
+        ],
+        "terminationGracePeriodSeconds": 3
+      }
+    },
+    "admittedPod": {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "creationTimestamp": "2026-11-29T07:14:18Z",
+        "labels": {
+          "app": "se-b0-c2r3",
+          "channelguard/evaluation-configuration": "B0",
+          "channelguard/evaluation-run": "20261129T054652Z"
+        },
+        "name": "se-b0-c2r3",
+        "namespace": "channelguard-manual",
+        "resourceVersion": "154987598",
+        "uid": "6947b717-99d7-4d37-94ea-d34b9be1efe0"
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "command": [
+              "java",
+              "-Xms64m",
+              "-Xmx384m",
+              "-cp",
+              "/runtime/classes:/runtime/lib/*",
+              "lab.channelguard.Main",
+              "serve-mode",
+              "B0"
+            ],
+            "env": [
+              {
+                "name": "CG_DATA",
+                "value": "/tmp"
+              },
+              {
+                "name": "CG_ARTIFACT_DIR",
+                "value": "/artifacts"
+              },
+              {
+                "name": "CG_POLICY_DIR",
+                "value": "/policy"
+              },
+              {
+                "name": "CG_D1",
+                "value": "true"
+              },
+              {
+                "name": "CG_D2",
+                "value": "true"
+              },
+              {
+                "name": "OTEL_SDK_DISABLED",
+                "value": "true"
+              },
+              {
+                "name": "OTEL_TRACES_EXPORTER",
+                "value": "none"
+              },
+              {
+                "name": "OTEL_METRICS_EXPORTER",
+                "value": "none"
+              },
+              {
+                "name": "OTEL_LOGS_EXPORTER",
+                "value": "none"
+              },
+              {
+                "name": "POD_NAMESPACE",
+                "valueFrom": {
+                  "fieldRef": {
+                    "apiVersion": "v1",
+                    "fieldPath": "metadata.namespace"
+                  }
+                }
+              }
+            ],
+            "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+            "imagePullPolicy": "IfNotPresent",
+            "name": "client",
+            "readinessProbe": {
+              "failureThreshold": 30,
+              "httpGet": {
+                "path": "/ready",
+                "port": 8080,
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 2,
+              "successThreshold": 1,
+              "timeoutSeconds": 1
+            },
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "128Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/runtime",
+                "name": "runtime",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/artifacts",
+                "name": "artifacts",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/policy",
+                "name": "policy",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/identity",
+                "name": "identity",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/tmp",
+                "name": "tmp"
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "initContainers": [
+          {
+            "args": [
+              "cd /bundle && sha256sum -c /policy/bundle.sha256 && tar xzf client.tgz -C /runtime"
+            ],
+            "command": [
+              "/bin/sh",
+              "-ec"
+            ],
+            "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+            "imagePullPolicy": "IfNotPresent",
+            "name": "verified-bundle",
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "128Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "32Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/bundle",
+                "name": "bundle",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/policy",
+                "name": "policy",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/runtime",
+                "name": "runtime"
+              }
+            ]
+          }
+        ],
+        "nodeSelector": {
+          "kubernetes.io/hostname": "master"
+        },
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Always",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+          "runAsGroup": 1000,
+          "runAsNonRoot": true,
+          "runAsUser": 1000,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "serviceAccount": "default",
+        "serviceAccountName": "default",
+        "terminationGracePeriodSeconds": 3,
+        "tolerations": [
+          {
+            "effect": "NoSchedule",
+            "key": "node-role.kubernetes.io/control-plane",
+            "operator": "Exists"
+          },
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/not-ready",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          },
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/unreachable",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          }
+        ],
+        "volumes": [
+          {
+            "name": "bundle",
+            "persistentVolumeClaim": {
+              "claimName": "bundle",
+              "readOnly": true
+            }
+          },
+          {
+            "name": "artifacts",
+            "persistentVolumeClaim": {
+              "claimName": "strength-artifacts-20261129t054652z",
+              "readOnly": true
+            }
+          },
+          {
+            "emptyDir": {},
+            "name": "runtime"
+          },
+          {
+            "emptyDir": {},
+            "name": "tmp"
+          },
+          {
+            "name": "policy",
+            "secret": {
+              "defaultMode": 420,
+              "secretName": "runtime-policy"
+            }
+          },
+          {
+            "name": "identity",
+            "secret": {
+              "defaultMode": 420,
+              "secretName": "client-identity"
+            }
+          }
+        ]
+      },
+      "status": {
+        "phase": "Pending",
+        "qosClass": "Burstable"
+      }
+    },
+    "readyPod": {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "annotations": {
+          "container.apparmor.security.beta.kubernetes.io/client": "localhost/kubearmor-channelguard-manual-se-b0-c2r3-client",
+          "kubearmor-policy": "enabled",
+          "kubearmor-visibility": "process,file,network,capabilities"
+        },
+        "creationTimestamp": "2026-11-29T07:14:18Z",
+        "labels": {
+          "app": "se-b0-c2r3",
+          "channelguard/evaluation-configuration": "B0",
+          "channelguard/evaluation-run": "20261129T054652Z"
+        },
+        "name": "se-b0-c2r3",
+        "namespace": "channelguard-manual",
+        "resourceVersion": "154987708",
+        "uid": "6947b717-99d7-4d37-94ea-d34b9be1efe0"
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "command": [
+              "java",
+              "-Xms64m",
+              "-Xmx384m",
+              "-cp",
+              "/runtime/classes:/runtime/lib/*",
+              "lab.channelguard.Main",
+              "serve-mode",
+              "B0"
+            ],
+            "env": [
+              {
+                "name": "CG_DATA",
+                "value": "/tmp"
+              },
+              {
+                "name": "CG_ARTIFACT_DIR",
+                "value": "/artifacts"
+              },
+              {
+                "name": "CG_POLICY_DIR",
+                "value": "/policy"
+              },
+              {
+                "name": "CG_D1",
+                "value": "true"
+              },
+              {
+                "name": "CG_D2",
+                "value": "true"
+              },
+              {
+                "name": "OTEL_SDK_DISABLED",
+                "value": "true"
+              },
+              {
+                "name": "OTEL_TRACES_EXPORTER",
+                "value": "none"
+              },
+              {
+                "name": "OTEL_METRICS_EXPORTER",
+                "value": "none"
+              },
+              {
+                "name": "OTEL_LOGS_EXPORTER",
+                "value": "none"
+              },
+              {
+                "name": "POD_NAMESPACE",
+                "valueFrom": {
+                  "fieldRef": {
+                    "apiVersion": "v1",
+                    "fieldPath": "metadata.namespace"
+                  }
+                }
+              }
+            ],
+            "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+            "imagePullPolicy": "IfNotPresent",
+            "name": "client",
+            "readinessProbe": {
+              "failureThreshold": 30,
+              "httpGet": {
+                "path": "/ready",
+                "port": 8080,
+                "scheme": "HTTP"
+              },
+              "periodSeconds": 2,
+              "successThreshold": 1,
+              "timeoutSeconds": 1
+            },
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "100m",
+                "memory": "128Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/runtime",
+                "name": "runtime",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/artifacts",
+                "name": "artifacts",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/policy",
+                "name": "policy",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/identity",
+                "name": "identity",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/tmp",
+                "name": "tmp"
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "initContainers": [
+          {
+            "args": [
+              "cd /bundle && sha256sum -c /policy/bundle.sha256 && tar xzf client.tgz -C /runtime"
+            ],
+            "command": [
+              "/bin/sh",
+              "-ec"
+            ],
+            "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+            "imagePullPolicy": "IfNotPresent",
+            "name": "verified-bundle",
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "128Mi"
+              },
+              "requests": {
+                "cpu": "50m",
+                "memory": "32Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "readOnlyRootFilesystem": true
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/bundle",
+                "name": "bundle",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/policy",
+                "name": "policy",
+                "readOnly": true
+              },
+              {
+                "mountPath": "/runtime",
+                "name": "runtime"
+              }
+            ]
+          }
+        ],
+        "nodeName": "master",
+        "nodeSelector": {
+          "kubernetes.io/hostname": "master"
+        },
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Always",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+          "runAsGroup": 1000,
+          "runAsNonRoot": true,
+          "runAsUser": 1000,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "serviceAccount": "default",
+        "serviceAccountName": "default",
+        "terminationGracePeriodSeconds": 3,
+        "tolerations": [
+          {
+            "effect": "NoSchedule",
+            "key": "node-role.kubernetes.io/control-plane",
+            "operator": "Exists"
+          },
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/not-ready",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          },
+          {
+            "effect": "NoExecute",
+            "key": "node.kubernetes.io/unreachable",
+            "operator": "Exists",
+            "tolerationSeconds": 300
+          }
+        ],
+        "volumes": [
+          {
+            "name": "bundle",
+            "persistentVolumeClaim": {
+              "claimName": "bundle",
+              "readOnly": true
+            }
+          },
+          {
+            "name": "artifacts",
+            "persistentVolumeClaim": {
+              "claimName": "strength-artifacts-20261129t054652z",
+              "readOnly": true
+            }
+          },
+          {
+            "emptyDir": {},
+            "name": "runtime"
+          },
+          {
+            "emptyDir": {},
+            "name": "tmp"
+          },
+          {
+            "name": "policy",
+            "secret": {
+              "defaultMode": 420,
+              "secretName": "runtime-policy"
+            }
+          },
+          {
+            "name": "identity",
+            "secret": {
+              "defaultMode": 420,
+              "secretName": "client-identity"
+            }
+          }
+        ]
+      },
+      "status": {
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-29T07:14:20Z",
+            "status": "True",
+            "type": "PodReadyToStartContainers"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-29T07:14:21Z",
+            "status": "True",
+            "type": "Initialized"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-29T07:14:31Z",
+            "status": "True",
+            "type": "Ready"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-29T07:14:31Z",
+            "status": "True",
+            "type": "ContainersReady"
+          },
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-11-29T07:14:18Z",
+            "status": "True",
+            "type": "PodScheduled"
+          }
+        ],
+        "containerStatuses": [
+          {
+            "containerID": "containerd://8f73c5bc13ea6ddacd12ab75a0bddbc3855d34401f70a072693f1d50dea50bb5",
+            "image": "sha256:6e3184280c2ed001f9bc8c38008bd96904c23f1c065fad808becc5ce92c0b34f",
+            "imageID": "docker.io/library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+            "lastState": {},
+            "name": "client",
+            "ready": true,
+            "restartCount": 0,
+            "started": true,
+            "state": {
+              "running": {
+                "startedAt": "2026-11-29T07:14:21Z"
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/runtime",
+                "name": "runtime",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "mountPath": "/artifacts",
+                "name": "artifacts",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "mountPath": "/policy",
+                "name": "policy",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "mountPath": "/identity",
+                "name": "identity",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "mountPath": "/tmp",
+                "name": "tmp"
+              }
+            ]
+          }
+        ],
+        "hostIP": "172.16.0.104",
+        "hostIPs": [
+          {
+            "ip": "172.16.0.104"
+          }
+        ],
+        "initContainerStatuses": [
+          {
+            "containerID": "containerd://7c656205eb032c7177dc96199caa1208bc1f772235c023726538bd73177154e3",
+            "image": "sha256:6e3184280c2ed001f9bc8c38008bd96904c23f1c065fad808becc5ce92c0b34f",
+            "imageID": "docker.io/library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+            "lastState": {},
+            "name": "verified-bundle",
+            "ready": true,
+            "restartCount": 0,
+            "started": false,
+            "state": {
+              "terminated": {
+                "containerID": "containerd://7c656205eb032c7177dc96199caa1208bc1f772235c023726538bd73177154e3",
+                "exitCode": 0,
+                "finishedAt": "2026-11-29T07:14:20Z",
+                "reason": "Completed",
+                "startedAt": "2026-11-29T07:14:19Z"
+              }
+            },
+            "volumeMounts": [
+              {
+                "mountPath": "/bundle",
+                "name": "bundle",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "mountPath": "/policy",
+                "name": "policy",
+                "readOnly": true,
+                "recursiveReadOnly": "Disabled"
+              },
+              {
+                "mountPath": "/runtime",
+                "name": "runtime"
+              }
+            ]
+          }
+        ],
+        "phase": "Running",
+        "podIP": "10.0.1.199",
+        "podIPs": [
+          {
+            "ip": "10.0.1.199"
+          }
+        ],
+        "qosClass": "Burstable",
+        "startTime": "2026-11-29T07:14:18Z"
+      }
+    },
+    "runtime": {
+      "event": "BASELINE_READY",
+      "d1": false,
+      "d2": false,
+      "filterCalls": 0,
+      "policy": "none",
+      "channel": "channel-a",
+      "startupMs": 7795.279134,
+      "ledger": {
+        "AppraisedValue": 100,
+        "Color": "channel-a",
+        "ID": "seed-channel-a",
+        "Owner": "owner-channel-a",
+        "Size": 5
+      }
+    },
+    "applicationStartupLog": "CG_RESULT {\"event\":\"BASELINE_READY\",\"d1\":false,\"d2\":false,\"filterCalls\":0,\"policy\":\"none\",\"channel\":\"channel-a\",\"startupMs\":7795.279134,\"ledger\":{\"AppraisedValue\":100,\"Color\":\"channel-a\",\"ID\":\"seed-channel-a\",\"Owner\":\"owner-channel-a\",\"Size\":5}}\n",
+    "bundleVerificationLog": "client.tgz: OK\n",
+    "apiCreateSeconds": 0.23794197099960002,
+    "requestToReadySeconds": 13.72153757399974,
+    "podReadyMs": 13000.0,
+    "hostBefore": {
+      "at": "2026-11-29T07:14:18.098660+00:00",
+      "loadAverage": [
+        2.0078125,
+        2.09814453125,
+        2.04248046875
+      ],
+      "memAvailableKiB": 7852092,
+      "diskAvailableBytes": 13770158080
+    },
+    "namespace": "channelguard-manual",
+    "podUID": "6947b717-99d7-4d37-94ea-d34b9be1efe0",
+    "node": "master",
+    "measurementProcedure": "fresh Pod and separate fresh measurement JVM; same idle service JVM in each configuration",
+    "datasetNamespaceDifference": "manual versus protected namespace requires equivalent signed namespace contexts; artifact bytes and key are identical"
+  },
+  "hostAfter": {
+    "at": "2026-11-29T07:14:53.871371+00:00",
+    "loadAverage": [
+      2.47607421875,
+      2.185546875,
+      2.072265625
+    ],
+    "memAvailableKiB": 7734876,
+    "diskAvailableBytes": 13717782528
+  },
+  "startedAt": "2026-11-29T07:14:18.096514+00:00",
+  "finishedAt": "2026-11-29T07:14:53.871434+00:00"
+}

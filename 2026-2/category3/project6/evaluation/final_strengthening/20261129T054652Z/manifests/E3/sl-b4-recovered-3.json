@@ -1,0 +1,234 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "metadata": {
+    "name": "sl-b4-recovered-3",
+    "namespace": "channelguard-manual",
+    "labels": {
+      "app": "sl-b4-recovered-3",
+      "channelguard/evaluation-run": "20261129T054652Z",
+      "channelguard/evaluation-configuration": "B4"
+    }
+  },
+  "spec": {
+    "automountServiceAccountToken": false,
+    "securityContext": {
+      "runAsUser": 1000,
+      "runAsGroup": 1000,
+      "runAsNonRoot": true,
+      "seccompProfile": {
+        "type": "RuntimeDefault"
+      }
+    },
+    "containers": [
+      {
+        "name": "client",
+        "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+        "command": [
+          "java",
+          "-Xms64m",
+          "-Xmx384m",
+          "-cp",
+          "/runtime/classes:/runtime/lib/*",
+          "lab.channelguard.Main",
+          "serve-mode",
+          "B4"
+        ],
+        "env": [
+          {
+            "name": "CG_DATA",
+            "value": "/tmp"
+          },
+          {
+            "name": "CG_ARTIFACT_DIR",
+            "value": "/artifacts"
+          },
+          {
+            "name": "CG_POLICY_DIR",
+            "value": "/policy"
+          },
+          {
+            "name": "CG_D1",
+            "value": "true"
+          },
+          {
+            "name": "CG_D2",
+            "value": "true"
+          },
+          {
+            "name": "OTEL_SDK_DISABLED",
+            "value": "true"
+          },
+          {
+            "name": "OTEL_TRACES_EXPORTER",
+            "value": "none"
+          },
+          {
+            "name": "OTEL_METRICS_EXPORTER",
+            "value": "none"
+          },
+          {
+            "name": "OTEL_LOGS_EXPORTER",
+            "value": "none"
+          },
+          {
+            "name": "POD_NAMESPACE",
+            "valueFrom": {
+              "fieldRef": {
+                "fieldPath": "metadata.namespace"
+              }
+            }
+          }
+        ],
+        "securityContext": {
+          "allowPrivilegeEscalation": false,
+          "capabilities": {
+            "drop": [
+              "ALL"
+            ]
+          },
+          "readOnlyRootFilesystem": true
+        },
+        "volumeMounts": [
+          {
+            "name": "runtime",
+            "mountPath": "/runtime",
+            "readOnly": true
+          },
+          {
+            "name": "artifacts",
+            "mountPath": "/artifacts",
+            "readOnly": true
+          },
+          {
+            "name": "policy",
+            "mountPath": "/policy",
+            "readOnly": true
+          },
+          {
+            "name": "identity",
+            "mountPath": "/identity",
+            "readOnly": true
+          },
+          {
+            "name": "tmp",
+            "mountPath": "/tmp"
+          }
+        ],
+        "resources": {
+          "requests": {
+            "cpu": "100m",
+            "memory": "128Mi"
+          },
+          "limits": {
+            "cpu": "1",
+            "memory": "512Mi"
+          }
+        },
+        "readinessProbe": {
+          "httpGet": {
+            "path": "/ready",
+            "port": 8080
+          },
+          "periodSeconds": 2,
+          "failureThreshold": 30
+        }
+      }
+    ],
+    "initContainers": [
+      {
+        "name": "verified-bundle",
+        "image": "library/eclipse-temurin@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f",
+        "command": [
+          "/bin/sh",
+          "-ec"
+        ],
+        "args": [
+          "cd /bundle && sha256sum -c /policy/bundle.sha256 && tar xzf client.tgz -C /runtime"
+        ],
+        "securityContext": {
+          "allowPrivilegeEscalation": false,
+          "capabilities": {
+            "drop": [
+              "ALL"
+            ]
+          },
+          "readOnlyRootFilesystem": true
+        },
+        "volumeMounts": [
+          {
+            "name": "bundle",
+            "mountPath": "/bundle",
+            "readOnly": true
+          },
+          {
+            "name": "policy",
+            "mountPath": "/policy",
+            "readOnly": true
+          },
+          {
+            "name": "runtime",
+            "mountPath": "/runtime"
+          }
+        ],
+        "resources": {
+          "requests": {
+            "cpu": "50m",
+            "memory": "32Mi"
+          },
+          "limits": {
+            "cpu": "1",
+            "memory": "128Mi"
+          }
+        }
+      }
+    ],
+    "volumes": [
+      {
+        "name": "bundle",
+        "persistentVolumeClaim": {
+          "claimName": "bundle",
+          "readOnly": true
+        }
+      },
+      {
+        "name": "artifacts",
+        "persistentVolumeClaim": {
+          "claimName": "artifacts",
+          "readOnly": true
+        }
+      },
+      {
+        "name": "runtime",
+        "emptyDir": {}
+      },
+      {
+        "name": "tmp",
+        "emptyDir": {}
+      },
+      {
+        "name": "policy",
+        "secret": {
+          "secretName": "runtime-policy"
+        }
+      },
+      {
+        "name": "identity",
+        "secret": {
+          "secretName": "client-identity"
+        }
+      }
+    ],
+    "nodeSelector": {
+      "kubernetes.io/hostname": "master"
+    },
+    "tolerations": [
+      {
+        "key": "node-role.kubernetes.io/control-plane",
+        "operator": "Exists",
+        "effect": "NoSchedule"
+      }
+    ],
+    "terminationGracePeriodSeconds": 3
+  }
+}

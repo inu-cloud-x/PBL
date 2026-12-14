@@ -1,0 +1,2 @@
+[OpenMetadata:abnormal_2] Reading the mounted ServiceAccount token.
+Falco: kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix --since=10m | grep PBL_EVENT

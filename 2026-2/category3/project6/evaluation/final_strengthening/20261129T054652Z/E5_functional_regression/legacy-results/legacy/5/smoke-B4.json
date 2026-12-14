@@ -1,0 +1,41 @@
+[ {
+  "valid" : true,
+  "txid" : "cc42da8a295a3555bd774fd1b55452ff4bc34ebe115c844f9819f81bf3e43aa4",
+  "function" : "CreateAsset",
+  "channel" : "channel-a",
+  "latencyMs" : 736.318071
+}, {
+  "valid" : true,
+  "txid" : "2d91ae780f252a38dd744667b20022cd571723d2eee792588b4716a6a8fc1e56",
+  "function" : "UpdateAsset",
+  "channel" : "channel-a",
+  "latencyMs" : 269.656838
+}, {
+  "valid" : true,
+  "txid" : "4054b1ba8ad299f4c7dda4f6b7937c015739c54129090c8ec5c07479c37fb670",
+  "function" : "TransferAsset",
+  "channel" : "channel-a",
+  "latencyMs" : 307.578947
+}, {
+  "configuration" : "B4",
+  "filter" : {
+    "maxReferences" : 186,
+    "maxDepth" : 8,
+    "rejects" : 0,
+    "calls" : 187,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "maxArray" : 875,
+    "maxStreamBytes" : 6269,
+    "filterCallbackMs" : 0.883055,
+    "decisions" : [ ]
+  },
+  "otherChannelSeedAbsent" : true,
+  "channel" : "channel-a",
+  "asset" : {
+    "AppraisedValue" : 20,
+    "Color" : "red",
+    "ID" : "smoke-a13495e0-2013-44db-bcd7-f3305d78612e",
+    "Owner" : "bob",
+    "Size" : 2
+  }
+} ]

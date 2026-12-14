@@ -1,0 +1,177 @@
+{
+ "train_labels": [
+  "normal2_train_01",
+  "normal2_train_02",
+  "normal_train_01",
+  "normal_train_02",
+  "normal_train_03",
+  "normal_train_04",
+  "normal_train_05"
+ ],
+ "params": {
+  "alpha": 0.01,
+  "beta": 0.99,
+  "theta0": 0.8,
+  "theta1": 0.2,
+  "max_n": 10,
+  "g_percentile": 99.0,
+  "g_default": 10.0,
+  "t": 3.0,
+  "k_max": 8,
+  "silhouette_min": 0.25,
+  "mad_floor": 0.1,
+  "feat_mad_floor": 0.25
+ },
+ "category_counts": {
+  "data": 4600
+ },
+ "gap_g": 10.002562046051025,
+ "n_gaps": 4586,
+ "feature_scaling": {
+  "log_uniq_dst": {
+   "med": 1.0986122886681096,
+   "mad": 0.25
+  },
+  "log_uniq_port": {
+   "med": 1.0986122886681096,
+   "mad": 0.25
+  }
+ },
+ "n_activities": 485,
+ "k": 4,
+ "silhouette": {
+  "2": 0.996,
+  "3": 0.9974,
+  "4": 1.0,
+  "5": 1.0,
+  "6": 1.0,
+  "7": 1.0,
+  "8": 1.0
+ },
+ "types": [
+  {
+   "type": 0,
+   "size": 471,
+   "medoid_vector": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "medoid_features": {
+    "log_uniq_dst": 1.0986122886681096,
+    "log_uniq_port": 1.0986122886681096,
+    "has_node": 0.0,
+    "has_apiserver": 0.0,
+    "has_other": 0.0,
+    "name_used_ratio": 1.0,
+    "n_conn": 10,
+    "uniq_pairs": 2,
+    "duration_s": 20.012
+   },
+   "medoid_ref": {
+    "label": "normal2_train_01",
+    "src": "backend",
+    "first": 1794832603.554028,
+    "n": 10
+   },
+   "dist_median": 0.0,
+   "dist_mad": 0.1
+  },
+  {
+   "type": 1,
+   "size": 4,
+   "medoid_vector": [
+    -1.621860432432657,
+    -1.621860432432657,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "medoid_features": {
+    "log_uniq_dst": 0.6931471805599453,
+    "log_uniq_port": 0.6931471805599453,
+    "has_node": 0.0,
+    "has_apiserver": 0.0,
+    "has_other": 0.0,
+    "name_used_ratio": 1.0,
+    "n_conn": 1,
+    "uniq_pairs": 1,
+    "duration_s": 0.0
+   },
+   "medoid_ref": {
+    "label": "normal2_train_01",
+    "src": "backend",
+    "first": 1794833473.119134,
+    "n": 1
+   },
+   "dist_median": 0.0,
+   "dist_mad": 0.1
+  },
+  {
+   "type": 2,
+   "size": 5,
+   "medoid_vector": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.75
+   ],
+   "medoid_features": {
+    "log_uniq_dst": 1.0986122886681096,
+    "log_uniq_port": 1.0986122886681096,
+    "has_node": 0.0,
+    "has_apiserver": 0.0,
+    "has_other": 0.0,
+    "name_used_ratio": 0.75,
+    "n_conn": 10,
+    "uniq_pairs": 2,
+    "duration_s": 9.012
+   },
+   "medoid_ref": {
+    "label": "normal2_train_01",
+    "src": "frontend",
+    "first": 1794833504.705935,
+    "n": 10
+   },
+   "dist_median": 0.0,
+   "dist_mad": 0.1
+  },
+  {
+   "type": 3,
+   "size": 5,
+   "medoid_vector": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.8
+   ],
+   "medoid_features": {
+    "log_uniq_dst": 1.0986122886681096,
+    "log_uniq_port": 1.0986122886681096,
+    "has_node": 0.0,
+    "has_apiserver": 0.0,
+    "has_other": 0.0,
+    "name_used_ratio": 0.8,
+    "n_conn": 10,
+    "uniq_pairs": 2,
+    "duration_s": 28.021
+   },
+   "medoid_ref": {
+    "label": "normal2_train_01",
+    "src": "backend",
+    "first": 1794833589.207432,
+    "n": 10
+   },
+   "dist_median": 0.0,
+   "dist_mad": 0.1
+  }
+ ]
+}

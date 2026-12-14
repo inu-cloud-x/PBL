@@ -1,0 +1,126 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "Deployment",
+  "metadata": {
+    "name": "channelguard-webhook",
+    "namespace": "channelguard-system",
+    "labels": {
+      "app.kubernetes.io/part-of": "channelguard-lab"
+    }
+  },
+  "spec": {
+    "replicas": 1,
+    "selector": {
+      "matchLabels": {
+        "app": "channelguard-webhook"
+      }
+    },
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "channelguard-webhook"
+        },
+        "annotations": {
+          "channelguard/policy-sha256": "78b76e3630d83a2fe409dcbfaa81cd912fcb10a3b17b57762928a748138cd1ae",
+          "channelguard/controller-sha256": "55519d647e621a668432aa8025c875643105e8c09ed222ffe98d44b1d4800377",
+          "channelguard/tls-sha256": "24362269cc4b69e577608400ea7e26165afbd351806188fae17c30eb21478aff"
+        }
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 1000,
+          "runAsGroup": 1000,
+          "runAsNonRoot": true,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "containers": [
+          {
+            "name": "webhook",
+            "image": "library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab",
+            "command": [
+              "/app/server"
+            ],
+            "securityContext": {
+              "readOnlyRootFilesystem": true,
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "app",
+                "mountPath": "/app",
+                "readOnly": true
+              },
+              {
+                "name": "tls",
+                "mountPath": "/tls",
+                "readOnly": true
+              },
+              {
+                "name": "policy",
+                "mountPath": "/policy",
+                "readOnly": true
+              }
+            ],
+            "readinessProbe": {
+              "httpGet": {
+                "path": "/health",
+                "port": 8443,
+                "scheme": "HTTPS"
+              },
+              "periodSeconds": 2
+            },
+            "resources": {
+              "requests": {
+                "cpu": "50m",
+                "memory": "32Mi"
+              },
+              "limits": {
+                "cpu": "1",
+                "memory": "96Mi"
+              }
+            }
+          }
+        ],
+        "volumes": [
+          {
+            "name": "app",
+            "persistentVolumeClaim": {
+              "claimName": "controller",
+              "readOnly": true
+            }
+          },
+          {
+            "name": "tls",
+            "secret": {
+              "secretName": "webhook-tls"
+            }
+          },
+          {
+            "name": "policy",
+            "configMap": {
+              "name": "webhook-policy"
+            }
+          }
+        ],
+        "nodeSelector": {
+          "kubernetes.io/hostname": "master"
+        },
+        "tolerations": [
+          {
+            "key": "node-role.kubernetes.io/control-plane",
+            "operator": "Exists",
+            "effect": "NoSchedule"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: anvil
+  namespace: chain
+  labels: {app.kubernetes.io/name: anvil, app.kubernetes.io/part-of: kubechainguard}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector: {matchLabels: {app: anvil}}
+  template:
+    metadata: {labels: {app: anvil}}
+    spec:
+      automountServiceAccountToken: false
+      containers:
+        - name: anvil
+          image: ghcr.io/foundry-rs/foundry@sha256:043752653d5be351c71709091b3db97c4421c907eb40ea294195e7f532aadf46
+          imagePullPolicy: IfNotPresent
+          command: [anvil]
+          args: ["--quiet", "--accounts", "0", "--host", "0.0.0.0", "--port", "8545", "--chain-id", "31337", "--disable-console-log"]
+          ports: [{name: rpc, containerPort: 8545}]
+          readinessProbe:
+            tcpSocket: {port: rpc}
+            periodSeconds: 2
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {memory: 1Gi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: anvil
+  namespace: chain
+  labels: {app.kubernetes.io/part-of: kubechainguard}
+spec:
+  type: ClusterIP
+  selector: {app: anvil}
+  ports: [{name: rpc, port: 8545, targetPort: rpc}]

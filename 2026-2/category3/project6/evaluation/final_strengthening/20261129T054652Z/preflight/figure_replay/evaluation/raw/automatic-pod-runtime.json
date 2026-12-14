@@ -1,0 +1,34 @@
+{
+  "ready": {
+    "ledger": {
+      "AppraisedValue": 100,
+      "Color": "channel-a",
+      "ID": "seed-channel-a",
+      "Owner": "owner-channel-a",
+      "Size": 5
+    },
+    "event": "PROTECTED_READY",
+    "d1": true,
+    "d2": true,
+    "filterCalls": 187,
+    "policy": "channelguard-fabric-2.2.26-v1",
+    "channel": "channel-a",
+    "startupMs": 7509.113193
+  },
+  "transaction": {
+    "create": {
+      "latencyMs": 596.948368,
+      "valid": true,
+      "txid": "577399e788457830ba872bd18614f9ff2f2083b147b8ddca79a6cd695742c045",
+      "function": "CreateAsset",
+      "channel": "channel-a"
+    },
+    "asset": {
+      "AppraisedValue": 20,
+      "Color": "red",
+      "ID": "lifecycle-36156738-abe9-4491-81c4-7fd468053160",
+      "Owner": "bob",
+      "Size": 2
+    }
+  }
+}

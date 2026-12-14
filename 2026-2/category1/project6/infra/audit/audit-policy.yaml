@@ -1,0 +1,15 @@
+apiVersion: audit.k8s.io/v1
+kind: Policy
+omitStages:
+  - RequestReceived
+rules:
+  - level: Metadata
+    verbs: [get, list, watch, create, update, patch, delete]
+    resources:
+      - group: ""
+        resources: [secrets, serviceaccounts, pods, pods/exec, configmaps]
+      - group: rbac.authorization.k8s.io
+        resources: [roles, rolebindings, clusterroles, clusterrolebindings]
+  - level: Metadata
+    omitStages:
+      - RequestReceived

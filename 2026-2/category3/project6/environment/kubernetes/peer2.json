@@ -1,0 +1,196 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "Deployment",
+  "metadata": {
+    "name": "peer2",
+    "namespace": "channelguard-fabric",
+    "labels": {
+      "app.kubernetes.io/part-of": "channelguard-lab"
+    }
+  },
+  "spec": {
+    "replicas": 1,
+    "selector": {
+      "matchLabels": {
+        "app": "peer2"
+      }
+    },
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "peer2"
+        }
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "containers": [
+          {
+            "name": "main",
+            "image": "hyperledger/fabric-peer@sha256:18f7503cfc82f062708f93199d372e3f63b6a1b8ce168f20f387d2ce87aaf2eb",
+            "command": [
+              "peer",
+              "node",
+              "start"
+            ],
+            "env": [
+              {
+                "name": "FABRIC_CFG_PATH",
+                "value": "/config"
+              },
+              {
+                "name": "FABRIC_LOGGING_SPEC",
+                "value": "WARN"
+              },
+              {
+                "name": "CORE_PEER_ID",
+                "value": "peer2"
+              },
+              {
+                "name": "CORE_PEER_ADDRESS",
+                "value": "peer2:7051"
+              },
+              {
+                "name": "CORE_PEER_LISTENADDRESS",
+                "value": "0.0.0.0:7051"
+              },
+              {
+                "name": "CORE_PEER_CHAINCODELISTENADDRESS",
+                "value": "0.0.0.0:7052"
+              },
+              {
+                "name": "CORE_PEER_CHAINCODEADDRESS",
+                "value": "peer2:7052"
+              },
+              {
+                "name": "CORE_PEER_GOSSIP_EXTERNALENDPOINT",
+                "value": "peer2:7051"
+              },
+              {
+                "name": "CORE_PEER_LOCALMSPID",
+                "value": "Org2MSP"
+              },
+              {
+                "name": "CORE_PEER_MSPCONFIGPATH",
+                "value": "/identity/msp"
+              },
+              {
+                "name": "CORE_PEER_TLS_ENABLED",
+                "value": "true"
+              },
+              {
+                "name": "CORE_PEER_TLS_CERT_FILE",
+                "value": "/identity/tls/server.crt"
+              },
+              {
+                "name": "CORE_PEER_TLS_KEY_FILE",
+                "value": "/identity/tls/server.key"
+              },
+              {
+                "name": "CORE_PEER_TLS_ROOTCERT_FILE",
+                "value": "/identity/tls/ca.crt"
+              },
+              {
+                "name": "CORE_PEER_FILESYSTEMPATH",
+                "value": "/data/production"
+              },
+              {
+                "name": "CORE_LEDGER_SNAPSHOTS_ROOTDIR",
+                "value": "/data/snapshots"
+              },
+              {
+                "name": "CORE_OPERATIONS_LISTENADDRESS",
+                "value": "0.0.0.0:9443"
+              }
+            ],
+            "volumeMounts": [
+              {
+                "name": "identity",
+                "mountPath": "/identity"
+              },
+              {
+                "name": "data",
+                "mountPath": "/data"
+              },
+              {
+                "name": "config",
+                "mountPath": "/config",
+                "readOnly": true
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "50m",
+                "memory": "96Mi"
+              },
+              "limits": {
+                "cpu": "2",
+                "memory": "768Mi"
+              }
+            },
+            "readinessProbe": {
+              "tcpSocket": {
+                "port": 7051
+              },
+              "periodSeconds": 2,
+              "failureThreshold": 60
+            }
+          }
+        ],
+        "volumes": [
+          {
+            "name": "identity-archive",
+            "secret": {
+              "secretName": "peer2-identity"
+            }
+          },
+          {
+            "name": "identity",
+            "emptyDir": {}
+          },
+          {
+            "name": "data",
+            "emptyDir": {}
+          },
+          {
+            "name": "config",
+            "configMap": {
+              "name": "core"
+            }
+          }
+        ],
+        "initContainers": [
+          {
+            "name": "identity",
+            "image": "library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab",
+            "command": [
+              "sh",
+              "-c",
+              "tar xzf /archive/tree.tgz -C /identity"
+            ],
+            "volumeMounts": [
+              {
+                "name": "identity-archive",
+                "mountPath": "/archive",
+                "readOnly": true
+              },
+              {
+                "name": "identity",
+                "mountPath": "/identity"
+              }
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "10m",
+                "memory": "16Mi"
+              },
+              "limits": {
+                "cpu": "100m",
+                "memory": "32Mi"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+role,type,description,runs,measure,ours,rules_or_5s,rules_or_10s,rules_or_30s
+normal,Base normal,category2/normal.sh,5,false_positive,0,0,0,0
+normal,Normal-1,"pod restart, then base normal",5,false_positive,0,0,0,0
+normal,Normal-2,base normal requests with random 1-10 s waits,12,false_positive,0,0,0,0
+normal,Normal-3,Normal-2 requests by 30 concurrent users,5,false_positive,5,5,5,5
+normal,Normal-4,backend restart during Normal-2 requests,5,false_positive,0,0,0,0
+attack,Path violation,category2/abnormal_1.sh,5,detected,5,5,5,5
+attack,Target sweep,category2/abnormal_2.sh,5,detected,5,5,5,5
+attack,Port scan,category2/abnormal_3.sh,5,detected,5,5,5,5
+attack,Attack-1,"port scan, 15 s between attempts",5,detected,5,5,5,5
+attack,Attack-2,connect-only probes of backend:80,5,detected,5,5,5,0
+attack,Attack-2b,"Attack-2, 15 s between attempts",5,detected,5,0,0,0
+attack,Attack-3,HTTP requests to backend:80,5,detected,0,5,4,0
+attack,Attack-4,HTTP requests to the backend Pod IP,5,detected,5,5,5,0
+attack,Attack-4b,"Attack-4, 15 s between attempts",5,detected,5,0,0,0

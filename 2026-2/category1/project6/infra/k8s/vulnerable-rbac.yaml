@@ -1,0 +1,17 @@
+# Intentional lab-only misconfiguration. Apply only to the dedicated kind cluster.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata: {name: web-secret-reader, namespace: wallet, labels: {app.kubernetes.io/part-of: kubechainguard}}
+rules:
+  - apiGroups: [""]
+    resources: [secrets]
+    resourceNames: [treasury-key]
+    verbs: [get]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata: {name: web-secret-reader, namespace: wallet, labels: {app.kubernetes.io/part-of: kubechainguard}}
+subjects:
+  - {kind: ServiceAccount, name: web-sa, namespace: web}
+roleRef:
+  {apiGroup: rbac.authorization.k8s.io, kind: Role, name: web-secret-reader}

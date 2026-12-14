@@ -1,0 +1,133 @@
+[
+  {
+    "claim": 1,
+    "statement": "ChannelGuard enforces context-specific deserialization policies in the original SDK.",
+    "verdict": "SUPPORTED",
+    "scope": "Native callback-eligible classes and graph/byte bounds in this synchronous SDK path. Concrete Strings do not trigger the native filter and are rejected by the SDK cast, not counted as native blocks.",
+    "code": [
+      "channelguard/deserialization-enforcer/src/lab/channelguard/Enforcer.java: install, scoped, restore"
+    ],
+    "tests": [
+      "model-Person",
+      "linked-list-with-person",
+      "concrete-string-special-case",
+      "depth/references/array/input limit offsets -1,0,+1"
+    ],
+    "raw": [
+      "raw/e1_enriched_cases.json",
+      "E1_deserialization/outputs/boundary-confirmation.json"
+    ],
+    "figures": [
+      "E1-1_object_enforcement",
+      "E1-3_boundaries"
+    ]
+  },
+  {
+    "claim": 2,
+    "statement": "Only artifacts satisfying integrity and approved application context complete guarded restoration.",
+    "verdict": "SUPPORTED",
+    "scope": "Dedicated trusted signer, trusted static context/key policy, exact approved revision. SDK deserialization can precede a final Channel identity rejection; no ledger access is attempted after that rejection. No distributed anti-rollback history is claimed.",
+    "code": [
+      "channelguard/integrity-verifier/src/lab/channelguard/Integrity.java: verify, restore"
+    ],
+    "tests": [
+      "wrong-channel-b",
+      "tampered",
+      "invalid-signature",
+      "previously-approved-revision-1",
+      "approved-revision-2",
+      "approved-channel-b",
+      "signed-name-mismatch"
+    ],
+    "raw": [
+      "raw/e2_cases.json"
+    ],
+    "figures": [
+      "E2-1_integrity",
+      "E2-2_ledger_access"
+    ]
+  },
+  {
+    "claim": 3,
+    "statement": "Required protection settings are automatically enforced across evaluated Kubernetes lifecycles.",
+    "verdict": "SUPPORTED",
+    "scope": "All accepted service-serving B5 test Pods are guarded in the selected namespace. Intentional initialization failures remain unprotected Running Pods but do not serve. Controller outage blocks new Pods and has availability cost. Observations are sampled, not continuous proof.",
+    "code": [
+      "channelguard/security-controller/main.go: mutate, validate",
+      "client/src/main/java/lab/channelguard/Main.java: serve"
+    ],
+    "tests": [
+      "L1_initial",
+      "L2_recreation",
+      "L3_scale_out",
+      "L4_scale_in",
+      "L5_rolling_update",
+      "L6_omitted_configuration",
+      "L7_d1_initialization_failure",
+      "L7_d2_initialization_failure",
+      "L8_controller_unavailable",
+      "L9_controller_recovery"
+    ],
+    "raw": [
+      "raw/lifecycle_cases.json",
+      "raw/lifecycle_timeline.json",
+      "E3_deployment/admission-*.json"
+    ],
+    "figures": [
+      "E3-1_lifecycle_coverage",
+      "E3-2_auto_and_serving",
+      "E3-3_recovery_and_success"
+    ]
+  },
+  {
+    "claim": 4,
+    "statement": "ChannelGuard preserves normal blockchain client functionality.",
+    "verdict": "PARTIALLY SUPPORTED",
+    "scope": "All original/final functional operations and six compatible configurations pass under frozen v1. One valid held-out Integer-valued gRPC property is rejected by v1; a manually reviewed evaluation-only v2 passes all seven configurations. This does not justify a universal compatibility claim.",
+    "code": [
+      "client/src/main/java/lab/channelguard/Main.java: channel, submit, query, serve",
+      "policies/deserialization/approved.json"
+    ],
+    "tests": [
+      "a-integer-option",
+      "a-multi",
+      "b-multi",
+      "functional-initial",
+      "functional-recreation",
+      "functional-rolling"
+    ],
+    "raw": [
+      "raw/e1_enriched_cases.json",
+      "functional_regression.json"
+    ],
+    "figures": [
+      "E1-2_normal_compatibility"
+    ]
+  },
+  {
+    "claim": 5,
+    "statement": "Steady-state transaction overhead is limited under the evaluated workloads, with measurable restoration/admission costs.",
+    "verdict": "SUPPORTED",
+    "scope": "Descriptive evidence only for finite closed-loop workloads, fixed resources and observed variability. A 5% point-estimate reporting rule is used to flag qualification, not as an equivalence test, user acceptance threshold or universal bound. Independent-run CIs and all concurrency-level effects remain visible. Restoration and admission costs are reported in absolute units and percentages.",
+    "code": [
+      "harness/src/lab/channelguard/Strengthening.java: timedRestore, performance"
+    ],
+    "tests": [
+      "B0/B2/B3/B4/B5 r1-r10",
+      "B0/B5 c1/c2/c4/c8 r1-r3"
+    ],
+    "raw": [
+      "performance_run_level.csv",
+      "E4_performance/sequential/",
+      "E4_performance/concurrent/"
+    ],
+    "figures": [
+      "E4-1_restoration",
+      "E4-3_transaction_distribution",
+      "E4-4_concurrent_throughput",
+      "E4-5_concurrent_latency",
+      "E4-6_admission_startup",
+      "E4-7_resources"
+    ]
+  }
+]

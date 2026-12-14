@@ -1,0 +1,185 @@
+[
+  {
+    "id": "deseriguard2024",
+    "title": "Automatic Policy Synthesis and Enforcement for Protecting Untrusted Deserialization",
+    "authors": [
+      "Quan Zhang",
+      "Yiwen Xu",
+      "Zijing Yin",
+      "Chijin Zhou",
+      "Yu Jiang"
+    ],
+    "venue": "NDSS",
+    "year": 2024,
+    "url": "https://www.ndss-symposium.org/ndss-paper/automatic-policy-synthesis-and-enforcement-for-protecting-untrusted-deserialization/",
+    "paper": "https://www.ndss-symposium.org/wp-content/uploads/2024-53-paper.pdf",
+    "doi": "10.14722/ndss.2024.24053",
+    "system": "DeseriGuard",
+    "core_mechanism": "Semantic property-tree analysis, allowlist synthesis, Java-agent enforcement",
+    "evaluation_scope": "12 vulnerabilities; 109 developer policies; application tests",
+    "relationship": "P1/A1 precedent; ChannelGuard uses manual review and native filtering",
+    "differences": "This prototype implements no semantic policy synthesis or Java agent. The reported paper overhead is not transferred to our workloads."
+  },
+  {
+    "id": "flash2025",
+    "title": "Precise and Effective Gadget Chain Mining through Deserialization Guided Call Graph Construction",
+    "authors": [
+      "Yiheng Zhang",
+      "Ming Wen",
+      "Shunjie Liu",
+      "Dongjie He",
+      "Hai Jin"
+    ],
+    "venue": "USENIX Security",
+    "year": 2025,
+    "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/zhang-yiheng",
+    "paper": "https://www.usenix.org/system/files/usenixsecurity25-zhang-yiheng.pdf",
+    "system": "FLASH",
+    "core_mechanism": "Deserialization controllability and hybrid-dispatch call graphs",
+    "evaluation_scope": "30 Java applications; gadget-chain discovery evaluation",
+    "relationship": "P1 analysis context; discovery rather than our runtime enforcement",
+    "differences": "ChannelGuard mines or executes no gadget chain. Our data-only fixture corpus does not reproduce FLASH evaluation."
+  },
+  {
+    "id": "intoto2019",
+    "title": "in-toto: Providing farm-to-table guarantees for bits and bytes",
+    "authors": [
+      "Santiago Torres-Arias",
+      "Hammad Afzali",
+      "Trishank Karthik Kuppusamy",
+      "Reza Curtmola",
+      "Justin Cappos"
+    ],
+    "venue": "USENIX Security",
+    "year": 2019,
+    "url": "https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias",
+    "paper": "https://www.usenix.org/system/files/sec19-torres-arias.pdf",
+    "system": "in-toto",
+    "core_mechanism": "Authenticated software-supply-chain steps and provenance verification",
+    "evaluation_scope": "30 supply-chain compromises; cloud/hybrid deployments",
+    "relationship": "P2/A2 provenance context; our D2 approves one static artifact",
+    "differences": "D2 is not an in-toto implementation and verifies no entire build pipeline or distributed signing workflow."
+  },
+  {
+    "id": "k8s2023",
+    "title": "Security Misconfigurations in Open Source Kubernetes Manifests: An Empirical Study",
+    "authors": [
+      "Akond Rahman",
+      "Shazibul Islam Shamim",
+      "Dibyendu Brinto Bose",
+      "Rahul Pandita"
+    ],
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2023,
+    "url": "https://doi.org/10.1145/3579639",
+    "doi": "10.1145/3579639",
+    "system": "K8s manifest study",
+    "core_mechanism": "Empirical taxonomy and static SLI-KUBE manifest analysis",
+    "evaluation_scope": "2,039 manifests; 92 repositories; 11 misconfiguration categories",
+    "relationship": "P3 motivation; manifest analysis versus live admission",
+    "differences": "The study does not establish that recreating a correctly templated Pod loses settings.",
+    "publisher_metadata_file": "related_work/sources/kubernetes-crossref.json"
+  },
+  {
+    "id": "fabric2018",
+    "title": "Hyperledger Fabric: A Distributed Operating System for Permissioned Blockchains",
+    "authors": [
+      "Elli Androulaki",
+      "Artem Barger",
+      "Vita Bortnikov",
+      "Christian Cachin",
+      "Konstantinos Christidis",
+      "Angelo De Caro",
+      "David Enyeart",
+      "Christopher Ferris",
+      "Gennady Laventman",
+      "Yacov Manevich",
+      "Srinivasan Muralidharan",
+      "Chet Murthy",
+      "Binh Nguyen",
+      "Manish Sethi",
+      "Gari Singh",
+      "Keith Smith",
+      "Alessandro Sorniotti",
+      "Chrysoula Stathakopoulou",
+      "Marko Vukoli\u0107",
+      "Sharon Weed Cocco",
+      "Jason Yellick"
+    ],
+    "venue": "Proceedings of the Thirteenth EuroSys Conference",
+    "year": 2018,
+    "url": "https://doi.org/10.1145/3190508.3190538",
+    "doi": "10.1145/3190508.3190538",
+    "system": "Hyperledger Fabric",
+    "core_mechanism": "Permissioned membership and execute/order/validate architecture",
+    "evaluation_scope": "Fabric architecture and blockchain scalability experiments",
+    "relationship": "Real substrate; our client security does not alter consensus",
+    "differences": "The paper benchmarks a different system/workload; its throughput is not comparable to our sequential transfer/query TPS.",
+    "publisher_metadata_file": "related_work/sources/fabric-crossref.json"
+  },
+  {
+    "id": "javastudy2023",
+    "title": "An In-depth Study of Java Deserialization Remote-Code Execution Exploits and Vulnerabilities",
+    "authors": [
+      "Imen Sayar",
+      "Alexandre Bartel",
+      "Eric Bodden",
+      "Yves Le Traon"
+    ],
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "year": 2023,
+    "url": "https://doi.org/10.1145/3554732",
+    "doi": "10.1145/3554732",
+    "system": "Java deserialization study",
+    "core_mechanism": "Empirical analysis of dependencies, gadgets and CVE patching",
+    "evaluation_scope": "19 exploits, 256,515 experiments and 104 CVEs",
+    "relationship": "P1 risk context; reinforces version-specific review",
+    "differences": "This is an empirical security study, not the runtime protection implemented here. No exploit corpus is executed in ChannelGuard.",
+    "publisher_metadata_file": "related_work/sources/java-study-crossref.json"
+  },
+  {
+    "id": "java17filters",
+    "title": "Java SE 17 ObjectInputFilter and ObjectInputStream documentation",
+    "authors": [
+      "Oracle"
+    ],
+    "venue": "Official Java API documentation",
+    "year": 2026,
+    "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/ObjectInputFilter.html",
+    "system": "Java native filters",
+    "core_mechanism": "Native class/graph limits and context-selected filter factories",
+    "evaluation_scope": "API specification; separately exercised in this prototype",
+    "relationship": "Underlying D1 mechanism; not a competing new primitive",
+    "differences": "No application policy synthesis or artifact approval is supplied automatically. Concrete String objects do not invoke the native filter; the SDK post-read cast rejects our String fixture."
+  },
+  {
+    "id": "k8sadmission132",
+    "title": "Dynamic Admission Control (Kubernetes v1.32 documentation)",
+    "authors": [
+      "Kubernetes Authors"
+    ],
+    "venue": "Official Kubernetes documentation",
+    "year": 2026,
+    "url": "https://v1-32.docs.kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers/",
+    "system": "Kubernetes admission",
+    "core_mechanism": "TLS mutation/validation callbacks and configurable failure policy",
+    "evaluation_scope": "Native control-plane API; real v1.32.2 tests here",
+    "relationship": "Underlying D3 extension point; our controller supplies rules",
+    "differences": "Generic admission does not infer the required Java/Fabric policy. Runtime protection is separately checked before service binding."
+  },
+  {
+    "id": "k8sthreatmodel",
+    "title": "Kubernetes Admission Control Threat Model",
+    "authors": [
+      "Kubernetes SIG Security"
+    ],
+    "venue": "Official SIG Security engineering document",
+    "year": 2026,
+    "url": "https://github.com/kubernetes/sig-security/blob/main/sig-security-docs/papers/admission-control/kubernetes-admission-control-threat-model.md",
+    "system": "Admission threat model",
+    "core_mechanism": "Threat analysis of admission infrastructure and policy rules",
+    "evaluation_scope": "Engineering threat model, not a controlled benchmark",
+    "relationship": "P3 trust and availability assumptions",
+    "differences": "Used as threat-model guidance, not cited as an empirical superiority baseline or a peer-reviewed paper."
+  }
+]

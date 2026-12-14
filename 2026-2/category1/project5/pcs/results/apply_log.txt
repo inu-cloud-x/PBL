@@ -1,0 +1,44 @@
+[build_values] wrote /home/dilab_user06/project/Practical-Cloud-Security-PBL/pcs/falco-values-pcs.yaml
+[apply] falco chart version 유지: 9.2.2
+Release "falco" has been upgraded. Happy Helming!
+NAME: falco
+LAST DEPLOYED: Sat Nov 14 15:06:28 2026
+NAMESPACE: falco
+STATUS: deployed
+REVISION: 4
+TEST SUITE: None
+NOTES:
+Falco agents are spinning up on each node in your cluster. After a few
+seconds, they are going to start monitoring your containers looking for
+security issues.
+
+TIP:
+You can easily forward Falco events to Slack, Kafka, AWS Lambda and more with falcosidekick.
+Full list of outputs: https://github.com/falcosecurity/charts/tree/master/charts/falcosidekick.
+You can enable its deployment with `--set falcosidekick.enabled=true` or in your values.yaml.
+See: https://github.com/falcosecurity/charts/blob/master/charts/falcosidekick/values.yaml for configuration values.
+daemonset.apps/falco restarted
+Waiting for daemon set "falco" rollout to finish: 0 out of 3 new pods have been updated...
+Waiting for daemon set "falco" rollout to finish: 1 out of 3 new pods have been updated...
+Waiting for daemon set "falco" rollout to finish: 1 out of 3 new pods have been updated...
+Waiting for daemon set "falco" rollout to finish: 2 out of 3 new pods have been updated...
+Waiting for daemon set "falco" rollout to finish: 2 out of 3 new pods have been updated...
+Waiting for daemon set "falco" rollout to finish: 2 of 3 updated pods are available...
+daemon set "falco" successfully rolled out
+[apply] 룰 로드 로그 확인
+[pod/falco-5cdb4/falco] Sat Nov 14 06:07:54 2026: Loading rules from:
+[pod/falco-5cdb4/falco] Sat Nov 14 06:07:54 2026:    /etc/falco/rules.d/pbl_rules.yaml | schema validation: failed for <root>[0][priority]: Failed to match against any enum values.
+[pod/falco-5cdb4/falco] Sat Nov 14 06:07:54 2026:    /etc/falco/rules.d/pcs_rules.yaml | schema validation: ok
+[pod/falco-5cdb4/falco] Sat Nov 14 06:07:54 2026: Loaded event sources: syscall
+[pod/falco-5cdb4/falco] Sat Nov 14 06:07:54 2026: Enabled event sources: syscall
+[pod/falco-6hlr8/falco] Sat Nov 14 06:08:23 2026: Loading rules from:
+[pod/falco-6hlr8/falco] Sat Nov 14 06:08:23 2026:    /etc/falco/rules.d/pbl_rules.yaml | schema validation: failed for <root>[0][priority]: Failed to match against any enum values.
+[pod/falco-6hlr8/falco] Sat Nov 14 06:08:23 2026:    /etc/falco/rules.d/pcs_rules.yaml | schema validation: ok
+[pod/falco-6hlr8/falco] Sat Nov 14 06:08:23 2026: Loaded event sources: syscall
+[pod/falco-6hlr8/falco] Sat Nov 14 06:08:23 2026: Enabled event sources: syscall
+[pod/falco-gxfsg/falco] Sat Nov 14 06:08:51 2026: Loading rules from:
+[pod/falco-gxfsg/falco] Sat Nov 14 06:08:51 2026:    /etc/falco/rules.d/pbl_rules.yaml | schema validation: failed for <root>[0][priority]: Failed to match against any enum values.
+[pod/falco-gxfsg/falco] Sat Nov 14 06:08:51 2026:    /etc/falco/rules.d/pcs_rules.yaml | schema validation: ok
+[pod/falco-gxfsg/falco] Sat Nov 14 06:08:51 2026: Loaded event sources: syscall
+[pod/falco-gxfsg/falco] Sat Nov 14 06:08:51 2026: Enabled event sources: syscall
+[apply] OK: PBL + PCS 룰 로드 완료

@@ -1,0 +1,2931 @@
+[ {
+  "testId" : "approved-a",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 220.661717,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 548.383004,
+      "valid" : true,
+      "txid" : "0bfa4f929485170c5fc3a306aa4e1e93d752a3024300b5a70e204576680cbb23"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 251.991732,
+      "valid" : true,
+      "txid" : "720c77d39e2f6d8f404f729a98be1ae04ea0ce97adab3b64c47e99c1809b78e0"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 308.457118,
+      "valid" : true,
+      "txid" : "88da6a0859071ba57b9719adc1e70fbc0cf2077cd41a7d69a8346e10e3689108"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-200c3393-9393-4281-a49b-a7241d5d1ff9",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 14.316906,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 84.215286,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 73.371158,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 119.546988,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 17.999724,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 17.245804,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 79.390696,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 36.464002,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 70.48481,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 16.458621,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 17.571531,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 101.012181,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 315.873583,
+      "valid" : true,
+      "txid" : "7920bee8d1be8ac6e28807f6b2ee19cc5fd1629ac9ad67ac59e4f4747f647969"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 241.548776,
+      "valid" : true,
+      "txid" : "30d0e97713635a495f1ef7bb5b77393e8132d744b5a022d05db58b130cde09cf"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 246.278899,
+      "valid" : true,
+      "txid" : "c7ea6bd74957e89db00c34ff9242d8cac206c2efd28d5a9d0706c7434da7c902"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-a2a84132-1031-4d69-9659-403532835c15",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 14.251962,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B0",
+  "repeat" : 1,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 19.617894,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 412.868744,
+      "valid" : true,
+      "txid" : "b7b8cf2b2e52759f29b064df29db959060d34cf199afca409a5e2bbe9c313811"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 245.519119,
+      "valid" : true,
+      "txid" : "1ce90b8071207a60a30d6187e25c38d7ccf72bd8e904a102dbacc727eec7dcad"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 257.986573,
+      "valid" : true,
+      "txid" : "2bbc003a04e63ec1e6576f4544b208e08b32aacdb543b3b40eaf3fa91f9aa4de"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-a98a157c-b402-4bf8-81ae-49bcc6b45f5e",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 14.870469,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 18.746275,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 379.058581,
+      "valid" : true,
+      "txid" : "b65e95d03665ba3f9b411507452409a2b721389c644a1a4772e2aac5d669fbe5"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 245.004968,
+      "valid" : true,
+      "txid" : "58a406b6946e697fb94e642b2a73e79c525f4b5c6d048b2541e47216b695fb23"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 245.907478,
+      "valid" : true,
+      "txid" : "92d15391674ea42c0421ae6609cccad6453add69fe5a36845ab8a0623e6a75fd"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-422feb70-5104-4643-aa76-cae66099fac3",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 16.006556,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 16.690509,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 10.706894,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 71.854659,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 40.816141,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 16.141616,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 40.803232,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 96.943286,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 99.759909,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 12.900536,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 77.747701,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 95.619888,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 323.198247,
+      "valid" : true,
+      "txid" : "f071b71a5a9c85f0efc617c40b5bc45ebac6637d95e4432604bbd885ebac0c68"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 243.521103,
+      "valid" : true,
+      "txid" : "93597090b6b0fa3b30950be2b72b20dbc3ce61fca2ecb6028f56e3f813e7076c"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 261.86922,
+      "valid" : true,
+      "txid" : "d907194ca2ea061eaa7bf9b949bed31334e3d9500d41f470b9e72a201380a20b"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-311b131d-63b1-479d-a1b2-2457686d63a6",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 13.575232,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B0",
+  "repeat" : 2,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 91.140489,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 293.616509,
+      "valid" : true,
+      "txid" : "ea86386670e598cdcbc6edf845cb08f0d598f5a5b7a92ce739cf28f5e2c0826e"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 240.322016,
+      "valid" : true,
+      "txid" : "7389c046074fcad56228071e262bd277566cf39cd9c8603d68def333373eeff6"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 239.367922,
+      "valid" : true,
+      "txid" : "062c048f993d581345c847668e4536adda91eb1e3aa7fae93537d967ce13bdd6"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-782772e7-7c2b-4eae-bc2f-9a17079e79a7",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 15.901837,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 14.098863,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 429.616455,
+      "valid" : true,
+      "txid" : "78651a8936f64baadcc89bcbe9f9c28424e6881f08699fb3c8bf9e2280edf6e9"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 277.706235,
+      "valid" : true,
+      "txid" : "1998ef76ab76c1956c751d3f76e751d78605b2d8fd7673d5bad06a6878275c4f"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 244.651466,
+      "valid" : true,
+      "txid" : "90e6e1f13ea1315c0be0c0b365cc66dc5e8859de69c4ea583dd3bcde929e8554"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-430c7e5f-53ec-4515-b170-74e00068ca27",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 12.103376,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 15.253562,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 10.856434,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 26.049417,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 58.810664,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 99.414689,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 92.321764,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 45.254941,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 86.789926,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 26.461041,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 12.842927,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 145.25116,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 286.963933,
+      "valid" : true,
+      "txid" : "ad78517b0907e67ba69e03318ea8cd2452b0955e56adf3c16f6eb1e114871622"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 234.347476,
+      "valid" : true,
+      "txid" : "01c0fa55cd15e9000b16777e63a3b50cc8ab1aac108bc0b6aff48839ab17c4a9"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 250.979112,
+      "valid" : true,
+      "txid" : "5aeeddeb04ed08759fa5e930d3b6ff6eace884039160f718244061b780b573fb"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-bd9bcc62-1dd0-4fce-85af-765d44a3e32e",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 12.424468,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B0",
+  "repeat" : 3,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 14.231684,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 349.863984,
+      "valid" : true,
+      "txid" : "345e0d2318d3680ea5c5e4987018aed407848aa9d8be3e179a4f4c27570af6b2"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 248.249275,
+      "valid" : true,
+      "txid" : "cc9a72bcf38b4ccca0d8771529ed85631385ffa70b41b50ee19173b53cdde46a"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 236.486615,
+      "valid" : true,
+      "txid" : "3eab8c5c6c761bc9d4e0da5567f4f535930ef592cc073a9e2a39d3a3ae778f7c"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-401ac0a7-4805-450a-b7a6-54a3438c3006",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 15.797781,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 15.937506,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 419.360841,
+      "valid" : true,
+      "txid" : "f23662b7a10b359fdc1919bf58bb9456eaf173a66740637243ccc093edc9e819"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 242.034768,
+      "valid" : true,
+      "txid" : "5fe17f4d0b54a792acd1b7a93c63494a103abd99648abe94cfc16e129fe7b08e"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 237.504089,
+      "valid" : true,
+      "txid" : "d68b11afb5f45a87a451a7b820b1424e1cb8ec55427d051a7b34600ae75d5f30"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-b8abbee5-a5d2-4979-9d8a-ea62b13bf8c3",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 15.818965,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 57.656949,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 9.116683,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 88.967027,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 12.789352,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 96.167418,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 58.836056,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 9.203448,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 77.332913,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 29.709398,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 62.073721,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 46.067035,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 314.243769,
+      "valid" : true,
+      "txid" : "888e60d914f838472f57749af6fdeafa76ff089a5b50bd89e94109111edcea73"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 234.573206,
+      "valid" : true,
+      "txid" : "055e9e8638837c182300dd680b9eb68da8a29e68768413e4f97fdf9d2e4ba410"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 229.561738,
+      "valid" : true,
+      "txid" : "3e748a552d11accb15473230d427781c283eb866edd1240165baf95dad62c51e"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-ffeb5af9-1adf-4a7d-9452-11eb8521483d",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 10.189415,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B0",
+  "repeat" : 4,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 22.592495,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 324.059401,
+      "valid" : true,
+      "txid" : "d6756f7e503604afb3a119019e387103678b67343bccd34e527a4836863dd895"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 230.278522,
+      "valid" : true,
+      "txid" : "218a974572fa2a9a2e48466d9171fd51f07f0502ff9ac8b85cb868998680ec0f"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 236.842068,
+      "valid" : true,
+      "txid" : "8b9d6d0087d7f948e98b1debdf80bdfbf99162d87761fe57c02f914fc05f533d"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-bc3f37b8-fa69-4f44-a53c-745991642b49",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 15.346829,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 70.132118,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 314.754966,
+      "valid" : true,
+      "txid" : "1eecbbf6f90230441773cd2d4cd3c9f5c9387f8cf0dede0a35b5b49a3a1f71ca"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 230.354772,
+      "valid" : true,
+      "txid" : "d65cf0f8e1f8ade7b56adbc7ab0a8a1d13a6a79581ec0daf437fd5fdb750c77a"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 229.476313,
+      "valid" : true,
+      "txid" : "a6eab0eb34016604d909a74f0e6b4d6a68375b373c8589fccbf1d14ed8dcc259"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-4f38fdd5-0b2a-4bd5-95bb-121fe0c0426b",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 10.723748,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 99.457648,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 33.39076,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 11.227801,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 57.927881,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 44.20509,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 93.051828,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : false,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 99.038171,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : false,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 90.655015,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 12.82092,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 8.179763,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 10.834595,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 426.554506,
+      "valid" : true,
+      "txid" : "2560904aa742658f30223e3930d4a51cfe05fdd83b610dcda5adaf4c1a3877fc"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 235.636332,
+      "valid" : true,
+      "txid" : "3fac2ea79d0d79e2f6014647c42de29cb30f4a5dc074e4572e5d08968c6eaadf"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 229.803618,
+      "valid" : true,
+      "txid" : "14f0aa215513a7c82fdfc1ce1f7d85aad77a7aa585f60179bbcf632d814bf015"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-d138cf66-0766-4577-bd8c-c631b757b573",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 15.290088,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B0",
+  "repeat" : 5,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 10.211373,
+    "attempted" : true,
+    "success" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 413.102731,
+      "valid" : true,
+      "txid" : "e5ae62dcac6c78a152ef0024454354a9f37a85e3b6b96c0c58a911547bc9c13d"
+    }, {
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 261.461188,
+      "valid" : true,
+      "txid" : "8a295bd833584fd6a8e9ca30f0a57059dc37291b5d26c849916524a8aacedb1c"
+    }, {
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 247.027677,
+      "valid" : true,
+      "txid" : "5aff4c6f6648a884f0cd2632368d27ce8e5f0708e8e09284818b97acaff5d360"
+    } ],
+    "query" : {
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-37284dc3-0693-48e2-b1c1-d720bfb1b1ce",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 15.726079,
+      "attempted" : true,
+      "success" : true
+    }
+  },
+  "filter" : {
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0,
+    "rejects" : 0
+  },
+  "preverificationPassed" : false
+} ]

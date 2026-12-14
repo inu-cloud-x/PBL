@@ -1,0 +1,303 @@
+# 자동 생성 파일: pcs/build_values.sh 로 rules/pcs-rules.yaml 에서 만든다. 직접 수정하지 말 것.
+customRules:
+  pcs_rules.yaml: |-
+    # =====================================================================
+    # PCS (Pod Compromise Signals) 룰셋 — Category 1, Falco 0.45.x 대상
+    #
+    # 설계 원칙
+    #  - 명령어 이름이 아니라 "무엇을 건드렸는가"(경로·syscall·실행 위치)로 탐지 (Layer 1)
+    #  - 같은 행위라도 프로세스 출처(lineage)로 정상/의심을 나눔 (Layer 2)
+    #  - 출력 접두사 PCS_EVENT, 태그 pcs_stage_* 로 상관분석기(Layer 3)가 단계 매핑
+    #  - stock falco_rules.yaml 매크로에 의존하지 않음 (로드 순서와 무관하게 동작)
+    #
+    # 필드/이벤트 검증 메모 (Falco 0.45.2 바이너리·기본 룰 기준)
+    #  - proc.pvpid, proc.vpid, proc.aname[n], proc.exepath, proc.cwd,
+    #    proc.is_exe_upper_layer : libsinsp 내장 필드
+    #  - container.name, k8s.pod.name, k8s.ns.name : container 플러그인 필드 (차트 기본 활성)
+    #  - newfstatat, lstat, stat, access, chmod, fchmod, fchmodat : 이벤트 테이블에 존재
+    #    (faccessat2, statx 는 0.45.2 이벤트 테이블에 없어 사용하지 않음)
+    # =====================================================================
+
+    # ---------------------------------------------------------------------
+    # 공통 list / macro
+    # ---------------------------------------------------------------------
+    - list: pcs_monitored_namespaces
+      items: [pbl-security]
+
+    # 컨테이너 시작 시 런타임 훅(runc 의 mount 헬퍼 등)이 컨테이너 PID 네임스페이스 안에서 잠깐 실행된다.
+    # 이 프로세스는 아직 rootfs 로 chroot 되기 전이라 cwd 가 호스트의 containerd task 디렉터리다. 워크로드가 아니므로 제외.
+    # (스모크 테스트에서 kind 의 mount-product-files 훅이 Recon/Exec 룰에 걸린 것을 확인하고 추가)
+    - macro: pcs_runtime_setup
+      condition: >
+        (proc.cwd startswith /run/containerd/io.containerd.runtime or
+         proc.cwd startswith /run/k3s/containerd/ or proc.cwd startswith /run/runc/)
+
+    - macro: pcs_scope
+      condition: >
+        (container.id != host and k8s.ns.name in (pcs_monitored_namespaces) and
+         not pcs_runtime_setup)
+
+    - macro: pcs_spawned_process
+      condition: (evt.type in (execve, execveat))
+
+    - macro: pcs_open_read
+      condition: >
+        (evt.type in (open, openat, openat2) and evt.is_open_read = true
+         and fd.typechar = 'f' and fd.num >= 0)
+
+    # 존재 확인(probe) 계열. stat 계열은 fd 를 만들지 않으므로 경로는 evt.arg 로 본다.
+    - macro: pcs_path_probe
+      condition: (evt.type in (newfstatat, stat, lstat, access))
+
+    # 실패한 open (ENOENT/EACCES) 도 "있는지 찔러보기"로 취급
+    - macro: pcs_failed_open
+      condition: (evt.type in (open, openat, openat2) and evt.rawres < 0)
+
+    # 컨테이너 런타임 측 부모 프로세스 이름 (kubectl exec 진입점의 부모로 관찰됨)
+    - list: pcs_runtime_procs
+      items: [runc, "runc:[0:PARENT]", "runc:[1:CHILD]", "runc:[2:INIT]", containerd-shim,
+              containerd-shim-runc-v2, conmon, crio, docker-runc, exe, systemd]
+
+    # ---------------------------------------------------------------------
+    # Layer 2: lineage
+    #  - 앱 계열: 컨테이너 PID 1(엔트리포인트) 자체 또는 PID 1 의 직계 자식
+    #  - exec 계열: 그 외 컨테이너 프로세스. kubectl exec 로 들어온 셸과 그 자손이 여기에 속한다.
+    #    exec 셸은 부모가 컨테이너 밖(runc/containerd-shim)에 있어 pvpid 가 1 이 아니다.
+    #  - kubectl exec 는 -it 없이 실행되므로 proc.tty = 0 이다. tty 로는 구분할 수 없다.
+    # ---------------------------------------------------------------------
+    - macro: pcs_app_lineage
+      condition: >
+        (proc.vpid = 1 or
+         (proc.pvpid = 1 and not proc.pname in (pcs_runtime_procs)))
+
+    - macro: pcs_exec_lineage
+      condition: (pcs_scope and not pcs_app_lineage)
+
+    # ---------------------------------------------------------------------
+    # 민감 경로 정의
+    # ---------------------------------------------------------------------
+    - macro: pcs_sa_token_path
+      condition: >
+        ((fd.name startswith /var/run/secrets/kubernetes.io/serviceaccount/ or
+          fd.name startswith /run/secrets/kubernetes.io/serviceaccount/) and
+         fd.name endswith /token)
+
+    - macro: pcs_secret_file_path
+      condition: >
+        (fd.name in (/etc/shadow, /etc/gshadow, /etc/shadow-, /etc/sudoers) or
+         fd.name startswith /root/.aws/ or
+         fd.name startswith /root/.ssh/ or
+         fd.name startswith /root/.kube/ or
+         fd.name startswith /root/.docker/ or
+         (fd.name startswith /home/ and (fd.name contains /.ssh/ or fd.name contains /.aws/ or fd.name contains /.kube/)) or
+         fd.name endswith .pem or fd.name endswith .key or
+         fd.name endswith /id_rsa or fd.name endswith /id_ed25519)
+
+    - macro: pcs_credential_read_target
+      condition: (pcs_sa_token_path or pcs_secret_file_path)
+
+    # probe 대상: 같은 경로를 evt.arg 로 비교 (stat 계열은 path, access/open 은 name)
+    - macro: pcs_probe_target
+      condition: >
+        (evt.arg.path in (/etc/shadow, /etc/gshadow, /root/.aws/credentials, /root/.ssh/id_rsa,
+                          /root/.kube/config, /root/.docker/config.json) or
+         evt.arg.path startswith /root/.aws or evt.arg.path startswith /root/.ssh or
+         evt.arg.path startswith /root/.kube or
+         evt.arg.path startswith /var/run/secrets/kubernetes.io/serviceaccount or
+         evt.arg.path startswith /run/secrets/kubernetes.io/serviceaccount or
+         evt.arg.name in (/etc/shadow, /etc/gshadow, /root/.aws/credentials, /root/.ssh/id_rsa,
+                          /root/.kube/config, /root/.docker/config.json) or
+         evt.arg.name startswith /root/.aws or evt.arg.name startswith /root/.ssh or
+         evt.arg.name startswith /root/.kube)
+
+    # 공격자가 흔히 쓰는 쓰기 가능 경로
+    - macro: pcs_writable_exe_path
+      condition: >
+        (proc.exepath startswith /tmp/ or proc.exepath startswith /dev/shm/ or
+         proc.exepath startswith /var/tmp/ or proc.exepath startswith /run/ or
+         proc.exepath startswith /var/run/ or proc.exepath startswith /dev/mqueue/)
+
+    - macro: pcs_writable_script_arg
+      condition: >
+        (proc.args startswith /tmp/ or proc.args startswith /dev/shm/ or
+         proc.args startswith /var/tmp/ or proc.args startswith /run/ or
+         proc.args startswith /var/run/ or proc.args startswith /dev/mqueue/)
+
+    - macro: pcs_writable_cwd
+      condition: >
+        (proc.cwd startswith /tmp or proc.cwd startswith /dev/shm or
+         proc.cwd startswith /var/tmp or proc.cwd startswith /run)
+
+    - list: pcs_interpreters
+      items: [sh, ash, bash, dash, ksh, zsh, busybox, python, python2, python3, perl, ruby, node, php, lua]
+
+    - list: pcs_interpreter_exes
+      items: [sh, ash, bash, dash, /bin/sh, /bin/ash, /bin/bash, /bin/dash, /usr/bin/bash,
+              /usr/bin/python3, /usr/bin/python, /usr/bin/perl, /usr/bin/env]
+
+    # 셸/인터프리터 실행 판정. 스크립트를 ./x 로 직접 실행하면 커널이 argv 를
+    # [인터프리터, 스크립트] 로 바꾸고 comm 은 스크립트 이름이 되므로 proc.exe 도 함께 본다.
+    - macro: pcs_interpreter_proc
+      condition: (proc.name in (pcs_interpreters) or proc.exe in (pcs_interpreter_exes))
+
+    - macro: pcs_chmod_writable_target
+      condition: >
+        (evt.arg.filename startswith /tmp/ or evt.arg.filename startswith /dev/shm/ or
+         evt.arg.filename startswith /var/tmp/ or evt.arg.filename startswith /run/ or
+         fd.name startswith /tmp/ or fd.name startswith /dev/shm/ or
+         fd.name startswith /var/tmp/ or fd.name startswith /run/)
+
+    - list: pcs_recon_binaries
+      items: [id, whoami, uname, hostname, groups, mount, ps, ifconfig, ip, netstat, ss,
+              nproc, df, lsblk, arch, getent, capsh]
+
+    - list: pcs_search_binaries
+      items: [find, grep, egrep, fgrep, locate, ls]
+
+    # ---------------------------------------------------------------------
+    # 출력 공통부. lineage 판단 근거(pname/aname/vpid/pvpid/tty)를 반드시 포함.
+    # 출력 문자열 끝 필드는 상관분석기와 발표 근거로 사용.
+    # ---------------------------------------------------------------------
+
+    # =====================================================================
+    # Stage: credential_access
+    # =====================================================================
+    - rule: PCS Credential File Read
+      desc: >
+        exec 세션 계열 프로세스가 ServiceAccount 토큰·shadow·클라우드/SSH/kube 자격증명을 읽음.
+        읽는 도구(cat/head/dd/base64/sh 리다이렉션/curl file://)와 컨테이너에 무관.
+      condition: >
+        pcs_open_read and pcs_exec_lineage and pcs_credential_read_target
+      output: >
+        PCS_EVENT stage=credential_access action=credential_file_read lineage=exec
+        file=%fd.name process=%proc.name exepath=%proc.exepath command=%proc.cmdline
+        parent=%proc.pname gparent=%proc.aname[2] ggparent=%proc.aname[3]
+        vpid=%proc.vpid pvpid=%proc.pvpid tty=%proc.tty
+        container=%container.name pod=%k8s.pod.name namespace=%k8s.ns.name
+      priority: WARNING
+      tags: [pcs, pcs_stage_credential_access, pcs_lineage_exec, mitre_credential_access, T1552]
+
+    - rule: PCS Credential File Read by App
+      desc: >
+        앱 계열(엔트리포인트 또는 그 직계 자식)이 같은 파일을 읽음. k8s client 라이브러리의 정상 패턴.
+        Layer 2 근거 기록용 Informational. Layer 2 를 끄면(ablation) 이 이벤트가 오탐이 된다.
+      condition: >
+        pcs_open_read and pcs_scope and pcs_app_lineage and pcs_credential_read_target
+      output: >
+        PCS_EVENT stage=credential_access action=credential_file_read lineage=app
+        file=%fd.name process=%proc.name exepath=%proc.exepath command=%proc.cmdline
+        parent=%proc.pname gparent=%proc.aname[2] ggparent=%proc.aname[3]
+        vpid=%proc.vpid pvpid=%proc.pvpid tty=%proc.tty
+        container=%container.name pod=%k8s.pod.name namespace=%k8s.ns.name
+      priority: INFORMATIONAL
+      tags: [pcs, pcs_stage_credential_access, pcs_lineage_app]
+
+    # =====================================================================
+    # Stage: discovery
+    # =====================================================================
+    - rule: PCS Environment Discovery
+      desc: >
+        exec 세션에서 환경변수 덤프. env(인자 없음)/printenv 실행, 또는 어떤 도구로든
+        /proc/<pid>/environ 을 읽는 행위(cat, strings, head, dd, sh 리다이렉션 등).
+      condition: >
+        pcs_exec_lineage and
+        ((pcs_spawned_process and
+          ((proc.name = env and proc.cmdline = env) or proc.name = printenv)) or
+         (pcs_open_read and fd.name glob /proc/*/environ))
+      output: >
+        PCS_EVENT stage=discovery action=environment_discovery lineage=exec
+        file=%fd.name process=%proc.name exepath=%proc.exepath command=%proc.cmdline
+        parent=%proc.pname gparent=%proc.aname[2] ggparent=%proc.aname[3]
+        vpid=%proc.vpid pvpid=%proc.pvpid tty=%proc.tty
+        container=%container.name pod=%k8s.pod.name namespace=%k8s.ns.name
+      priority: NOTICE
+      tags: [pcs, pcs_stage_discovery, pcs_lineage_exec, mitre_discovery, T1082, T1552.007]
+
+    - rule: PCS Credential Path Probing
+      desc: >
+        exec 세션에서 자격증명 경로 존재 여부를 확인(stat/lstat/newfstatat/access, 실패한 open).
+        파일이 없어 읽기까지 가지 않는 정찰 단계를 잡기 위함.
+      condition: >
+        pcs_exec_lineage and (pcs_path_probe or pcs_failed_open) and pcs_probe_target
+      output: >
+        PCS_EVENT stage=discovery action=credential_path_probe lineage=exec
+        path=%evt.arg.path name=%evt.arg.name syscall=%evt.type res=%evt.res
+        process=%proc.name exepath=%proc.exepath command=%proc.cmdline
+        parent=%proc.pname gparent=%proc.aname[2] ggparent=%proc.aname[3]
+        vpid=%proc.vpid pvpid=%proc.pvpid tty=%proc.tty
+        container=%container.name pod=%k8s.pod.name namespace=%k8s.ns.name
+      priority: NOTICE
+      tags: [pcs, pcs_stage_discovery, pcs_lineage_exec, mitre_discovery, T1083]
+
+    - rule: PCS Credential Search
+      desc: >
+        exec 세션에서 find/grep/ls 로 자격증명 이름을 검색.
+      condition: >
+        pcs_spawned_process and pcs_exec_lineage and proc.name in (pcs_search_binaries) and
+        (proc.args contains .kube or proc.args contains .aws or proc.args contains id_rsa or
+         proc.args contains shadow or proc.args contains serviceaccount or
+         proc.args contains .pem or proc.args contains credentials or proc.args contains secret)
+      output: >
+        PCS_EVENT stage=discovery action=credential_search lineage=exec
+        file=<NA> process=%proc.name exepath=%proc.exepath command=%proc.cmdline
+        parent=%proc.pname gparent=%proc.aname[2] ggparent=%proc.aname[3]
+        vpid=%proc.vpid pvpid=%proc.pvpid tty=%proc.tty
+        container=%container.name pod=%k8s.pod.name namespace=%k8s.ns.name
+      priority: NOTICE
+      tags: [pcs, pcs_stage_discovery, pcs_lineage_exec, mitre_discovery, T1083]
+
+    - rule: PCS Recon Command in App Container
+      desc: >
+        exec 세션에서 시스템 정찰 명령 실행. 단독으로는 운영자 디버깅과 구분이 어려워 Notice.
+        상관분석기에서 다른 단계와 묶일 때만 등급을 올린다.
+      condition: >
+        pcs_spawned_process and pcs_exec_lineage and proc.name in (pcs_recon_binaries)
+      output: >
+        PCS_EVENT stage=discovery action=recon_command lineage=exec
+        file=<NA> process=%proc.name exepath=%proc.exepath command=%proc.cmdline
+        parent=%proc.pname gparent=%proc.aname[2] ggparent=%proc.aname[3]
+        vpid=%proc.vpid pvpid=%proc.pvpid tty=%proc.tty
+        container=%container.name pod=%k8s.pod.name namespace=%k8s.ns.name
+      priority: NOTICE
+      tags: [pcs, pcs_stage_discovery, pcs_lineage_exec, pcs_weak, mitre_discovery, T1033, T1082]
+
+    # =====================================================================
+    # Stage: execution
+    # =====================================================================
+    - rule: PCS Exec From Writable Path
+      desc: >
+        /tmp, /dev/shm, /var/tmp, /run 에서 실행되는 바이너리 또는 스크립트.
+        (1) 실행 파일 자체가 쓰기 가능 경로에 있음, (2) 인터프리터가 그 경로의 스크립트를 인자로 받음,
+        (3) 쓰기 가능 경로를 cwd 로 두고 ./x 형태로 실행, (4) 이미지에 없던(overlay upper layer) 실행 파일.
+        lineage 와 무관하게 탐지(드로퍼 패턴은 앱 RCE 에서도 동일하게 나타나므로).
+      condition: >
+        pcs_spawned_process and pcs_scope and
+        (pcs_writable_exe_path or
+         proc.is_exe_upper_layer = true or
+         (pcs_interpreter_proc and pcs_writable_script_arg) or
+         (pcs_writable_cwd and (proc.exe startswith ./ or proc.args startswith ./)))
+      output: >
+        PCS_EVENT stage=execution action=exec_from_writable_path
+        file=%proc.exepath process=%proc.name exe=%proc.exe exepath=%proc.exepath command=%proc.cmdline
+        cwd=%proc.cwd upper_layer=%proc.is_exe_upper_layer
+        parent=%proc.pname gparent=%proc.aname[2] ggparent=%proc.aname[3]
+        vpid=%proc.vpid pvpid=%proc.pvpid tty=%proc.tty
+        container=%container.name pod=%k8s.pod.name namespace=%k8s.ns.name
+      priority: WARNING
+      tags: [pcs, pcs_stage_execution, mitre_execution, T1059, T1105]
+
+    - rule: PCS Chmod in Writable Path
+      desc: >
+        쓰기 가능 경로의 파일 권한 변경(chmod +x 등). drop-and-execute 의 준비 단계.
+      condition: >
+        evt.type in (chmod, fchmod, fchmodat) and evt.rawres = 0 and
+        pcs_scope and pcs_chmod_writable_target
+      output: >
+        PCS_EVENT stage=execution action=chmod_writable_path
+        file=%evt.arg.filename fdname=%fd.name mode=%evt.arg.mode syscall=%evt.type
+        process=%proc.name exepath=%proc.exepath command=%proc.cmdline
+        parent=%proc.pname gparent=%proc.aname[2] ggparent=%proc.aname[3]
+        vpid=%proc.vpid pvpid=%proc.pvpid tty=%proc.tty
+        container=%container.name pod=%k8s.pod.name namespace=%k8s.ns.name
+      priority: NOTICE
+      tags: [pcs, pcs_stage_execution, mitre_defense_evasion, T1222]

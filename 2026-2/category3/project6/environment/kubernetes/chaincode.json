@@ -1,0 +1,99 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "Deployment",
+  "metadata": {
+    "name": "chaincode",
+    "namespace": "channelguard-fabric",
+    "labels": {
+      "app.kubernetes.io/part-of": "channelguard-lab"
+    }
+  },
+  "spec": {
+    "replicas": 1,
+    "selector": {
+      "matchLabels": {
+        "app": "chaincode"
+      }
+    },
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "chaincode"
+        }
+      },
+      "spec": {
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsUser": 1000,
+          "runAsGroup": 1000,
+          "runAsNonRoot": true
+        },
+        "containers": [
+          {
+            "name": "main",
+            "image": "library/alpine@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab",
+            "command": [
+              "/app/server"
+            ],
+            "env": [
+              {
+                "name": "CHAINCODE_ID",
+                "value": "basic_1:16f7949452859db9cdaa4a935dc6e69fff1e84df80b8b1ff65527a8f915bf344"
+              }
+            ],
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "volumeMounts": [
+              {
+                "name": "app",
+                "mountPath": "/app",
+                "readOnly": true
+              }
+            ],
+            "readinessProbe": {
+              "tcpSocket": {
+                "port": 9999
+              },
+              "periodSeconds": 2
+            },
+            "resources": {
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              },
+              "limits": {
+                "cpu": "1",
+                "memory": "256Mi"
+              }
+            }
+          }
+        ],
+        "volumes": [
+          {
+            "name": "app",
+            "persistentVolumeClaim": {
+              "claimName": "chaincode",
+              "readOnly": true
+            }
+          }
+        ],
+        "nodeSelector": {
+          "kubernetes.io/hostname": "master"
+        },
+        "tolerations": [
+          {
+            "key": "node-role.kubernetes.io/control-plane",
+            "operator": "Exists",
+            "effect": "NoSchedule"
+          }
+        ]
+      }
+    }
+  }
+}

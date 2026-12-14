@@ -1,0 +1,901 @@
+[ {
+  "alternative" : "NAME_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "tampered",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "revision",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "application",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "namespace",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "tampered",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "revision",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "application",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "namespace",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "approved-a",
+  "repeat" : 1,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "wrong-channel-b",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved channel"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "tampered",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: artifact hash mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "invalid-signature",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: invalid signature"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "revision",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved revision"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "application",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved application"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "namespace",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved namespace"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: restored channel identifier mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "noncanonical",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: noncanonical manifest"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "extra-field",
+  "repeat" : 1,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: manifest schema fields"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "tampered",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "revision",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "application",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "namespace",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "tampered",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "revision",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "application",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "namespace",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "approved-a",
+  "repeat" : 2,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "wrong-channel-b",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved channel"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "tampered",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: artifact hash mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "invalid-signature",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: invalid signature"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "revision",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved revision"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "application",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved application"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "namespace",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved namespace"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: restored channel identifier mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "noncanonical",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: noncanonical manifest"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "extra-field",
+  "repeat" : 2,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: manifest schema fields"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "tampered",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "revision",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "application",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "namespace",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "tampered",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "revision",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "application",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "namespace",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "approved-a",
+  "repeat" : 3,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "wrong-channel-b",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved channel"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "tampered",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: artifact hash mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "invalid-signature",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: invalid signature"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "revision",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved revision"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "application",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved application"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "namespace",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved namespace"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: restored channel identifier mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "noncanonical",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: noncanonical manifest"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "extra-field",
+  "repeat" : 3,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: manifest schema fields"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "tampered",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "revision",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "application",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "namespace",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "tampered",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "revision",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "application",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "namespace",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "approved-a",
+  "repeat" : 4,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "wrong-channel-b",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved channel"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "tampered",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: artifact hash mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "invalid-signature",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: invalid signature"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "revision",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved revision"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "application",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved application"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "namespace",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved namespace"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: restored channel identifier mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "noncanonical",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: noncanonical manifest"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "extra-field",
+  "repeat" : 4,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: manifest schema fields"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "tampered",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "revision",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "application",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "namespace",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: channel name mismatch"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "NAME_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "approved-a",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "wrong-channel-b",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "tampered",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "invalid-signature",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "revision",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "application",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "namespace",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: pinned hash mismatch"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "noncanonical",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "HASH_PIN_ONLY",
+  "testId" : "extra-field",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "approved-a",
+  "repeat" : 5,
+  "outcome" : "RESTORED",
+  "actualChannel" : "channel-a"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "wrong-channel-b",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved channel"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "tampered",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: artifact hash mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "invalid-signature",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: invalid signature"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "revision",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved revision"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "application",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved application"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "namespace",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: unapproved namespace"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "signed-name-mismatch",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: restored channel identifier mismatch"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "noncanonical",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: noncanonical manifest"
+}, {
+  "alternative" : "FULL_D2",
+  "testId" : "extra-field",
+  "repeat" : 5,
+  "outcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException: manifest schema fields"
+} ]

@@ -1,0 +1,58 @@
+# install.sh 의 kind 설정(audit log 마운트, control-plane 1 + worker 2, 기본 CNI 비활성)에
+# 디스크 여유가 적은 공용 서버용 kubelet 설정을 더한 것. install_lowdisk.sh 가 __GENERATED_DIR__ 를 치환해서 쓴다.
+#
+# 디스크 관련 kubelet 설정 (모든 노드에 적용)
+#  - evictionHard 의 nodefs/imagefs 를 0% 로 내려 DiskPressure 로 Pod 가 evict 되지 않게 한다.
+#    (kind 기본값도 비슷하지만 버전마다 다를 수 있어 명시한다)
+#  - imageGC 임계값을 100/99 로 올려 실험 중 이미지 GC 가 Falco/Cilium 이미지를 지우지 않게 한다.
+#  - 대신 디스크가 실제로 차면 kubelet 이 보호해 주지 않으므로 pcs/lib_disk.sh 의 감시가 5G 아래에서 실험을 멈춘다.
+#  - 컨테이너 로그는 20Mi × 3 으로 제한 (Falco JSON 출력 보존과 디스크 사용의 절충)
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+networking:
+  disableDefaultCNI: true
+kubeadmConfigPatches:
+  - |
+    kind: KubeletConfiguration
+    evictionHard:
+      nodefs.available: "0%"
+      nodefs.inodesFree: "0%"
+      imagefs.available: "0%"
+      imagefs.inodesFree: "0%"
+    evictionMinimumReclaim:
+      nodefs.available: "0Mi"
+      imagefs.available: "0Mi"
+    imageGCHighThresholdPercent: 100
+    imageGCLowThresholdPercent: 99
+    containerLogMaxSize: "20Mi"
+    containerLogMaxFiles: 3
+nodes:
+  - role: control-plane
+    extraMounts:
+      - hostPath: __GENERATED_DIR__/audit
+        containerPath: /etc/kubernetes/audit
+      - hostPath: __GENERATED_DIR__/audit-logs
+        containerPath: /var/log/kubernetes
+    kubeadmConfigPatches:
+      - |
+        kind: ClusterConfiguration
+        apiServer:
+          extraArgs:
+            audit-log-path: /var/log/kubernetes/audit.log
+            audit-policy-file: /etc/kubernetes/audit/audit-policy.yaml
+            audit-log-maxage: "7"
+            audit-log-maxbackup: "3"
+            audit-log-maxsize: "100"
+          extraVolumes:
+            - name: audit-policy
+              hostPath: /etc/kubernetes/audit
+              mountPath: /etc/kubernetes/audit
+              readOnly: true
+              pathType: Directory
+            - name: audit-logs
+              hostPath: /var/log/kubernetes
+              mountPath: /var/log/kubernetes
+              readOnly: false
+              pathType: DirectoryOrCreate
+  - role: worker
+  - role: worker

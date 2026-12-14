@@ -1,0 +1,19 @@
+# Progress — KubeChainGuard
+
+이 문서는 단계별 실측 기록이다. 표의 SHA/URL은 각 체크포인트의 구현 Commit을 가리킨다. 그 결과를 기록하는 문서 Commit은 뒤따를 수 있다.
+
+| 날짜 (UTC) | CP | 상태 | 완료·검증 | Blocker·다음 단계 | 구현 Commit / URL |
+| --- | --- | --- | --- | --- | --- |
+| 2026-11-26 | CP0 | PASS | 전용 kind v1.32.2 Ready; 임시 namespace 생성·삭제 및 감사 Metadata/본문 제외 Smoke PASS; Python import PASS; `make check` 3 tests PASS; staged 비밀 검사 PASS; private GitHub `main` Push와 원격 SHA 일치 확인 | Phase 1: Anvil 및 ERC-20 배포. Foundry 이미지 digest 고정 필요 | `013d1bb5547645b7e826d480cd05c81f9197ade6` / [Commit](https://github.com/MPEffinc/kubechainguard/commit/013d1bb5547645b7e826d480cd05c81f9197ade6) |
+| 2026-11-26 | CP1 | PASS | Anvil RPC/chainId 31337, Forge 4 tests PASS, DemoToken 배포·초기 Treasury 1,000/Attacker 0 TEST, dApp 조회, 웹 Pod→Wallet 출금 401, 승인된 10 TEST 출금의 SQLite hash/receipt/Transfer/잔액 1,000→990·수신 0→10, 중복 요청 동일 hash, `make check` 6 tests PASS, 감사/workload 로그 비밀 검사 PASS, GitHub Actions PASS | CP2 A1~A4; 앱 인증은 실험용 공유 토큰 | `3e67258f1a53357e52ff567917317f9652623d4a` / [Commit](https://github.com/MPEffinc/kubechainguard/commit/3e67258f1a53357e52ff567917317f9652623d4a) |
+| 2026-11-26 | CP2 | PASS | A1 403·A2 200 및 `web-sa` Secret 감사 이벤트; A3/A4 각각 독립 체인에서 100 TEST 무승인 이전, receipt/Transfer/잔액 1,000→900·0→100, 해당 승인 0; 관리 exec 이벤트 분리; `make check` 7 tests PASS; 로그 비밀 검사 및 GitHub Actions PASS | Phase 4 수집기·체인 실행 ID 처리. A5/A6 자동화는 후속 평가 단계 | `513b2674981a30b7e6b3a9cde7380f338deb58c3` / [Commit](https://github.com/MPEffinc/kubechainguard/commit/513b2674981a30b7e6b3a9cde7380f338deb58c3) |
+| 2026-11-26 | CP3 | PASS | 세 수집원, 체인 UUID, K01/K02/B01/X01, B0/B1/B2/P 구현. `make check` 23 tests, Forge 4 tests. 실제 새 실행 N2 무경보, A1/A2 K01, A3 B01, A4 K01+B01+X01. 원시 이벤트·정답 분리. 첫 시도 수집 모듈 경로 실패와 N2 hash 표기 오탐을 수정 후 재실행. 원격 SHA 일치·GitHub Actions PASS | CP4 12종 smoke 및 반복 평가. 현재 탐지는 offline batch이고 지연은 미측정 | `e7b5ec68374f3239efc8f7832eb02f19d156408d` / [Commit](https://github.com/MPEffinc/kubechainguard/commit/e7b5ec68374f3239efc8f7832eb02f19d156408d) |
+| 2026-11-26 | CP4 | PASS | N1~N6/A1~A6 각 5회, 총 60/60 VALID; `make check` 26 tests·Forge 4 tests; 모든 이벤트의 UUID/정답 격리·현재 규칙 재계산 일치. B0 TP20/FN10, B1 TP15/FN15, B2/P TP30/FP0/TN30/FN0. X01 A4 5/5, 잘못된 연결 0. 개발 Smoke A4 시간 정밀도 미탐 수정 후 새 60회 수행. 원격 SHA 일치·GitHub Actions PASS | Phase 7~8 RBAC 방어·정상 기능 회귀·최종 발표. 실시간 지연·일반화 미측정 | `293cf1a84cdee03e96a509306b341348642d6cc6` / [Commit](https://github.com/MPEffinc/kubechainguard/commit/293cf1a84cdee03e96a509306b341348642d6cc6) |
+| 2026-11-26 | CP5 방어 | PASS | D0/D1/D2/D1+D2/기유출 키 각 3회, 총 15/15 VALID. D0·기유출 키만 무승인 100 TEST 3/3, D1/D2/통합은 0/3. 모든 조건에서 정상 승인 10 TEST 3/3·웹 Pod Wallet 401. K01 LIST/WATCH 이름 누락 보완, `make check` 30 tests·Forge 4 tests, 원격 SHA 일치·GitHub Actions PASS | Phase 8 최종 보고서·발표 자료·시연 자료. CP4 60회 원본 불변 | `106240dfdbe438e2b6d9097a3eebd7d55b180ee0` / [Commit](https://github.com/MPEffinc/kubechainguard/commit/106240dfdbe438e2b6d9097a3eebd7d55b180ee0) |
+| 2026-11-26 | CP5 제출물 | PASS (로컬) | 최종 보고서, 13절 README, 편집 가능 PPTX 11장·PDF 11쪽·미리보기, Recorded Demo 근거 카드, 시연 안내·발표 대본·제출 체크리스트. `make verify-final`은 Python 30 tests·Forge 4 tests·CP4/CP5 재계산·산출물·전용 클러스터 방어 상태·링크·비밀 노출을 검증 | 원격 Push/Actions 확인 후 Commit URL 기록. 사용자 직접 수행: Private 열람 권한, PBL 시트, 제출 업로드·필요 시 영상 | 제출물 Commit 준비 중 |
+
+주요 결정: 기존 `sregym-lab`을 보존하고 단일 노드 클러스터 신설; 원본 PBL의 `RequestResponse` 정책 대신 `Metadata`; Python 환경은 `uv`; 평가 기준선의 입력 차이를 명시. 세부 실행 결과는 `ENVIRONMENT_AUDIT.md`, 설계 근거는 `DECISIONS.md`에 있다.
+
+해결한 실패: 존재하지 않는 kind 이미지 태그 `v1.32.13`, 호스트 `ensurepip` 부재, 최초 Git Commit의 작성자 정보 부재. 각각 공식 digest `v1.32.2`, `uv`, 이 저장소에만 설정한 GitHub noreply 주소로 해결했다. GitHub Actions 기본 검사도 PASS. Foundry 이미지 확인 시 기본 Anvil 개발 키가 터미널에 잠시 출력된 실수는 `ENVIRONMENT_AUDIT.md`에 기록했고, 컨테이너를 중지했다. 이후 CP1에서 별도의 실험용 Treasury 키를 생성해 Git 제외 경로에 보관했다.
+
+CP0~CP4 탐지 평가 60회와 CP5 방어 평가 15회는 서로 분리된 결과다. 최종 클러스터는 웹 SA 토큰 자동 마운트가 꺼져 있고 취약 Role/RoleBinding이 제거된 상태다. 외부 제출과 Private 저장소 열람 권한 부여는 사용자가 수행한다.

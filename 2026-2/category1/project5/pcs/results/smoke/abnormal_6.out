@@ -1,0 +1,3 @@
+[PCS:abnormal_6] backend: printenv, /proc/self/environ, strings /proc/1/environ
+[PCS:abnormal_6] frontend: 자격증명 경로 검색과 존재 확인 (stat / test / 실패한 cat)
+Falco: kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix --since=10m | grep -E 'PBL_EVENT|PCS_EVENT'

@@ -1,0 +1,11 @@
+metric,previous,new,interpretation
+distinct_unauthorized_inputs,1,25,"20 data-model classes, four nested graphs and one String special case; repeats are separate."
+normal_channel_configurations,2 restoration cases / 3 original profiles,7,"Three training configurations, four hold-outs; frozen policy passes six, reviewed evaluation variant all seven."
+integrity_negative_case_categories,9,10,13 total cases including three approved categories; five repeats/group.
+lifecycle_case_categories,5 coverage snapshots plus negative/failure tests,"9 scenarios, 5 repeats, 2 initialization subcases",100 new B4/B5 snapshots; Running versus service-serving outcomes remain separate.
+independent_pod_jvm_runs,15,74,50 sequential + 24 concurrent; a fresh Pod/JVM is the unit.
+measured_primary_restorations,450,2500,Warm-up and diagnostic work not added to primary count.
+measured_committed_transfers,300,3700,2500 sequential plus 1200 concurrent; warm-up/preparation commits separate.
+measured_ledger_queries,300,3700,Actual queries paired with measured transfers; functional/security queries separate.
+concurrency,not measured,"1,2,4,8 workers; B0/B5; 3 independent runs/level",Separate assets; finite closed-loop workload; no saturation claim.
+functional_regression,PASS,PASS,Original tests rerun; new B0/B5 semantic matrix and final live flow.

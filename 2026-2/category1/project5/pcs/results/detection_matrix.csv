@@ -1,0 +1,15 @@
+scenario,label,runs,baseline,falco_stock,pcs_l1,pcs_l1l2,pcs_corr,pcs_corr_atk,corr_grade_mode
+normal,normal,5,0/5,0/5,5/5,5/5,0/5,0/5,INFO
+normal_2,normal,5,0/5,0/5,5/5,0/5,0/5,0/5,INFO
+normal_3,normal,5,5/5,0/5,5/5,5/5,0/5,0/5,INFO
+normal_4,normal,5,0/5,5/5,5/5,5/5,0/5,0/5,INFO
+abnormal_1,attack,5,5/5,0/5,5/5,5/5,5/5,0/5,SUSPICIOUS
+abnormal_2,attack,5,5/5,0/5,5/5,5/5,5/5,0/5,SUSPICIOUS
+abnormal_3,attack,5,5/5,0/5,5/5,5/5,5/5,5/5,ATTACK
+abnormal_4,attack,5,0/5,0/5,5/5,5/5,5/5,0/5,SUSPICIOUS
+abnormal_5,attack,5,0/5,5/5,5/5,5/5,5/5,5/5,ATTACK
+abnormal_6,attack,5,0/5,5/5,5/5,5/5,5/5,0/5,SUSPICIOUS
+abnormal_7,attack,5,0/5,0/5,5/5,5/5,5/5,5/5,ATTACK
+abnormal_chain,attack,5,0/5,0/5,5/5,5/5,5/5,5/5,ATTACK
+heldout_1 [held-out],attack,5,0/5,0/5,5/5,5/5,5/5,5/5,ATTACK
+heldout_2 [held-out],attack,5,0/5,0/5,5/5,5/5,0/5,0/5,INFO

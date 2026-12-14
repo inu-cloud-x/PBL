@@ -1,0 +1,21 @@
+limit,variants,measure,method,window_s,hits,runs
+context,Attack-2; Attack-4,detected,Ours,,10,10
+context,Attack-2; Attack-4,detected,6-rule OR,5,10,10
+context,Attack-2; Attack-4,detected,6-rule OR,10,10,10
+context,Attack-2; Attack-4,detected,6-rule OR,30,0,10
+slow probe,Attack-2b; Attack-4b,detected,Ours,,10,10
+slow probe,Attack-2b; Attack-4b,detected,6-rule OR,5,0,10
+slow probe,Attack-2b; Attack-4b,detected,6-rule OR,10,0,10
+slow probe,Attack-2b; Attack-4b,detected,6-rule OR,30,0,10
+normal-like requests,Attack-3,detected,Ours,,0,5
+normal-like requests,Attack-3,detected,6-rule OR,5,5,5
+normal-like requests,Attack-3,detected,6-rule OR,10,4,5
+normal-like requests,Attack-3,detected,6-rule OR,30,0,5
+pod restart,Normal-1; Normal-4,false_positive,Ours,,0,10
+pod restart,Normal-1; Normal-4,false_positive,6-rule OR,5,0,10
+pod restart,Normal-1; Normal-4,false_positive,6-rule OR,10,0,10
+pod restart,Normal-1; Normal-4,false_positive,6-rule OR,30,0,10
+busy normal,Normal-3,false_positive,Ours,,5,5
+busy normal,Normal-3,false_positive,6-rule OR,5,5,5
+busy normal,Normal-3,false_positive,6-rule OR,10,5,5
+busy normal,Normal-3,false_positive,6-rule OR,30,5,5

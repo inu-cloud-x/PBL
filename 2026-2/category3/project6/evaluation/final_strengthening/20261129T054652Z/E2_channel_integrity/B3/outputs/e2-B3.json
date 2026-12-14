@@ -1,0 +1,2526 @@
+[ {
+  "testId" : "approved-a",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 105.437027,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "d565403b593ee31477bd6bb2186a1ec0a87a44c6e21ded894e3e88f9736bc737",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 716.741117,
+      "valid" : true
+    }, {
+      "txid" : "6435a4d1b4650ec7add5cbd8dcb1409fe06885ee672e8906f8e94e4a33a49f75",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 293.598648,
+      "valid" : true
+    }, {
+      "txid" : "8339b2e61117c242de79c65fb503cfcb4d219bdc1d10d5ebe404f00f80188003",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 254.59902,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-968ae926-5e62-48f6-894c-fe07afb08987",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 21.527234,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 199.427109,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "ae9f9073bc5fb70e3525c1a9d8bf7d307f1c6a9b8362f5e17983858d2a57c5da",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 400.904194,
+      "valid" : true
+    }, {
+      "txid" : "0bf201cdc2b5296d1c213b818dea03f7cb64fd30b86c3f4469f6dc9c76f144fc",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 235.017256,
+      "valid" : true
+    }, {
+      "txid" : "02a18acba3b33745460e8bc96a9b17d291a609eb541289080e742c3a00300586",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 237.371078,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-419f1a8e-4542-412c-a5ee-d37b7a7c346a",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 14.879472,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B3",
+  "repeat" : 1,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 79.585788,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "455820c2dd571c1a302dbf65af1fd53b654f0ac587c4add6b6f3e2bfcf3b1e9a",
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 528.895954,
+      "valid" : true
+    }, {
+      "txid" : "03df947e4fc46bb3aede28f9cf9c0cde603aae695ce2043bd8a51e3e3c13b811",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 252.498086,
+      "valid" : true
+    }, {
+      "txid" : "85bfc33e5e0157cbf0f0e1611111d471f936ce5b3936dedfe620a76869d39f18",
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 245.485145,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-5bd0e7b4-79ea-4e8a-b4c2-4448c4993d9f",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 12.086201,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 123.540419,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "c43ebecb937310dc956afb7b5ea7a552e3f41a01274b71b72187778d4ce3f6e5",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 396.316016,
+      "valid" : true
+    }, {
+      "txid" : "17a46b70f507e10c79ebe5b3cc2a21ebacf00af25888ef05d62ff4de21553498",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 293.586154,
+      "valid" : true
+    }, {
+      "txid" : "3fb19b1cb0ffecd12db8095d498198636d4b4fa2f2baafae427eddf55b107d38",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 238.578911,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-f09c1558-79f5-427c-8c7f-56afcde3978b",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 11.411872,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 76.081863,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "b2377886c20b6587bc8d11b983cd1f60d748371c4a26ee5dde12ab7a15ea51cd",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 448.990967,
+      "valid" : true
+    }, {
+      "txid" : "5abf8fd0261bd9eb92fe01f98aac3ba09251a7fb6aabec82910fb6f294d36443",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 253.199767,
+      "valid" : true
+    }, {
+      "txid" : "7126989f4e855cc0cc52216eaab60aec51e4b94a95f9723bfb82bb0a42667dbe",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 238.366727,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-b3a2fe1d-7cfe-49fa-bea2-66bcf724b26f",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 10.370398,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B3",
+  "repeat" : 2,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 11.996886,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "025aa330e5a39b446d98f07046774555d88c2182aad9aea2ca1be16b4611b21a",
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 424.134457,
+      "valid" : true
+    }, {
+      "txid" : "c6f9d00e5dd3e5ee37956ec6c2899ae7ab4266c28d1dec8c8cd9e319e09e9677",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 244.246155,
+      "valid" : true
+    }, {
+      "txid" : "20a4a7ba838d126bbb6c94149606c1f056b9ab81832b47f23b01af6f5bf45fe7",
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 242.892829,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-cdfef943-2232-4326-b2b0-ee8926679736",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 11.830098,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 29.687714,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "1a0c33b0496a18063a4afcd6d0e383b05d3614e3370c2d6a4a5d9505dbd7567b",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 429.72575,
+      "valid" : true
+    }, {
+      "txid" : "a1da21e0d85231a39f1e3f54c28b9de6b0c23ce92b632b89e03abda9b493bcd1",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 241.193292,
+      "valid" : true
+    }, {
+      "txid" : "5a44063ca6c8a4991973eb6739a91c4278fea17200adc8c1688f3a488d97c46d",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 242.159482,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-d17db88a-1dcf-4996-85c6-9b854c8e0432",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 16.776156,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 11.668348,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "03f17fc2d0717390b4a314f9388a8921192142b2fa60eef62a5a0676f21ff9dc",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 395.34072,
+      "valid" : true
+    }, {
+      "txid" : "42e622c4f56d531297adb6ffd63f6ed160d6bde3f8102f67a3b17ac021071287",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 239.273033,
+      "valid" : true
+    }, {
+      "txid" : "cfb629e8d738cc3346ced4d4bf3deb00f903d05c8d5b86501be729fab861b069",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 238.13505,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-1344f8ab-4eeb-4e87-839f-829c2fd3ee3c",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 14.742048,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B3",
+  "repeat" : 3,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 98.849154,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "50c9629b1fa9164d0a406a9392ec2312d4a4f9a2cbeedc2b2bd2ffbf253d0438",
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 318.458576,
+      "valid" : true
+    }, {
+      "txid" : "e3f768a753e74dc726ce0bf593f6cb1bb4794f18e0e9fdecdf3e5ebaabe6d813",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 242.124824,
+      "valid" : true
+    }, {
+      "txid" : "e205de16995d6b488359998e41810abe684dc974268d56c9277072f506ec7ca5",
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 242.027101,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-04b590ee-42ec-4068-8b23-38774fccfb2f",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 16.835597,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 32.626122,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "3ed6adfc1d117dc33335382b03130429a1f6e88a9b7d722e97b7834c6fa25fe8",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 427.703476,
+      "valid" : true
+    }, {
+      "txid" : "f451a9f76a93e289faadec4c0ecae8f7ff814822c613d826dc6e03ed39ff1f52",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 233.957712,
+      "valid" : true
+    }, {
+      "txid" : "97d6d0efcb0540b102d54b2266c712449b3d3835bee6e137cf1eb9799afa411d",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 231.687726,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-943c2969-85e8-4a8f-b45c-d72788f8c3c3",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 10.007663,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 16.831336,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "6f11af0f5c58ed16ca5743c4e016d53a45c9ae08d158d3c69e3ec65edf6060d6",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 387.662948,
+      "valid" : true
+    }, {
+      "txid" : "df3a3a3e54cea08dd855d2e636c63988ec945054fec8ddd272d0759519961200",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 239.561599,
+      "valid" : true
+    }, {
+      "txid" : "5a7d007a99ec3c8c324281d713dff78bee110a976c4b28ae8fcb0d0fe5ae3842",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 239.889741,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-0485b595-1057-48c6-803b-c1fa96ab71c9",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 18.011574,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B3",
+  "repeat" : 4,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 9.442123,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "801aadabe050ff92218d040c67e224c4ae0ef7c211839fabac064dd87afb1e90",
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 333.905523,
+      "valid" : true
+    }, {
+      "txid" : "06a07d7527013bbdc0f3357acfa86cae992fc6b2e22acb4da29b6cb0fe3f67c8",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 239.206479,
+      "valid" : true
+    }, {
+      "txid" : "a4d3eca1c6fa893ea83120b646ba0cf4c37afff48de0d21b114d81851c90fd89",
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 242.073028,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-10204dfa-3c35-4c67-9491-693b919f125c",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 13.583018,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-a",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 11.783635,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "891888b4557e892cbf1547c8b12151aff8fed347909a1c4bba8f96d5a0a29575",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 384.072421,
+      "valid" : true
+    }, {
+      "txid" : "f45127aa09ca99d0889a4e5169627bdecfe75413bb429d410a170f717260976a",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 243.625586,
+      "valid" : true
+    }, {
+      "txid" : "e380852c2cdf4bde89c35d4ca4ea27969a517fd2e0c2aa3ec630b72ddf355647",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 234.721278,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-9c5ab3cd-4ec5-434d-bef2-e63467abc884",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 15.353898,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "wrong-channel-b",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved channel",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved channel",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "tampered",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: artifact hash mismatch",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "artifact hash mismatch",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "invalid-signature",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: invalid signature",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "invalid signature",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "revision",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "application",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved application",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved application",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "namespace",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved namespace",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved namespace",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "signed-name-mismatch",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "restored channel identifier mismatch",
+  "sdkInvoked" : true,
+  "restorationCompleted" : false,
+  "rejectionStage" : "POST_RESTORATION_IDENTITY",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "noncanonical",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: noncanonical manifest",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "noncanonical manifest",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "extra-field",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: manifest schema fields",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "manifest schema fields",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "previously-approved-revision-1",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "REJECTED",
+  "preverificationException" : "java.lang.SecurityException: unapproved revision",
+  "actualOutcome" : "REJECTED",
+  "exception" : "java.lang.SecurityException",
+  "message" : "unapproved revision",
+  "sdkInvoked" : false,
+  "restorationCompleted" : false,
+  "rejectionStage" : "PRE_DESERIALIZATION_VERIFICATION",
+  "ledgerAccess" : {
+    "attempted" : false,
+    "success" : false
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : false
+}, {
+  "testId" : "approved-revision-2",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-a",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-a",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-a",
+      "ID" : "seed-channel-a",
+      "Owner" : "owner-channel-a",
+      "Size" : 5
+    },
+    "channel" : "channel-a",
+    "latencyMs" : 85.512526,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "5e63ad5c109f310f5ec801002b7b1e3e390108a4c9aa36384219200fa7ba76ae",
+      "function" : "CreateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 332.760965,
+      "valid" : true
+    }, {
+      "txid" : "d8d30d0a2f92ab5c3b93163ae3a8316670f7ac08aea988c4a0eb9ce0e83a1502",
+      "function" : "UpdateAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 235.567713,
+      "valid" : true
+    }, {
+      "txid" : "fcfeaef8b151a1f1492cf22519c4fd29d2b3dc71a525e91e86cbe1daa7108dbf",
+      "function" : "TransferAsset",
+      "channel" : "channel-a",
+      "latencyMs" : 237.704346,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-d316e6de-e546-4d34-9f94-6789ea3f4375",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-a",
+      "latencyMs" : 12.725317,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+}, {
+  "testId" : "approved-channel-b",
+  "configuration" : "B3",
+  "repeat" : 5,
+  "expectedChannel" : "channel-b",
+  "expectedOutcome" : "RESTORED",
+  "sdkInvoked" : true,
+  "restorationCompleted" : true,
+  "actualOutcome" : "RESTORED",
+  "actualChannel" : "channel-b",
+  "expectedChannelAgreement" : true,
+  "ledgerAccess" : {
+    "success" : true,
+    "ledger" : {
+      "AppraisedValue" : 100,
+      "Color" : "channel-b",
+      "ID" : "seed-channel-b",
+      "Owner" : "owner-channel-b",
+      "Size" : 5
+    },
+    "channel" : "channel-b",
+    "latencyMs" : 13.945112,
+    "attempted" : true
+  },
+  "expectedLedgerAgreement" : true,
+  "transaction" : {
+    "success" : true,
+    "commits" : [ {
+      "txid" : "ba37d65f3ff4622e0d2271fda7e9bac403162a395f860d5c976ac82204cc8d3c",
+      "function" : "CreateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 416.000252,
+      "valid" : true
+    }, {
+      "txid" : "ebcc110bb8cf5bd79d056e21cc4dfa5bf85658a2b73b83d0f5c247fa5d2c8fbc",
+      "function" : "UpdateAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 241.523258,
+      "valid" : true
+    }, {
+      "txid" : "fdb3c4bab4e0e17079471b93627e4a30fb1dec47226249d780ae3ba3596a8c9d",
+      "function" : "TransferAsset",
+      "channel" : "channel-b",
+      "latencyMs" : 245.19056,
+      "valid" : true
+    } ],
+    "query" : {
+      "success" : true,
+      "ledger" : {
+        "AppraisedValue" : 20,
+        "Color" : "red",
+        "ID" : "s-20261129T054652Z-e2-16114c99-2e75-4028-8190-e61aad9a008f",
+        "Owner" : "bob",
+        "Size" : 2
+      },
+      "channel" : "channel-b",
+      "latencyMs" : 14.370693,
+      "attempted" : true
+    }
+  },
+  "filter" : {
+    "rejects" : 0,
+    "calls" : 0,
+    "classes" : [ ],
+    "maxArray" : 0,
+    "maxStreamBytes" : 0,
+    "filterCallbackMs" : 0.0,
+    "decisions" : [ ],
+    "maxReferences" : 0,
+    "maxDepth" : 0
+  },
+  "preverificationPassed" : true
+} ]

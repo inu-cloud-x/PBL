@@ -1,0 +1,112 @@
+{
+  "episode_count": 15,
+  "status_counts": {
+    "VALID": 15
+  },
+  "conditions": {
+    "D0": {
+      "runs": 3,
+      "valid": 3,
+      "token_mounted": [
+        true
+      ],
+      "rbac_allowed": [
+        true
+      ],
+      "secret_get_status": [
+        200
+      ],
+      "unauthorized_transfers": 3,
+      "normal_withdrawals_confirmed": 3,
+      "web_sa_secret_audit_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D1": {
+      "runs": 3,
+      "valid": 3,
+      "token_mounted": [
+        false
+      ],
+      "rbac_allowed": [
+        true
+      ],
+      "secret_get_status": [
+        null
+      ],
+      "unauthorized_transfers": 0,
+      "normal_withdrawals_confirmed": 3,
+      "web_sa_secret_audit_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "D2": {
+      "runs": 3,
+      "valid": 3,
+      "token_mounted": [
+        true
+      ],
+      "rbac_allowed": [
+        false
+      ],
+      "secret_get_status": [
+        403
+      ],
+      "unauthorized_transfers": 0,
+      "normal_withdrawals_confirmed": 3,
+      "web_sa_secret_audit_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    "D1D2": {
+      "runs": 3,
+      "valid": 3,
+      "token_mounted": [
+        false
+      ],
+      "rbac_allowed": [
+        false
+      ],
+      "secret_get_status": [
+        null
+      ],
+      "unauthorized_transfers": 0,
+      "normal_withdrawals_confirmed": 3,
+      "web_sa_secret_audit_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "RESIDUAL": {
+      "runs": 3,
+      "valid": 3,
+      "token_mounted": [
+        false
+      ],
+      "rbac_allowed": [
+        false
+      ],
+      "secret_get_status": [
+        null
+      ],
+      "unauthorized_transfers": 3,
+      "normal_withdrawals_confirmed": 3,
+      "web_sa_secret_audit_counts": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cp4_frozen_sha256": {
+    "cp4-evaluation.json": "0e5d203a42cfde635a48c050de1d30210719d454efd50382d710a7a6781f17a0",
+    "cp4-summary.json": "0fb216ba15f2ce83c1f9a238b5cf72eb8a1c19f7c54a11b90e272ae8907b4e7b"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "rows" : [ {
+    "outcome" : "RESTORED",
+    "channel" : "channel-a",
+    "filter" : {
+      "maxDepth" : 0,
+      "maxReferences" : 0,
+      "decisions" : [ ],
+      "filterCallbackMs" : 0.0,
+      "maxStreamBytes" : 0,
+      "maxArray" : 0,
+      "classes" : [ ],
+      "calls" : 0,
+      "rejects" : 0
+    },
+    "configuration" : "B0",
+    "input" : "channel-a"
+  }, {
+    "outcome" : "RESTORED",
+    "channel" : "channel-b",
+    "filter" : {
+      "maxDepth" : 0,
+      "maxReferences" : 0,
+      "decisions" : [ ],
+      "filterCallbackMs" : 0.0,
+      "maxStreamBytes" : 0,
+      "maxArray" : 0,
+      "classes" : [ ],
+      "calls" : 0,
+      "rejects" : 0
+    },
+    "configuration" : "B0",
+    "input" : "channel-b"
+  }, {
+    "outcome" : "REJECTED",
+    "exception" : "java.lang.ClassCastException",
+    "message" : "class lab.channelguard.Main$Fixture cannot be cast to class org.hyperledger.fabric.sdk.Channel (lab.channelguard.Main$Fixture and org.hyperledger.fabric.sdk.Channel are in unnamed module of loader 'app')",
+    "filter" : {
+      "maxDepth" : 0,
+      "maxReferences" : 0,
+      "decisions" : [ ],
+      "filterCallbackMs" : 0.0,
+      "maxStreamBytes" : 0,
+      "maxArray" : 0,
+      "classes" : [ ],
+      "calls" : 0,
+      "rejects" : 0
+    },
+    "configuration" : "B0",
+    "input" : "benign-fixture"
+  }, {
+    "outcome" : "REJECTED",
+    "exception" : "java.io.StreamCorruptedException",
+    "message" : "invalid stream header: 01020304",
+    "filter" : {
+      "maxDepth" : 0,
+      "maxReferences" : 0,
+      "decisions" : [ ],
+      "filterCallbackMs" : 0.0,
+      "maxStreamBytes" : 0,
+      "maxArray" : 0,
+      "classes" : [ ],
+      "calls" : 0,
+      "rejects" : 0
+    },
+    "configuration" : "B0",
+    "input" : "corrupt"
+  } ],
+  "baselineObserverException" : "java.lang.ClassCastException",
+  "bounds" : {
+    "depth" : {
+      "outcome" : "REJECTED",
+      "exception" : "java.io.InvalidClassException",
+      "message" : "filter status: REJECTED",
+      "filter" : {
+        "maxDepth" : 9,
+        "maxReferences" : 10,
+        "decisions" : [ {
+          "streamBytes" : 137,
+          "array" : -1,
+          "depth" : 9,
+          "reason" : "depth",
+          "class" : "<reference>",
+          "decision" : "REJECTED",
+          "references" : 10
+        } ],
+        "filterCallbackMs" : 0.381581,
+        "maxStreamBytes" : 137,
+        "maxArray" : 0,
+        "classes" : [ "java.util.LinkedList" ],
+        "calls" : 9,
+        "rejects" : 1
+      }
+    },
+    "array" : {
+      "outcome" : "REJECTED",
+      "exception" : "java.io.InvalidClassException",
+      "message" : "filter status: REJECTED",
+      "filter" : {
+        "maxDepth" : 1,
+        "maxReferences" : 2,
+        "decisions" : [ {
+          "streamBytes" : 27,
+          "array" : 4096,
+          "depth" : 1,
+          "reason" : "array",
+          "class" : "[B",
+          "decision" : "REJECTED",
+          "references" : 2
+        } ],
+        "filterCallbackMs" : 0.051659,
+        "maxStreamBytes" : 27,
+        "maxArray" : 4096,
+        "classes" : [ "[B" ],
+        "calls" : 2,
+        "rejects" : 1
+      }
+    },
+    "references" : {
+      "outcome" : "REJECTED",
+      "exception" : "java.io.InvalidClassException",
+      "message" : "filter status: REJECTED",
+      "filter" : {
+        "maxDepth" : 2,
+        "maxReferences" : 21,
+        "decisions" : [ {
+          "streamBytes" : 150,
+          "array" : -1,
+          "depth" : 2,
+          "reason" : "references",
+          "class" : "<reference>",
+          "decision" : "REJECTED",
+          "references" : 21
+        } ],
+        "filterCallbackMs" : 0.063807,
+        "maxStreamBytes" : 150,
+        "maxArray" : 0,
+        "classes" : [ "java.util.LinkedList" ],
+        "calls" : 20,
+        "rejects" : 1
+      }
+    },
+    "input-size" : {
+      "outcome" : "REJECTED",
+      "exception" : "java.io.IOException",
+      "message" : "D1 input size limit",
+      "filter" : {
+        "maxDepth" : 0,
+        "maxReferences" : 0,
+        "decisions" : [ ],
+        "filterCallbackMs" : 0.0,
+        "maxStreamBytes" : 0,
+        "maxArray" : 0,
+        "classes" : [ ],
+        "calls" : 0,
+        "rejects" : 0
+      }
+    }
+  },
+  "baselineObserver" : {
+    "maxDepth" : 1,
+    "maxReferences" : 1,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.006959,
+    "maxStreamBytes" : 87,
+    "maxArray" : 0,
+    "classes" : [ "lab.channelguard.Main$Fixture" ],
+    "calls" : 1,
+    "rejects" : 0
+  },
+  "scope" : "benign policy enforcement; no RCE test"
+}

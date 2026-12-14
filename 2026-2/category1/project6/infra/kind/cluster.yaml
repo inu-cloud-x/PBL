@@ -1,0 +1,34 @@
+# Rendered by scripts/setup-cluster.sh into .runtime/kind-config.yaml.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+networking:
+  apiServerAddress: 127.0.0.1
+nodes:
+  - role: control-plane
+    extraMounts:
+      - hostPath: __PROJECT_ROOT__/infra/audit
+        containerPath: /etc/kubernetes/kcg-audit
+        readOnly: true
+      - hostPath: __PROJECT_ROOT__/.runtime/audit-logs
+        containerPath: /var/log/kubernetes/kcg-audit
+    kubeadmConfigPatches:
+      - |
+        kind: ClusterConfiguration
+        apiServer:
+          extraArgs:
+            audit-log-path: /var/log/kubernetes/kcg-audit/audit.log
+            audit-policy-file: /etc/kubernetes/kcg-audit/audit-policy.yaml
+            audit-log-maxage: "2"
+            audit-log-maxbackup: "2"
+            audit-log-maxsize: "20"
+          extraVolumes:
+            - name: kcg-audit-policy
+              hostPath: /etc/kubernetes/kcg-audit
+              mountPath: /etc/kubernetes/kcg-audit
+              readOnly: true
+              pathType: Directory
+            - name: kcg-audit-logs
+              hostPath: /var/log/kubernetes/kcg-audit
+              mountPath: /var/log/kubernetes/kcg-audit
+              readOnly: false
+              pathType: DirectoryOrCreate

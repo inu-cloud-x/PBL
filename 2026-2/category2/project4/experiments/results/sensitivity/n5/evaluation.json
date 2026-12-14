@@ -1,0 +1,1159 @@
+{
+ "name": "sensitivity n5",
+ "tp": 40,
+ "fn": 5,
+ "fp": 5,
+ "tn": 27,
+ "precision": 0.8888888888888888,
+ "recall": 0.8888888888888888,
+ "f1": 0.8888888888888888,
+ "specificity": 0.84375,
+ "runs": [
+  {
+   "label": "abnormal1_01",
+   "truth": "attack",
+   "type": "Path violation",
+   "pred": "anomaly",
+   "fired": [
+    "policy"
+   ],
+   "n_alarms": 1,
+   "alarms_by": {
+    "policy": 1
+   },
+   "first_alarm_s": 0.08297109603881836,
+   "duration_s": 3.0870001316070557,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal1_02",
+   "truth": "attack",
+   "type": "Path violation",
+   "pred": "anomaly",
+   "fired": [
+    "policy"
+   ],
+   "n_alarms": 1,
+   "alarms_by": {
+    "policy": 1
+   },
+   "first_alarm_s": 0.0838019847869873,
+   "duration_s": 3.0869998931884766,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal1_03",
+   "truth": "attack",
+   "type": "Path violation",
+   "pred": "anomaly",
+   "fired": [
+    "policy"
+   ],
+   "n_alarms": 1,
+   "alarms_by": {
+    "policy": 1
+   },
+   "first_alarm_s": 0.08164095878601074,
+   "duration_s": 3.0880000591278076,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal1_04",
+   "truth": "attack",
+   "type": "Path violation",
+   "pred": "anomaly",
+   "fired": [
+    "policy"
+   ],
+   "n_alarms": 1,
+   "alarms_by": {
+    "policy": 1
+   },
+   "first_alarm_s": 0.10268688201904297,
+   "duration_s": 3.109999895095825,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal1_05",
+   "truth": "attack",
+   "type": "Path violation",
+   "pred": "anomaly",
+   "fired": [
+    "policy"
+   ],
+   "n_alarms": 1,
+   "alarms_by": {
+    "policy": 1
+   },
+   "first_alarm_s": 0.08067083358764648,
+   "duration_s": 3.0859999656677246,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal2_01",
+   "truth": "attack",
+   "type": "Target sweep",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy",
+    "sequential"
+   ],
+   "n_alarms": 12,
+   "alarms_by": {
+    "behavior": 5,
+    "policy": 6,
+    "sequential": 1
+   },
+   "first_alarm_s": 0.28747081756591797,
+   "duration_s": 6.906999826431274,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal2_02",
+   "truth": "attack",
+   "type": "Target sweep",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy",
+    "sequential"
+   ],
+   "n_alarms": 12,
+   "alarms_by": {
+    "behavior": 5,
+    "policy": 6,
+    "sequential": 1
+   },
+   "first_alarm_s": 0.28551506996154785,
+   "duration_s": 6.902000188827515,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal2_03",
+   "truth": "attack",
+   "type": "Target sweep",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy",
+    "sequential"
+   ],
+   "n_alarms": 12,
+   "alarms_by": {
+    "behavior": 5,
+    "policy": 6,
+    "sequential": 1
+   },
+   "first_alarm_s": 0.2889120578765869,
+   "duration_s": 6.911999940872192,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal2_04",
+   "truth": "attack",
+   "type": "Target sweep",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy",
+    "sequential"
+   ],
+   "n_alarms": 12,
+   "alarms_by": {
+    "behavior": 5,
+    "policy": 6,
+    "sequential": 1
+   },
+   "first_alarm_s": 0.2803349494934082,
+   "duration_s": 6.9070000648498535,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal2_05",
+   "truth": "attack",
+   "type": "Target sweep",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy",
+    "sequential"
+   ],
+   "n_alarms": 12,
+   "alarms_by": {
+    "behavior": 5,
+    "policy": 6,
+    "sequential": 1
+   },
+   "first_alarm_s": 0.27947998046875,
+   "duration_s": 6.937000036239624,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal3_01",
+   "truth": "attack",
+   "type": "Port scan",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 53,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 11
+   },
+   "first_alarm_s": 0.17391705513000488,
+   "duration_s": 44.53999996185303,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal3_02",
+   "truth": "attack",
+   "type": "Port scan",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 53,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 11
+   },
+   "first_alarm_s": 0.1727609634399414,
+   "duration_s": 44.51300001144409,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal3_03",
+   "truth": "attack",
+   "type": "Port scan",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 53,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 11
+   },
+   "first_alarm_s": 0.1649329662322998,
+   "duration_s": 44.52999997138977,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal3_04",
+   "truth": "attack",
+   "type": "Port scan",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 53,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 11
+   },
+   "first_alarm_s": 0.1685349941253662,
+   "duration_s": 44.57800006866455,
+   "lost_events": 0
+  },
+  {
+   "label": "abnormal3_05",
+   "truth": "attack",
+   "type": "Port scan",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 53,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 11
+   },
+   "first_alarm_s": 0.16701292991638184,
+   "duration_s": 44.550999879837036,
+   "lost_events": 0
+  },
+  {
+   "label": "attack1_01",
+   "truth": "attack",
+   "type": "Attack-1",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 84,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 42
+   },
+   "first_alarm_s": 0.17275786399841309,
+   "duration_s": 659.5979998111725,
+   "lost_events": 0
+  },
+  {
+   "label": "attack1_02",
+   "truth": "attack",
+   "type": "Attack-1",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 84,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 42
+   },
+   "first_alarm_s": 0.16967296600341797,
+   "duration_s": 659.6740000247955,
+   "lost_events": 0
+  },
+  {
+   "label": "attack1_03",
+   "truth": "attack",
+   "type": "Attack-1",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 84,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 42
+   },
+   "first_alarm_s": 0.17948102951049805,
+   "duration_s": 659.7490000724792,
+   "lost_events": 0
+  },
+  {
+   "label": "attack1_04",
+   "truth": "attack",
+   "type": "Attack-1",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 84,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 42
+   },
+   "first_alarm_s": 0.16360187530517578,
+   "duration_s": 659.7269999980927,
+   "lost_events": 0
+  },
+  {
+   "label": "attack1_05",
+   "truth": "attack",
+   "type": "Attack-1",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "policy"
+   ],
+   "n_alarms": 84,
+   "alarms_by": {
+    "policy": 42,
+    "behavior": 42
+   },
+   "first_alarm_s": 0.17235994338989258,
+   "duration_s": 659.5920000076294,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2_01",
+   "truth": "attack",
+   "type": "Attack-2",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 0.3089640140533447,
+   "duration_s": 0.8349997997283936,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2_02",
+   "truth": "attack",
+   "type": "Attack-2",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 0.30878782272338867,
+   "duration_s": 0.8149998188018799,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2_03",
+   "truth": "attack",
+   "type": "Attack-2",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 0.3055908679962158,
+   "duration_s": 0.807999849319458,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2_04",
+   "truth": "attack",
+   "type": "Attack-2",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 0.3116481304168701,
+   "duration_s": 0.8080000877380371,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2_05",
+   "truth": "attack",
+   "type": "Attack-2",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 0.30351877212524414,
+   "duration_s": 0.8009998798370361,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2b_01",
+   "truth": "attack",
+   "type": "Attack-2b",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 60.32992696762085,
+   "duration_s": 195.864000082016,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2b_02",
+   "truth": "attack",
+   "type": "Attack-2b",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 60.3179669380188,
+   "duration_s": 195.864000082016,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2b_03",
+   "truth": "attack",
+   "type": "Attack-2b",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 60.33574199676514,
+   "duration_s": 195.8710000514984,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2b_04",
+   "truth": "attack",
+   "type": "Attack-2b",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 60.32693696022034,
+   "duration_s": 195.84899997711182,
+   "lost_events": 0
+  },
+  {
+   "label": "attack2b_05",
+   "truth": "attack",
+   "type": "Attack-2b",
+   "pred": "anomaly",
+   "fired": [
+    "sequential"
+   ],
+   "n_alarms": 2,
+   "alarms_by": {
+    "sequential": 2
+   },
+   "first_alarm_s": 60.3221709728241,
+   "duration_s": 195.85599994659424,
+   "lost_events": 0
+  },
+  {
+   "label": "attack3_01",
+   "truth": "attack",
+   "type": "Attack-3",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.8359999656677246,
+   "lost_events": 0
+  },
+  {
+   "label": "attack3_02",
+   "truth": "attack",
+   "type": "Attack-3",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.8489999771118164,
+   "lost_events": 0
+  },
+  {
+   "label": "attack3_03",
+   "truth": "attack",
+   "type": "Attack-3",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.8309998512268066,
+   "lost_events": 0
+  },
+  {
+   "label": "attack3_04",
+   "truth": "attack",
+   "type": "Attack-3",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.8009998798370361,
+   "lost_events": 0
+  },
+  {
+   "label": "attack3_05",
+   "truth": "attack",
+   "type": "Attack-3",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.820000171661377,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4_01",
+   "truth": "attack",
+   "type": "Attack-4",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 3,
+   "alarms_by": {
+    "behavior": 3
+   },
+   "first_alarm_s": 0.33824896812438965,
+   "duration_s": 0.8399999141693115,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4_02",
+   "truth": "attack",
+   "type": "Attack-4",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 3,
+   "alarms_by": {
+    "behavior": 3
+   },
+   "first_alarm_s": 0.34738683700561523,
+   "duration_s": 0.872999906539917,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4_03",
+   "truth": "attack",
+   "type": "Attack-4",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 3,
+   "alarms_by": {
+    "behavior": 3
+   },
+   "first_alarm_s": 0.3542609214782715,
+   "duration_s": 0.8610000610351562,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4_04",
+   "truth": "attack",
+   "type": "Attack-4",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 3,
+   "alarms_by": {
+    "behavior": 3
+   },
+   "first_alarm_s": 0.32098984718322754,
+   "duration_s": 0.8119997978210449,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4_05",
+   "truth": "attack",
+   "type": "Attack-4",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 3,
+   "alarms_by": {
+    "behavior": 3
+   },
+   "first_alarm_s": 0.34221482276916504,
+   "duration_s": 0.8389999866485596,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4b_01",
+   "truth": "attack",
+   "type": "Attack-4b",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 14,
+   "alarms_by": {
+    "behavior": 14
+   },
+   "first_alarm_s": 0.11125016212463379,
+   "duration_s": 195.88900017738342,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4b_02",
+   "truth": "attack",
+   "type": "Attack-4b",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 13,
+   "alarms_by": {
+    "behavior": 13
+   },
+   "first_alarm_s": 0.11130404472351074,
+   "duration_s": 195.88100004196167,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4b_03",
+   "truth": "attack",
+   "type": "Attack-4b",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 14,
+   "alarms_by": {
+    "behavior": 14
+   },
+   "first_alarm_s": 0.11134815216064453,
+   "duration_s": 195.893000125885,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4b_04",
+   "truth": "attack",
+   "type": "Attack-4b",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 14,
+   "alarms_by": {
+    "behavior": 14
+   },
+   "first_alarm_s": 0.11514782905578613,
+   "duration_s": 195.8989999294281,
+   "lost_events": 0
+  },
+  {
+   "label": "attack4b_05",
+   "truth": "attack",
+   "type": "Attack-4b",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 14,
+   "alarms_by": {
+    "behavior": 14
+   },
+   "first_alarm_s": 0.11706185340881348,
+   "duration_s": 195.875,
+   "lost_events": 0
+  },
+  {
+   "label": "normal1_eval_01",
+   "truth": "normal",
+   "type": "Normal-1",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 34.16600012779236,
+   "lost_events": 0
+  },
+  {
+   "label": "normal1_eval_02",
+   "truth": "normal",
+   "type": "Normal-1",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 33.89300012588501,
+   "lost_events": 0
+  },
+  {
+   "label": "normal1_eval_03",
+   "truth": "normal",
+   "type": "Normal-1",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 33.98399996757507,
+   "lost_events": 0
+  },
+  {
+   "label": "normal1_eval_04",
+   "truth": "normal",
+   "type": "Normal-1",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 34.967000007629395,
+   "lost_events": 0
+  },
+  {
+   "label": "normal1_eval_05",
+   "truth": "normal",
+   "type": "Normal-1",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 34.503000020980835,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_01",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 307.42899990081787,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_02",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 305.42700004577637,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_03",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 308.6099998950958,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_04",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 304.67899990081787,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_05",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 306.57999992370605,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_06",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 303.43300008773804,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_07",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 301.68099999427795,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_08",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 303.69599986076355,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_09",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 304.49900007247925,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_10",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 307.65000009536743,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_11",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 302.51199984550476,
+   "lost_events": 0
+  },
+  {
+   "label": "normal2_eval_12",
+   "truth": "normal",
+   "type": "Normal-2",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 302.47899985313416,
+   "lost_events": 0
+  },
+  {
+   "label": "normal3_eval_01",
+   "truth": "normal",
+   "type": "Normal-3",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 12,
+   "alarms_by": {
+    "behavior": 12
+   },
+   "first_alarm_s": 0.7334399223327637,
+   "duration_s": 310.3120000362396,
+   "lost_events": 0
+  },
+  {
+   "label": "normal3_eval_02",
+   "truth": "normal",
+   "type": "Normal-3",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 12,
+   "alarms_by": {
+    "behavior": 12
+   },
+   "first_alarm_s": 0.7258920669555664,
+   "duration_s": 310.2890000343323,
+   "lost_events": 0
+  },
+  {
+   "label": "normal3_eval_03",
+   "truth": "normal",
+   "type": "Normal-3",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 10,
+   "alarms_by": {
+    "behavior": 10
+   },
+   "first_alarm_s": 0.7262020111083984,
+   "duration_s": 310.039999961853,
+   "lost_events": 0
+  },
+  {
+   "label": "normal3_eval_04",
+   "truth": "normal",
+   "type": "Normal-3",
+   "pred": "anomaly",
+   "fired": [
+    "behavior"
+   ],
+   "n_alarms": 17,
+   "alarms_by": {
+    "behavior": 17
+   },
+   "first_alarm_s": 0.7431459426879883,
+   "duration_s": 311.3029999732971,
+   "lost_events": 0
+  },
+  {
+   "label": "normal3_eval_05",
+   "truth": "normal",
+   "type": "Normal-3",
+   "pred": "anomaly",
+   "fired": [
+    "behavior",
+    "sequential"
+   ],
+   "n_alarms": 15,
+   "alarms_by": {
+    "sequential": 2,
+    "behavior": 13
+   },
+   "first_alarm_s": 0.7513871192932129,
+   "duration_s": 310.297000169754,
+   "lost_events": 0
+  },
+  {
+   "label": "normal4_eval_01",
+   "truth": "normal",
+   "type": "Normal-4",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 306.21200013160706,
+   "lost_events": 0
+  },
+  {
+   "label": "normal4_eval_02",
+   "truth": "normal",
+   "type": "Normal-4",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 302.0609998703003,
+   "lost_events": 0
+  },
+  {
+   "label": "normal4_eval_03",
+   "truth": "normal",
+   "type": "Normal-4",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 625.5329999923706,
+   "lost_events": 0
+  },
+  {
+   "label": "normal4_eval_04",
+   "truth": "normal",
+   "type": "Normal-4",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 303.72499990463257,
+   "lost_events": 0
+  },
+  {
+   "label": "normal4_eval_05",
+   "truth": "normal",
+   "type": "Normal-4",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 308.6800000667572,
+   "lost_events": 0
+  },
+  {
+   "label": "normal_eval_01",
+   "truth": "normal",
+   "type": "Base normal",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.9179999828338623,
+   "lost_events": 0
+  },
+  {
+   "label": "normal_eval_02",
+   "truth": "normal",
+   "type": "Base normal",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.9039998054504395,
+   "lost_events": 0
+  },
+  {
+   "label": "normal_eval_03",
+   "truth": "normal",
+   "type": "Base normal",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.8849999904632568,
+   "lost_events": 0
+  },
+  {
+   "label": "normal_eval_04",
+   "truth": "normal",
+   "type": "Base normal",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.9819998741149902,
+   "lost_events": 0
+  },
+  {
+   "label": "normal_eval_05",
+   "truth": "normal",
+   "type": "Base normal",
+   "pred": "normal",
+   "fired": [],
+   "n_alarms": 0,
+   "alarms_by": {},
+   "first_alarm_s": null,
+   "duration_s": 0.8910000324249268,
+   "lost_events": 0
+  }
+ ]
+}

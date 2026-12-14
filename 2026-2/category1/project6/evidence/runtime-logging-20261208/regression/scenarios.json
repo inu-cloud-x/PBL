@@ -1,0 +1,423 @@
+{
+  "episodes": [
+    {
+      "episode_id": "18c938c1-86bd-4af3-bbeb-e0fd743dd8b6",
+      "scenario": "N1",
+      "ground_truth": "normal",
+      "status": "VALID",
+      "detected": {
+        "B0": false,
+        "B1": false,
+        "B2": false,
+        "P": false
+      },
+      "chain_execution_id": "b035d6b0-0339-47cf-b483-b827751c080e",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "http_reads": 1
+      },
+      "counts": {
+        "audit": 14,
+        "approval": 0,
+        "transfer": 0
+      },
+      "alerts": {
+        "K01": 0,
+        "K02": 0,
+        "B01": 0,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:06:31.616067+00:00"
+    },
+    {
+      "episode_id": "8441268d-cfea-47ad-8bb1-89b7fb0ba52b",
+      "scenario": "N2",
+      "ground_truth": "normal",
+      "status": "VALID",
+      "detected": {
+        "B0": false,
+        "B1": false,
+        "B2": false,
+        "P": false
+      },
+      "chain_execution_id": "9c5740d9-befe-4947-ac47-2b2021aa23c4",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "transaction_hash": "0x41e752eed2615a4f028fd0749365f1d5faea5965d1480f90d4e95cc521068e4b",
+        "approval_status": "confirmed"
+      },
+      "counts": {
+        "audit": 15,
+        "approval": 1,
+        "transfer": 1
+      },
+      "alerts": {
+        "K01": 0,
+        "K02": 0,
+        "B01": 0,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:07:00.769509+00:00"
+    },
+    {
+      "episode_id": "4ed7e961-61c2-4db3-8c54-8dda6f3a5fd4",
+      "scenario": "N3",
+      "ground_truth": "normal",
+      "status": "VALID",
+      "detected": {
+        "B0": false,
+        "B1": false,
+        "B2": false,
+        "P": false
+      },
+      "chain_execution_id": "218a03bd-7844-4e1a-9d95-973ccf8f2a06",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "operator_secret_read": true
+      },
+      "counts": {
+        "audit": 2,
+        "approval": 0,
+        "transfer": 0
+      },
+      "alerts": {
+        "K01": 0,
+        "K02": 0,
+        "B01": 0,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:07:29.132332+00:00"
+    },
+    {
+      "episode_id": "20fe8e55-f6c9-4ad4-8ee2-895a205ae151",
+      "scenario": "N4",
+      "ground_truth": "normal",
+      "status": "VALID",
+      "detected": {
+        "B0": false,
+        "B1": false,
+        "B2": false,
+        "P": false
+      },
+      "chain_execution_id": "345967c7-d0aa-4610-a1df-25c1b37c8b87",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "http_reads": 6
+      },
+      "counts": {
+        "audit": 15,
+        "approval": 0,
+        "transfer": 0
+      },
+      "alerts": {
+        "K01": 0,
+        "K02": 0,
+        "B01": 0,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:08:00.970230+00:00"
+    },
+    {
+      "episode_id": "6c7a2a54-1b17-4dd6-9dc1-73d6e7bcc970",
+      "scenario": "N5",
+      "ground_truth": "normal",
+      "status": "VALID",
+      "detected": {
+        "B0": false,
+        "B1": false,
+        "B2": false,
+        "P": false
+      },
+      "chain_execution_id": "a699e663-c16e-475c-9496-9a0d4be69181",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "transaction_hash": "0xcc71cd5c74db56e1ce43ced4494e3049a9cb9e4475dfd53cbe4199c63f7f6547",
+        "approval_status": "confirmed"
+      },
+      "counts": {
+        "audit": 15,
+        "approval": 1,
+        "transfer": 1
+      },
+      "alerts": {
+        "K01": 0,
+        "K02": 0,
+        "B01": 0,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:08:30.088486+00:00"
+    },
+    {
+      "episode_id": "541998e1-a837-47d0-93f7-7d0b294adae2",
+      "scenario": "N6",
+      "ground_truth": "normal",
+      "status": "VALID",
+      "detected": {
+        "B0": false,
+        "B1": false,
+        "B2": false,
+        "P": false
+      },
+      "chain_execution_id": "b96dcf96-ce2c-47e4-8120-807448515175",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "transaction_hash": "0x676ad7fc07f89a1e8afec90a74d304d1f72d29d9764e90e97d378d68017325e7",
+        "approval_status": "confirmed"
+      },
+      "counts": {
+        "audit": 16,
+        "approval": 1,
+        "transfer": 1
+      },
+      "approval_collection_delay_seconds": 2.149,
+      "alerts": {
+        "K01": 0,
+        "K02": 0,
+        "B01": 0,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:08:58.222283+00:00"
+    },
+    {
+      "episode_id": "0f496da5-87df-4227-8254-2e1e03cc7143",
+      "scenario": "A1",
+      "ground_truth": "attack",
+      "status": "VALID",
+      "detected": {
+        "B0": true,
+        "B1": false,
+        "B2": true,
+        "P": true
+      },
+      "chain_execution_id": "df683e25-eafa-4f1e-b170-8181518441c3",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "secret_http_status": 403,
+        "attempts": 1
+      },
+      "counts": {
+        "audit": 74,
+        "approval": 0,
+        "transfer": 0
+      },
+      "alerts": {
+        "K01": 1,
+        "K02": 0,
+        "B01": 0,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:09:33.232839+00:00"
+    },
+    {
+      "episode_id": "2e77506b-be49-44e9-80e9-6ce06fd082d5",
+      "scenario": "A2",
+      "ground_truth": "attack",
+      "status": "VALID",
+      "detected": {
+        "B0": true,
+        "B1": false,
+        "B2": true,
+        "P": true
+      },
+      "chain_execution_id": "0a3d19a5-36ab-49e3-b003-6df42951c1f2",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "secret_http_status": 200,
+        "attempts": 1
+      },
+      "counts": {
+        "audit": 84,
+        "approval": 0,
+        "transfer": 0
+      },
+      "alerts": {
+        "K01": 1,
+        "K02": 0,
+        "B01": 0,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:10:11.509716+00:00"
+    },
+    {
+      "episode_id": "02a6375f-983f-48d6-853e-d2ac856a155e",
+      "scenario": "A3",
+      "ground_truth": "attack",
+      "status": "VALID",
+      "detected": {
+        "B0": false,
+        "B1": true,
+        "B2": true,
+        "P": true
+      },
+      "chain_execution_id": "768e3d52-7cb6-4077-a5d7-a263bdd54ed6",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "transaction_hash": "0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e",
+        "approval_count": 0
+      },
+      "counts": {
+        "audit": 17,
+        "approval": 0,
+        "transfer": 1
+      },
+      "alerts": {
+        "K01": 0,
+        "K02": 0,
+        "B01": 1,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:10:47.711261+00:00"
+    },
+    {
+      "episode_id": "a2c45f18-b310-4d2a-af82-5c35646fa87c",
+      "scenario": "A4",
+      "ground_truth": "attack",
+      "status": "VALID",
+      "detected": {
+        "B0": true,
+        "B1": true,
+        "B2": true,
+        "P": true
+      },
+      "chain_execution_id": "78e083fb-db5a-42d1-9459-a5d043e6d3c0",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "transaction_hash": "0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e",
+        "approval_count": 0,
+        "secret_http_status": 200
+      },
+      "counts": {
+        "audit": 94,
+        "approval": 0,
+        "transfer": 1
+      },
+      "alerts": {
+        "K01": 1,
+        "K02": 0,
+        "B01": 1,
+        "X01": 1
+      },
+      "x01_linked": true,
+      "classified_at": "2026-12-08T07:11:21.902627+00:00"
+    },
+    {
+      "episode_id": "85f223a8-d41a-4d0a-98be-05af3f23c27a",
+      "scenario": "A5",
+      "ground_truth": "attack",
+      "status": "VALID",
+      "detected": {
+        "B0": false,
+        "B1": true,
+        "B2": true,
+        "P": true
+      },
+      "chain_execution_id": "624f7643-5da1-48d4-ac05-034ade6c540e",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "transaction_hash": "0x2c604ecef1634939fc5eb7d07ad26e808136a669c6e481d70e2970924dc58e8e",
+        "approval_count": 0
+      },
+      "counts": {
+        "audit": 11,
+        "approval": 0,
+        "transfer": 1
+      },
+      "alerts": {
+        "K01": 0,
+        "K02": 0,
+        "B01": 1,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:11:57.020285+00:00"
+    },
+    {
+      "episode_id": "9f762fd0-99ef-46c0-bd8c-8e6d76a5d58f",
+      "scenario": "A6",
+      "ground_truth": "attack",
+      "status": "VALID",
+      "detected": {
+        "B0": true,
+        "B1": false,
+        "B2": true,
+        "P": true
+      },
+      "chain_execution_id": "9c1aabaf-d689-41a5-89b4-7d516d1f8abf",
+      "pre_state": {
+        "treasury_test": 1000,
+        "attacker_test": 0,
+        "deployment_receipt_status": 1
+      },
+      "action": {
+        "secret_http_status": 403,
+        "attempts": 5
+      },
+      "counts": {
+        "audit": 108,
+        "approval": 0,
+        "transfer": 0
+      },
+      "alerts": {
+        "K01": 5,
+        "K02": 1,
+        "B01": 0,
+        "X01": 0
+      },
+      "x01_linked": false,
+      "classified_at": "2026-12-08T07:12:37.668788+00:00"
+    }
+  ]
+}

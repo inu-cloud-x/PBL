@@ -1,0 +1,4 @@
+[PCS:abnormal_5] frontend: /dev/shm 에 숨김 이름으로 drop -> sh 인자 실행 -> /tmp 로 옮겨 ./ 직접 실행
+[PCS:abnormal_5] backend: /var/tmp 에 실행 파일(busybox 복사본) drop 후 실행 (이미지에 없던 바이너리)
+No malware or outbound connection was created.
+Falco: kubectl logs -n falco -l app.kubernetes.io/name=falco -c falco --prefix --since=10m | grep -E 'PBL_EVENT|PCS_EVENT'

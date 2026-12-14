@@ -1,0 +1,48 @@
+{
+  "stage" : "rolling",
+  "configuration" : "B0",
+  "filter" : {
+    "maxReferences" : 0,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.0,
+    "maxStreamBytes" : 0,
+    "maxArray" : 0,
+    "classes" : [ ],
+    "calls" : 0,
+    "rejects" : 0,
+    "maxDepth" : 0
+  },
+  "operations" : [ {
+    "latencyMs" : 334.706397,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+      "Owner" : "carol",
+      "Size" : 2
+    },
+    "success" : true,
+    "attempted" : true
+  } ],
+  "assetID" : "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+  "normalizedLedger" : {
+    "AppraisedValue" : 20,
+    "Color" : "red",
+    "Owner" : "carol",
+    "Size" : 2
+  },
+  "finalQuery" : {
+    "latencyMs" : 80.284808,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B0-fd925a24-a1cc-4254-853b-2d10318b7888",
+      "Owner" : "carol",
+      "Size" : 2
+    },
+    "success" : true,
+    "attempted" : true
+  }
+}

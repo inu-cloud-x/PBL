@@ -1,0 +1,88 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata: {name: web-sa, namespace: web}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata: {name: wallet-sa, namespace: wallet}
+automountServiceAccountToken: false
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: {name: wallet-approval-db, namespace: wallet}
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: {requests: {storage: 1Gi}}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: dapp, namespace: web, labels: {app.kubernetes.io/part-of: kubechainguard}}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: dapp}}
+  template:
+    metadata: {labels: {app: dapp}}
+    spec:
+      serviceAccountName: web-sa
+      automountServiceAccountToken: false
+      containers:
+        - name: dapp
+          image: kubechainguard/services:cp2
+          imagePullPolicy: Never
+          command: [uvicorn]
+          args: ["app:app", "--app-dir", "/srv/services/dapp-api", "--host", "0.0.0.0", "--port", "8080", "--no-access-log"]
+          env:
+            - {name: KCG_RPC_URL, value: "http://anvil.chain.svc.cluster.local:8545"}
+            - name: KCG_TOKEN_CONTRACT
+              valueFrom: {configMapKeyRef: {name: chain-config, key: token_contract}}
+          ports: [{name: http, containerPort: 8080}]
+          readinessProbe: {httpGet: {path: /health, port: http}, periodSeconds: 3}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: dapp, namespace: web}
+spec:
+  selector: {app: dapp}
+  ports: [{name: http, port: 8080, targetPort: http}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: wallet, namespace: wallet, labels: {app.kubernetes.io/part-of: kubechainguard}}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector: {matchLabels: {app: wallet}}
+  template:
+    metadata: {labels: {app: wallet}}
+    spec:
+      serviceAccountName: wallet-sa
+      automountServiceAccountToken: false
+      containers:
+        - name: wallet
+          image: kubechainguard/services:cp2
+          imagePullPolicy: Never
+          command: [uvicorn]
+          args: ["app:app", "--app-dir", "/srv/services/wallet-api", "--host", "0.0.0.0", "--port", "8080", "--no-access-log"]
+          env:
+            - {name: KCG_RPC_URL, value: "http://anvil.chain.svc.cluster.local:8545"}
+            - name: KCG_TOKEN_CONTRACT
+              valueFrom: {configMapKeyRef: {name: chain-config, key: token_contract}}
+            - name: KCG_TREASURY_ADDRESS
+              valueFrom: {configMapKeyRef: {name: chain-config, key: treasury_address}}
+          volumeMounts:
+            - {name: treasury, mountPath: /run/secrets/treasury, readOnly: true}
+            - {name: admin, mountPath: /run/secrets/admin, readOnly: true}
+            - {name: approvals, mountPath: /data}
+          ports: [{name: http, containerPort: 8080}]
+          readinessProbe: {httpGet: {path: /health, port: http}, periodSeconds: 3}
+      volumes:
+        - {name: treasury, secret: {secretName: treasury-key}}
+        - {name: admin, secret: {secretName: wallet-admin}}
+        - {name: approvals, persistentVolumeClaim: {claimName: wallet-approval-db}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: wallet, namespace: wallet}
+spec:
+  selector: {app: wallet}
+  ports: [{name: http, port: 8080, targetPort: http}]

@@ -1,0 +1,54 @@
+{
+  "normalizedLedger" : {
+    "AppraisedValue" : 20,
+    "Color" : "red",
+    "Owner" : "carol",
+    "Size" : 2
+  },
+  "finalQuery" : {
+    "attempted" : true,
+    "latencyMs" : 62.44823,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+      "Owner" : "carol",
+      "Size" : 2
+    },
+    "success" : true
+  },
+  "stage" : "recreation",
+  "configuration" : "B5",
+  "filter" : {
+    "maxDepth" : 8,
+    "maxReferences" : 186,
+    "decisions" : [ ],
+    "filterCallbackMs" : 0.484372,
+    "maxStreamBytes" : 6269,
+    "maxArray" : 875,
+    "classes" : [ "[B", "[Ljava.lang.Enum;", "[Ljava.lang.Object;", "[Ljava.util.Map$Entry;", "java.lang.Boolean", "java.lang.Enum", "java.lang.Long", "java.lang.Number", "java.util.Collections$SynchronizedCollection", "java.util.Collections$SynchronizedMap", "java.util.Collections$SynchronizedSet", "java.util.EnumSet$SerializationProxy", "java.util.HashMap", "java.util.HashSet", "java.util.Hashtable", "java.util.LinkedList", "java.util.Properties", "java.util.RegularEnumSet", "java.util.concurrent.TimeUnit", "org.hyperledger.fabric.sdk.BlockInfo$Type", "org.hyperledger.fabric.sdk.Channel", "org.hyperledger.fabric.sdk.Channel$PeerOptions", "org.hyperledger.fabric.sdk.Orderer", "org.hyperledger.fabric.sdk.Peer", "org.hyperledger.fabric.sdk.Peer$PeerRole" ],
+    "calls" : 187,
+    "rejects" : 0
+  },
+  "operations" : [ {
+    "attempted" : true,
+    "latencyMs" : 306.42378,
+    "channel" : "channel-a",
+    "ledger" : {
+      "AppraisedValue" : 20,
+      "Color" : "red",
+      "ID" : "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896",
+      "Owner" : "bob",
+      "Size" : 2
+    },
+    "success" : true
+  }, {
+    "valid" : true,
+    "latencyMs" : 641.172533,
+    "channel" : "channel-a",
+    "function" : "TransferAsset",
+    "txid" : "1487a0b775fe0ffe1813d0aaa99d89906912914ec902fcf0eb9c0e82c79af535"
+  } ],
+  "assetID" : "s-20261129T054652Z-functional-B5-58f4017e-8510-468d-b7fc-b3b38ee1a896"
+}

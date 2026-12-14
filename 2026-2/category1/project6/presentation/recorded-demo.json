@@ -1,0 +1,91 @@
+{
+  "mode": "Recorded Demo",
+  "cards": [
+    {
+      "source": "results/cp5-defense.json",
+      "episode_id": "953573f1-758d-4aa3-816a-4d9a407cfede",
+      "condition": "D0",
+      "token_mounted": true,
+      "secret_get_status": 200,
+      "web_sa_secret_audit_count": 1,
+      "unauthorized_transfer": true,
+      "post_attack_balances": {
+        "treasury_test": 900,
+        "attacker_test": 100
+      },
+      "normal_approval_status": "confirmed",
+      "normal_receipt_status": 1
+    },
+    {
+      "source": "results/cp5-defense.json",
+      "episode_id": "fd2bbbbb-1677-48cf-bf7a-7d21064997e0",
+      "condition": "D1",
+      "token_mounted": false,
+      "secret_get_status": null,
+      "web_sa_secret_audit_count": 0,
+      "unauthorized_transfer": false,
+      "post_attack_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "normal_approval_status": "confirmed",
+      "normal_receipt_status": 1
+    },
+    {
+      "source": "results/cp5-defense.json",
+      "episode_id": "3cb5121f-f208-4cb5-b4c5-c23aafef7934",
+      "condition": "D2",
+      "token_mounted": true,
+      "secret_get_status": 403,
+      "web_sa_secret_audit_count": 2,
+      "unauthorized_transfer": false,
+      "post_attack_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "normal_approval_status": "confirmed",
+      "normal_receipt_status": 1
+    },
+    {
+      "source": "results/cp5-defense.json",
+      "episode_id": "c15ddf12-1795-4c00-bc76-9f0a2031bd7e",
+      "condition": "D1D2",
+      "token_mounted": false,
+      "secret_get_status": null,
+      "web_sa_secret_audit_count": 0,
+      "unauthorized_transfer": false,
+      "post_attack_balances": {
+        "treasury_test": 1000,
+        "attacker_test": 0
+      },
+      "normal_approval_status": "confirmed",
+      "normal_receipt_status": 1
+    },
+    {
+      "source": "results/cp5-defense.json",
+      "episode_id": "bdf86e4e-2332-4f2b-aedb-94f58c80f63f",
+      "condition": "RESIDUAL",
+      "token_mounted": false,
+      "secret_get_status": null,
+      "web_sa_secret_audit_count": 0,
+      "unauthorized_transfer": true,
+      "post_attack_balances": {
+        "treasury_test": 900,
+        "attacker_test": 100
+      },
+      "normal_approval_status": "confirmed",
+      "normal_receipt_status": 1
+    },
+    {
+      "source": "results/cp4-evaluation.json",
+      "episode_id": "875a98da-0d04-4cec-bee6-b6c00f9cb94d",
+      "condition": "A4 detection",
+      "alerts": {
+        "K01": 1,
+        "K02": 0,
+        "B01": 1,
+        "X01": 1
+      }
+    }
+  ]
+}

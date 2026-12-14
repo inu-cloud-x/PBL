@@ -1,0 +1,7 @@
+# Phase 4 — PASS
+
+`Integrity.verify` enforces a bounded, duplicate-free, exact-field scalar manifest; deterministic sorted-key UTF-8 JSON with no whitespace; Ed25519 signature; SHA-256 of the in-memory artifact; trusted application, namespace, channel, organization, SDK version and exact revision. `Integrity.restore` forwards the identical verified byte array to SDK restoration and then checks the actual restored Channel name. The signing PKCS8 key exists only under `results/private/`; clients receive verification public key bytes and the separate context policy.
+
+Both normal A and B artifacts are valid Fabric Channel objects with distinct real ledger records. D1 alone accepts B; D2 rejects B against the A policy before SDK restoration. Signed incorrect revision/application/namespace, invalid signature, altered hash, noncanonical/extra-field manifests and a validly signed artifact whose embedded Channel name disagrees are rejected. Authorized restoration still supports real create/update/transfer/query operations.
+
+Signature parsing may throw SignatureException for some malformed Ed25519 points; this is normalized to an invalid-signature SecurityException. Unit tests cover these failures and the same-array contract. `evaluation/raw/e2.json`, `results/d2-final.log`, `results/d2-transactions.log`, `client/target/surefire-reports/` contain observations. Test key rotation, distributed approval and dynamic revision issuance are outside scope.
